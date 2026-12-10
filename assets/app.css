@@ -396,3 +396,16 @@ html[dir=rtl] @keyframes slide{from{transform:translateX(-24px)}}
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.01ms!important;transition-duration:.01ms!important}
 }
+
+/* ===== اختصارات لوحة المفاتيح ===== */
+.helpcard{max-width:440px}
+.keys{display:grid;margin-top:8px}
+.keys>div{display:flex;align-items:center;gap:14px;padding:10px 2px;border-bottom:1px solid var(--line-soft)}
+.keys>div:last-child{border-bottom:0}
+.keys kbd{
+  min-width:70px;white-space:nowrap;text-align:center;font:600 13px/1 var(--font-ui);
+  padding:8px 10px;border-radius:9px;background:var(--surface-2);border:1px solid var(--line);
+  color:var(--ink);box-shadow:0 1px 0 var(--line);
+}
+.keys span{font-size:15px;color:var(--ink-2)}
+@media(max-width:420px){.keys span{font-size:14px}.keys kbd{min-width:58px;padding:8px 6px}}

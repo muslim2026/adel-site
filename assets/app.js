@@ -109,13 +109,15 @@
     back: '<svg class="ic" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>',
     quiz: '<svg class="ic" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M9 11l2 2 4-4"/></svg>',
     text: '<svg class="ic" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h13"/></svg>',
-    speed: '<svg class="ic" viewBox="0 0 24 24"><path d="M12 20a8 8 0 1 1 8-8"/><path d="M12 12l4-4"/></svg>'
+    speed: '<svg class="ic" viewBox="0 0 24 24"><path d="M12 20a8 8 0 1 1 8-8"/><path d="M12 12l4-4"/></svg>',
+    help: '<svg class="ic" viewBox="0 0 24 24"><rect x="2" y="6.5" width="20" height="12" rx="3"/><path d="M6 10.5h.01M9.5 10.5h.01M13 10.5h.01M16.5 10.5h.01M8 14.5h8"/></svg>'
   };
 
   function topbar(backHref) {
     return `<header class="topbar"><div class="wrap row">
       ${backHref ? `<button class="iconbtn" data-nav="${backHref}" aria-label="رجوع">${ICON.back}</button>` : `<a class="brand" href="#/"><span class="mark">ع</span><span>عادل</span></a>`}
       <div class="spacer"></div>
+      <button class="iconbtn" id="btnHelp" aria-label="اختصارات لوحة المفاتيح" title="اختصارات لوحة المفاتيح">${ICON.help}</button>
       <button class="iconbtn" id="btnSearch" aria-label="بحث">${ICON.search}</button>
       <button class="iconbtn" id="btnTheme" aria-label="الوضع الليلي">${state.theme === 'night' ? ICON.sun : ICON.moon}</button>
     </div></header>`;
@@ -525,12 +527,20 @@
 
   function keyHandler(e) {
     if (e.target.matches('input,textarea')) return;
+    if (e.key === 'Escape') {
+      const hm = $('.helpcard');
+      if (hm) { hm.closest('.modal').remove(); return; }
+    }
     if (!$('#btnPlay')) return;
     if (e.code === 'Space') { e.preventDefault(); toggle(); }
     else if (e.code === 'ArrowLeft') { e.preventDefault(); advance(1); }
     else if (e.code === 'ArrowRight') { e.preventDefault(); advance(-1); }
     else if (e.key === 'r' || e.key === 'R') { $('#btnRepeat').click(); }
     else if (e.key === 'h' || e.key === 'H') { $('#btnHide').click(); }
+    else if (e.key === 't' || e.key === 'T') { const b = $('#btnText'); if (b) b.click(); }
+    else if (e.key === 's' || e.key === 'S') { openSearch(); }
+    else if (e.key === 'n' || e.key === 'N') { const b = $('#btnTheme'); if (b) b.click(); }
+    else if (e.key === '?') { e.preventDefault(); openHelp(); }
   }
 
   /* ---------- الاختبار ---------- */
@@ -624,12 +634,39 @@
     });
   }
 
+  /* ---------- اختصارات لوحة المفاتيح ---------- */
+  function openHelp() {
+    if ($('.helpcard')) { $('.modal').classList.add('open'); return; }
+    const m = el('div', 'modal open');
+    const rows = [
+      ['مسافة', 'تشغيل / إيقاف'],
+      ['→', 'السطر التالي'],
+      ['←', 'السطر السابق'],
+      ['R', 'تكرار السطر'],
+      ['H', 'إخفاء النص / إظهاره'],
+      ['T', 'نص القسم كاملًا'],
+      ['S', 'بحث في كل الأسطر'],
+      ['N', 'الوضع الليلي'],
+      ['؟', 'هذه القائمة']
+    ];
+    m.innerHTML = `<div class="backdrop" data-x></div><div class="card helpcard">
+      <button class="iconbtn x" data-x aria-label="إغلاق">✕</button>
+      <h3>اختصارات لوحة المفاتيح</h3>
+      <div class="qsub">تعمل في صفحة الدرس على الحاسوب.</div>
+      <div class="keys">${rows.map(r => `<div><kbd>${esc(r[0])}</kbd><span>${esc(r[1])}</span></div>`).join('')}</div>
+    </div>`;
+    document.body.appendChild(m);
+    $$('[data-x]', m).forEach(x => x.onclick = () => m.remove());
+  }
+
   /* ---------- أدوات مشتركة ---------- */
   function wireCommon() {
     const b = $('#btnTheme');
     if (b) b.onclick = () => { applyTheme(state.theme === 'night' ? 'day' : 'night'); b.innerHTML = state.theme === 'night' ? ICON.sun : ICON.moon; };
     const s = $('#btnSearch');
     if (s) s.onclick = openSearch;
+    const h = $('#btnHelp');
+    if (h) h.onclick = openHelp;
     $$('[data-nav]').forEach(x => x.onclick = () => go(x.dataset.nav));
   }
   let toastT = null;
