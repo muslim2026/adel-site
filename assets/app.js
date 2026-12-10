@@ -170,7 +170,10 @@
       const doneLessons = vals.filter(v => v[0] && v[0] >= v[1]).length;
       if (have && tot) {
         const pct = Math.round(1000 * have / tot) / 10;
-        covHtml = `<div class="cov"><div class="covt"><span>الصوت الجاهز</span><span>${have.toLocaleString('en-US')} من ${tot.toLocaleString('en-US')} سطرًا · ${doneLessons} درسًا كاملًا</span></div>
+        const full = have >= tot;
+        const label = full ? 'الصوت كامل' : 'الصوت الجاهز';
+        const value = full ? `${tot.toLocaleString('en-US')} سطرًا في ${doneLessons} درسًا` : `${have.toLocaleString('en-US')} من ${tot.toLocaleString('en-US')} سطرًا · ${doneLessons} درسًا كاملًا`;
+        covHtml = `<div class="cov"><div class="covt"><span>${label}</span><span>${value}</span></div>
           <div class="covbar"><i style="width:${pct}%"></i></div></div>`;
       }
     }
