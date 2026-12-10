@@ -418,3 +418,13 @@ html[dir=rtl] @keyframes slide{from{transform:translateX(-24px)}}
 .achip{display:inline-block;margin-inline-start:6px;padding:2px 8px;border-radius:99px;font-size:11px;
   font-weight:600;color:var(--accent-ink);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 28%,transparent);vertical-align:1px}
 .achip.on{color:#1D6B4F;background:color-mix(in srgb,#3FA796 16%,transparent);border-color:color-mix(in srgb,#3FA796 34%,transparent)}
+
+/* ===== تنبيه حالة الصوت في الدرس ===== */
+.anotebar{
+  margin:0 0 14px;padding:11px 14px;border-radius:var(--r-s);
+  background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 26%,transparent);
+  color:var(--accent-ink);font-size:13.5px;line-height:1.7;
+}
+.anotebar.soft{background:var(--surface-2);border-color:var(--line);color:var(--muted)}
+.cbtn[disabled]{opacity:.35;cursor:not-allowed;box-shadow:none}
+.cbtn.big[disabled]{background:var(--surface-2);color:var(--muted);border-color:var(--line)}

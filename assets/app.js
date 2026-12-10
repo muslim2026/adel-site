@@ -260,6 +260,12 @@
     state.li = li != null ? +li : (saved ? saved.l : 0);
     if (!L.sections[state.si]) state.si = 0;
     if (!L.sections[state.si].lines[state.li]) state.li = 0;
+    const coverAll = (await getAudioCover()) || {};
+    const cv = coverAll[L.id] || [0, 0];
+    state.noAudioLesson = !cv[0];
+    const coverNote = !cv[0]
+      ? '<div class="anotebar" id="lessonAudioNote">الصوت لم يُولَّد لهذا الدرس بعد. يمكنك القراءة والاختبار الآن، وسيُضاف الصوت تباعًا.</div>'
+      : (cv[0] < cv[1] ? `<div class="anotebar soft">الصوت جاهز لـ ${cv[0]} من ${cv[1]} سطرًا في هذا الدرس.</div>` : '');
 
     app.innerHTML = topbar('#/s/' + L.acc) + `<main class="wrap player" style="--hue:${L.hue}">
       <div class="phead">
@@ -271,6 +277,7 @@
         <span class="linecount" id="lineCount" dir="ltr">1 / 1</span>
         <button class="iconbtn" id="btnDrawer" aria-label="الأقسام">${ICON.menu}</button>
       </div>
+      ${coverNote}
 
       <div class="stage" id="stage">
         <div class="linewrap" id="lines"></div>
@@ -320,7 +327,8 @@
     wirePlayer();
     paintSection();
     setLine(state.li, false);
-    if (state.chainPlay) { state.chainPlay = false; state.playing = true; play(); }
+    if (!cv[0]) { const bp = $('#btnPlay'); if (bp) { bp.disabled = true; bp.setAttribute('aria-disabled', 'true'); } }
+    if (state.chainPlay) { state.chainPlay = false; state.playing = true; if (cv[0]) play(); }
   }
 
   function paintSection() {
@@ -474,7 +482,7 @@
     const url = state.lesson ? lineAudioUrl(state.lesson, state.si, state.li) : null;
     if (url) state.missing[url] = true;
     setPlayIcon(false);
-    const n = $('#audioNote'); if (n) n.hidden = false;
+    const n = $('#audioNote'); if (n) n.hidden = !!state.noAudioLesson;
     if (state.autoplay && state.playing) {
       state.timer = setTimeout(() => advance(1), 1200);
     }
@@ -521,6 +529,8 @@
       const i = sub ? sub.lessons.findIndex(l => l.id === L.id) : -1;
       const nx = sub && i >= 0 ? sub.lessons[i + 1] : null;
       if (nx) {
+        const cov = (await getAudioCover()) || {};
+        if (!cov[nx.id] || !cov[nx.id][0]) { pause(); toast('الدرس التالي بلا صوت بعد'); return; }
         toast('الدرس التالي: ' + String(nx.title).replace(/^الدرس\s*\d+\s*[:：]\s*/, ''));
         state.chainPlay = true;
         go('#/l/' + nx.id);
