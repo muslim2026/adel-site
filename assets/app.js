@@ -320,6 +320,7 @@
     wirePlayer();
     paintSection();
     setLine(state.li, false);
+    if (state.chainPlay) { state.chainPlay = false; state.playing = true; play(); }
   }
 
   function paintSection() {
@@ -505,10 +506,29 @@
     if (ni < 0) { if (state.si > 0) { state.si--; paintSection(); setLine(L.sections[state.si].lines.length - 1, state.playing); } return; }
     if (ni >= sec.lines.length) {
       if (state.si < L.sections.length - 1) { state.si++; paintSection(); setLine(0, state.playing); }
-      else { pause(); toast('انتهى الدرس'); }
+      else chainNext(L);
       return;
     }
     setLine(ni, state.playing || d > 0 && state.autoplay);
+  }
+
+  /* نهاية الدرس: ننتقل إلى الدرس التالي في المادة نفسها إن كان التشغيل التتابعي مفعّلًا */
+  async function chainNext(L) {
+    if (!state.autoplay) { pause(); toast('انتهى الدرس'); return; }
+    try {
+      const subs = await getSubjects();
+      const sub = subs.find(x => x.lessons.some(l => l.id === L.id));
+      const i = sub ? sub.lessons.findIndex(l => l.id === L.id) : -1;
+      const nx = sub && i >= 0 ? sub.lessons[i + 1] : null;
+      if (nx) {
+        toast('الدرس التالي: ' + String(nx.title).replace(/^الدرس\s*\d+\s*[:：]\s*/, ''));
+        state.chainPlay = true;
+        go('#/l/' + nx.id);
+        return;
+      }
+      pause();
+      toast('انتهت المادة');
+    } catch (e) { pause(); toast('انتهى الدرس'); }
   }
 
   function wirePlayer() {
