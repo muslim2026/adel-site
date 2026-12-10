@@ -234,6 +234,7 @@ html.hidetext .aline:not(.cur){opacity:0}
 .stage .empty{text-align:center;color:var(--muted)}
 
 .pbar{display:flex;align-items:center;gap:12px;margin:14px 0 0}
+.audio-note{font-size:11.5px;color:var(--muted);border:1px solid var(--line);background:var(--surface);padding:3px 9px;border-radius:99px;white-space:nowrap}
 .pbar .rail{flex:1;height:6px;border-radius:99px;background:var(--line-soft);overflow:hidden;cursor:pointer}
 .pbar .rail i{display:block;height:100%;background:var(--accent);border-radius:99px;width:0;transition:width 180ms linear}
 .pbar .t{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;min-width:64px;text-align:center}
@@ -360,6 +361,22 @@ html[dir=rtl] @keyframes slide{from{transform:translateX(-24px)}}
 .dchip{padding:7px 14px;border-radius:99px;border:1px solid var(--line);background:var(--surface-2);font-size:13px;color:var(--ink-2);transition:all var(--dur) var(--ease)}
 .dchip:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));color:var(--ink)}
 .dchip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+
+@media (max-height:520px) and (orientation:landscape){
+  .player{min-height:auto}
+  .topbar .row{height:50px}
+  .phead{padding:6px 0 0}
+  .phead .sub{display:none}
+  .stage{min-height:auto;max-height:168px;overflow:hidden;padding:10px 18px;margin-top:4px}
+  .aline{font-size:calc(var(--fs,30px) * .58)}
+  .aline.cur{font-size:calc(var(--fs,30px) * .8)}
+  .pbar{margin-top:6px}
+  .controls{padding:6px 0 2px}
+  .cbtn{width:38px;height:38px}
+  .cbtn.big{width:50px;height:50px}
+  .phead h1{font-size:14.5px}
+  footer.site{display:none}
+}
 
 @media (max-width:640px){
   .stage{min-height:38vh;border-radius:var(--r-l)}

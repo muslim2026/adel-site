@@ -244,6 +244,7 @@
       </div>
 
       <div class="pbar">
+        <span class="audio-note" id="audioNote" hidden>الصوت لم يجهز لهذا السطر بعد</span>
         <span class="t" id="tCur">0:00</span>
         <div class="rail" id="rail"><i></i></div>
         <span class="t" id="tDur">0:00</span>
@@ -301,7 +302,10 @@
       chips.appendChild(c);
     });
     const on = chips.querySelector('.schip.on');
-    if (on) on.scrollIntoView({ inline: 'center', block: 'nearest' });
+    if (on) {
+      const cr = chips.getBoundingClientRect(), er = on.getBoundingClientRect();
+      chips.scrollLeft += (er.left - cr.left) - (cr.width - er.width) / 2;
+    }
     // drawer
     const dl = $('#drawerList');
     dl.innerHTML = '';
@@ -336,8 +340,10 @@
     });
   }
   function scrollTranscript() {
-    const c = $('#transcript .tline.cur');
-    if (c) c.scrollIntoView({ block: 'nearest' });
+    const t = $('#transcript'), c = $('#transcript .tline.cur');
+    if (!t || !c) return;
+    const cr = t.getBoundingClientRect(), er = c.getBoundingClientRect();
+    t.scrollTop += (er.top - cr.top) - (cr.height - er.height) / 2;
   }
 
   function lineAudioUrl(L, si, li) {
@@ -404,6 +410,7 @@
     const url = lineAudioUrl(L, state.si, state.li);
     if (state.audio) { try { state.audio.pause(); } catch (e) {} }
     clearTimeout(state.timer);
+    const note = $('#audioNote'); if (note) note.hidden = true;
     $('#tCur').textContent = '0:00';
     $('#tDur').textContent = '0:00';
     if (state.missing[url]) { state.audio = null; onAudioError(); return; }
@@ -428,6 +435,7 @@
     const url = state.lesson ? lineAudioUrl(state.lesson, state.si, state.li) : null;
     if (url) state.missing[url] = true;
     setPlayIcon(false);
+    const n = $('#audioNote'); if (n) n.hidden = false;
     if (state.autoplay && state.playing) {
       state.timer = setTimeout(() => advance(1), 1200);
     }
