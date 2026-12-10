@@ -224,6 +224,7 @@
         <div class="crumb"><a href="#/">الرئيسية</a> / <span>${esc(s.name)}</span></div>
         <h1>${esc(s.name)}</h1>
         <div class="t2">${esc(s.teacher || '')} · ${s.lesson_count} درسًا · ${s.line_count.toLocaleString('ar-EG')} سطرًا مسموعًا</div>
+        <button class="lbtn big" id="btnSubjAll" style="margin-top:14px">اسمع المادة كاملة</button>
       </section>
       <div class="lessons" id="lessons"></div>
       ${footer()}
@@ -250,6 +251,13 @@
       row.addEventListener('mouseenter', () => { if (!lessonCache[l.id]) getLesson(l.id).catch(() => {}); }, { once: true });
       box.appendChild(row);
     }
+    const sb = $('#btnSubjAll');
+    if (sb) sb.onclick = () => {
+      const first = s.lessons.find(l => cover[l.id] && cover[l.id][0]) || s.lessons[0];
+      state.chain = 'all';
+      state.chainPlay = true;
+      go('#/l/' + first.id);
+    };
     wireCommon();
   }
 
@@ -282,6 +290,12 @@
       </div>
       ${coverNote}
 
+      <div class="listenbar">
+        <button class="lbtn" id="btnLessonAll">اسمع الدرس كاملًا</button>
+        <button class="lbtn" id="btnSecAll">اسمع الجزء كاملًا</button>
+        <span class="chainstate" id="chainState" hidden></span>
+      </div>
+
       <div class="stage" id="stage">
         <div class="linewrap" id="lines"></div>
       </div>
@@ -297,7 +311,7 @@
         <button class="cbtn" id="btnPrev" aria-label="السطر السابق">${ICON.prev}</button>
         <button class="cbtn big" id="btnPlay" aria-label="تشغيل">${ICON.play}</button>
         <button class="cbtn" id="btnNext" aria-label="السطر التالي">${ICON.next}</button>
-        <button class="cbtn" id="btnRepeat" aria-label="تكرار السطر">${ICON.repeat}</button>
+        <button class="cbtn" id="btnRepeat" aria-label="تكرار الجزء">${ICON.repeat}</button>
         <button class="cbtn" id="btnHide" aria-label="إخفاء النص">${ICON.eye}</button>
         <button class="cbtn" id="btnText" aria-label="نص القسم كاملًا">${ICON.text}</button>
         <button class="cbtn" id="btnSpeed" aria-label="السرعة"><span class="lbl">1×</span></button>
@@ -518,8 +532,7 @@
     if (b) b.innerHTML = on ? ICON.pause : ICON.play;
   }
   function onEnded() {
-    if (state.repeat) { state.audio.currentTime = 0; state.audio.play(); return; }
-    if (state.autoplay) advance(1);
+    if (state.autoplay || state.chain) advance(1);
     else { state.playing = false; setPlayIcon(false); }
   }
   function advance(d) {
@@ -527,7 +540,8 @@
     const ni = state.li + d;
     if (ni < 0) { if (state.si > 0) { state.si--; paintSection(); setLine(L.sections[state.si].lines.length - 1, state.playing); } return; }
     if (ni >= sec.lines.length) {
-      if (state.si < L.sections.length - 1) { state.si++; paintSection(); setLine(0, state.playing); }
+      if (state.repeat) { setLine(0, true); return; }
+      if (state.si < L.sections.length - 1) { state.si++; paintSection(); setLine(0, true); }
       else chainNext(L);
       return;
     }
@@ -536,30 +550,63 @@
 
   /* نهاية الدرس: ننتقل إلى الدرس التالي في المادة نفسها إن كان التشغيل التتابعي مفعّلًا */
   async function chainNext(L) {
-    if (!state.autoplay) { pause(); toast('انتهى الدرس'); return; }
+    const mode = state.chain || 'off';
+    if (mode === 'off' || mode === 'section') { pause(); toast(mode === 'section' ? 'انتهى الجزء' : 'انتهى الدرس'); return; }
+    if (mode === 'lesson') { pause(); toast('انتهى الدرس'); return; }
     try {
       const subs = await getSubjects();
       const sub = subs.find(x => x.lessons.some(l => l.id === L.id));
       const i = sub ? sub.lessons.findIndex(l => l.id === L.id) : -1;
+      const cov = (await getAudioCover()) || {};
+      const ok = id => cov[id] && cov[id][0];
       const nx = sub && i >= 0 ? sub.lessons[i + 1] : null;
-      if (nx) {
-        const cov = (await getAudioCover()) || {};
-        if (!cov[nx.id] || !cov[nx.id][0]) { pause(); toast('الدرس التالي بلا صوت بعد'); return; }
+      if (nx && ok(nx.id)) {
         toast('الدرس التالي: ' + String(nx.title).replace(/^الدرس\s*\d+\s*[:：]\s*/, ''));
         state.chainPlay = true;
         go('#/l/' + nx.id);
         return;
       }
+      const si = subs.findIndex(x => x.key === (sub && sub.key));
+      for (let k = si + 1; k < subs.length; k++) {
+        const first = (subs[k].lessons || []).find(l => ok(l.id));
+        if (first) {
+          toast('المادة التالية: ' + subs[k].name);
+          state.chainPlay = true;
+          go('#/l/' + first.id);
+          return;
+        }
+      }
       pause();
-      toast('انتهت المادة');
+      toast('انتهت المواد');
     } catch (e) { pause(); toast('انتهى الدرس'); }
+  }
+
+  function setChain(mode) {
+    state.chain = mode || 'off';
+    const el = $('#chainState');
+    if (el) {
+      el.hidden = !mode;
+      el.textContent = mode === 'all' ? 'تشغيل متصل: المادة كاملة' : mode === 'lesson' ? 'تشغيل متصل: الدرس كاملًا' : mode === 'section' ? 'تشغيل متصل: الجزء كاملًا' : '';
+    }
+  }
+  function playWholeLesson() {
+    setChain('lesson');
+    state.si = 0; state.li = 0;
+    paintSection(); setLine(0, true); play();
+  }
+  function playWholeSection() {
+    setChain('section');
+    setLine(0, true); play();
   }
 
   function wirePlayer() {
     $('#btnPlay').onclick = toggle;
+    if ($('#btnLessonAll')) $('#btnLessonAll').onclick = playWholeLesson;
+    if ($('#btnSecAll')) $('#btnSecAll').onclick = playWholeSection;
+    setChain(state.chain && state.chain !== 'off' ? state.chain : null);
     $('#btnPrev').onclick = () => advance(-1);
     $('#btnNext').onclick = () => { const was = state.playing; state.playing = was; advance(1); };
-    $('#btnRepeat').onclick = (e) => { state.repeat = !state.repeat; LS.set('repeat', state.repeat); e.currentTarget.classList.toggle('on', state.repeat); toast(state.repeat ? 'تكرار السطر: مُفعّل' : 'تكرار السطر: مُطفأ'); };
+    $('#btnRepeat').onclick = (e) => { state.repeat = !state.repeat; LS.set('repeat', state.repeat); e.currentTarget.classList.toggle('on', state.repeat); toast(state.repeat ? 'تكرار الجزء: مُفعّل' : 'تكرار الجزء: مُطفأ'); };
     $('#btnRepeat').classList.toggle('on', state.repeat);
     $('#btnHide').onclick = (e) => { state.hideText = !state.hideText; LS.set('hideText', state.hideText); document.documentElement.classList.toggle('hidetext', state.hideText); e.currentTarget.innerHTML = state.hideText ? ICON.eyeoff : ICON.eye; toast(state.hideText ? 'النص مخفي' : 'النص ظاهر'); };
     $('#btnHide').innerHTML = state.hideText ? ICON.eyeoff : ICON.eye;
@@ -807,6 +854,9 @@
     if (!main.hasAttribute('tabindex')) main.setAttribute('tabindex', '-1');
     try { main.focus({ preventScroll: true }); } catch (e) {}
   }
+
+  /* خطّاف تشخيص للاختبار الآلي: حالة التشغيل وعنصر الصوت الحالي */
+  window.__adel = { state, get audio() { return state.audio; } };
 
   route();
 })();
