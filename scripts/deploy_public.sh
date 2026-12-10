@@ -11,6 +11,7 @@ set -euo pipefail
 
 REPO_URL="${1:?repo url required}"
 MSG="${2:-نشر موقع عادل}"
+DRY="${DRY_RUN:-0}"
 TOKEN_FILE="${ADEL_TOKEN_FILE:-/home/sandbox/.vault/github-token-instinct-sites-push-2026-12-muslim2026-fa6120/password}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 DIST="$(mktemp -d /tmp/adel-dist.XXXXXX)"
@@ -40,6 +41,15 @@ print('دروس مفقودة:', len(missing))
 if missing:
     sys.exit('نشر متوقف: ملفات دروس ناقصة')
 PY
+
+if [ "$DRY" = "1" ]; then
+  echo "== تجربة بلا نشر (DRY_RUN=1)"
+  echo "== حجم المجلد: $(du -sh "$DIST" | cut -f1)"
+  echo "== عدد الملفات: $(find "$DIST" -type f | wc -l)"
+  echo "== الأصوات: $(find "$DIST/audio" -name '*.opus' | wc -l)"
+  echo "== المسار: $DIST"
+  exit 0
+fi
 
 cd "$DIST"
 git init -q
