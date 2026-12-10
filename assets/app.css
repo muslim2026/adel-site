@@ -467,3 +467,16 @@ html[data-theme="night"] #boot-error{background:#2A1512;border-color:#5A2A22;col
 .lbtn.big{padding:12px 22px;font-size:15px;background:var(--accent);color:#fff;border-color:transparent}
 .lbtn:hover{border-color:var(--accent)}
 .chainstate{font-family:var(--font-ui);font-size:12px;color:var(--accent);border:1px solid var(--accent);padding:4px 10px;border-radius:999px}
+
+/* ===== الاختبارات النهائية وأسئلة الدرس كاملة ===== */
+.quizcta.wide{margin-top:10px}
+.examcard{margin:26px 0 8px;padding:18px 18px 14px;border:1px solid var(--line);border-radius:18px;background:var(--surface)}
+.examcard h2{margin:0 0 6px;font-family:var(--font-ui);font-size:18px}
+.examcard .t3{margin:0 0 12px;color:var(--muted);font-size:13px;line-height:1.7}
+.examlist{display:flex;flex-direction:column;gap:8px}
+.examrow{display:flex;align-items:center;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.examrow .ek{font-family:var(--font-ui);font-size:11.5px;font-weight:700;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:2px 9px;white-space:nowrap}
+.examrow .eb{flex:1;min-width:0}
+.examrow .eb b{display:block;font-size:14px;line-height:1.5}
+.examrow .eb small{color:var(--muted);font-size:12px}
+.examrow .lbtn{padding:7px 14px;font-size:13px}

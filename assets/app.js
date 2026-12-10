@@ -78,6 +78,18 @@
     catch (e) { state.cover = null; }
     return state.cover;
   }
+  async function subjectKeyFor(lessonId) {
+    const subs = await getSubjects();
+    const s = subs.find((x) => (x.lessons || []).some((l) => l.id === lessonId));
+    return s ? s.key : null;
+  }
+  async function getExams(key) {
+    if (!state.exams) state.exams = {};
+    if (state.exams[key] !== undefined) return state.exams[key];
+    try { state.exams[key] = await (await fetch('data/exams/' + key + '.json')).json(); }
+    catch (e) { state.exams[key] = null; }
+    return state.exams[key];
+  }
   async function getLesson(id) {
     if (lessonCache[id]) return lessonCache[id];
     const r = await fetch('data/lessons/' + id + '.json');
@@ -138,7 +150,6 @@
 
   function footer() {
     return `<footer class="site"><div class="wrap">
-      <div><b>موقع عادل</b> — منصة سماع وقراءة للمواد السبع، الصوت فيها مولّد من النصوص سطرًا سطرًا.</div>
       <div class="fine">الغرض الوحيد من هذا الموقع تبسيط المواد للطلبة مع اقتراب الامتحانات، وهو لا يغني عن محاضرات الأساتذة لمن فاتته، ففي أوراق الأساتذة الأصلية فوائد قد تفوت هنا، مع خالص التحية والاحترام لجهود أساتذتنا طيلة السنة.</div>
     </div></footer>`;
   }
@@ -226,6 +237,11 @@
         <div class="t2">${esc(s.teacher || '')} · ${s.lesson_count} درسًا · ${s.line_count.toLocaleString('ar-EG')} سطرًا مسموعًا</div>
         <button class="lbtn big" id="btnSubjAll" style="margin-top:14px">اسمع المادة كاملة</button>
       </section>
+      <section class="examcard" id="examCard" hidden>
+        <h2>الاختبارات النهائية للمادة</h2>
+        <p class="t3">أسئلة تحليلية خياراتها متقاربة، ومع كل خيار بيان سبب صحته أو خطئه.</p>
+        <div class="examlist" id="examList"></div>
+      </section>
       <div class="lessons" id="lessons"></div>
       ${footer()}
     </main>`;
@@ -251,6 +267,19 @@
       row.addEventListener('mouseenter', () => { if (!lessonCache[l.id]) getLesson(l.id).catch(() => {}); }, { once: true });
       box.appendChild(row);
     }
+    (async () => {
+      const ex = await getExams(s.key);
+      if (!ex || !ex.finals || !ex.finals.length) return;
+      const card = $('#examCard'), list = $('#examList');
+      if (!card || !list) return;
+      ex.finals.forEach((f) => {
+        const row = el('div', 'examrow');
+        row.innerHTML = `<span class="ek">${esc(f.kind)}</span><span class="eb"><b>${esc(f.title)}</b><small>${f.qs.length} سؤالًا</small></span><button class="lbtn">ابدأ</button>`;
+        row.querySelector('button').onclick = () => openQuiz({ title: f.title + ' — اختبار ' + f.kind, q: f.qs });
+        list.appendChild(row);
+      });
+      card.hidden = false;
+    })();
     const sb = $('#btnSubjAll');
     if (sb) sb.onclick = () => {
       const first = s.lessons.find(l => cover[l.id] && cover[l.id][0]) || s.lessons[0];
@@ -384,6 +413,26 @@
       d.querySelector('.btn').onclick = () => openQuiz(sec.quiz);
       qb.appendChild(d);
     }
+    // أسئلة الدرس كاملة: أسئلة كل الأقسام + الاختبار النهائي للدرس
+    (async () => {
+      const sk = await subjectKeyFor(L.id);
+      const ex = sk ? await getExams(sk) : null;
+      const fin = ex && ex.lessonFinals ? ex.lessonFinals[L.id] : null;
+      const applied = L.sections.reduce((a, x) => a + ((x.quiz && x.quiz.q) ? x.quiz.q.length : 0), 0);
+      const total = applied + (fin ? fin.qs.length : 0);
+      if (!total) return;
+      if (!qb.isConnected || state.lesson !== L) return;
+      const box = el('div', 'quizcta wide');
+      box.innerHTML = `<div class="qb"><b>أسئلة الدرس كاملة</b><small>${total} سؤالًا: ${applied} على أقسام الدرس${fin ? ' + ' + fin.qs.length + ' في اختباره النهائي' : ''}، مع تفسير كل جواب</small></div>
+        <button class="btn">${ICON.quiz} ابدأ</button>`;
+      box.querySelector('.btn').onclick = () => {
+        const qs = [];
+        L.sections.forEach((x) => { if (x.quiz && x.quiz.q) x.quiz.q.forEach((q) => qs.push(q)); });
+        if (fin) fin.qs.forEach((q) => qs.push(q));
+        openQuiz({ title: 'أسئلة الدرس كاملة — ' + String(L.title).replace(/^الدرس\s*\d+\s*[:：]\s*/, ''), q: qs });
+      };
+      qb.appendChild(box);
+    })();
   }
 
   function paintTranscript() {
