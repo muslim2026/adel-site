@@ -286,8 +286,8 @@
         <div class="linewrap" id="lines"></div>
       </div>
 
-      <div class="pbar">
-        <span class="audio-note" id="audioNote" hidden>الصوت لم يجهز لهذا السطر بعد</span>
+      <div class="pbar" dir="ltr">
+        <span class="audio-note" id="audioNote" dir="rtl" hidden>الصوت لم يجهز لهذا السطر بعد</span>
         <span class="t" id="tCur">0:00</span>
         <div class="rail" id="rail"><i></i></div>
         <span class="t" id="tDur">0:00</span>
