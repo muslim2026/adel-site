@@ -337,51 +337,70 @@
     if (lc) lc.textContent = (state.li + 1) + ' / ' + total;
   }
 
-  function loadAudio(autoplay) {
-    const L = state.lesson;
-    const url = lineAudioUrl(L, state.si, state.li);
-    if (!state.audio) {
-      state.audio = new Audio();
-      state.audio.preload = 'auto';
-      state.audio.addEventListener('timeupdate', () => {
-        const a = state.audio;
+  /* محرّك الصوت: عنصر لكل سطر، مع تحميل السطرين التاليين مسبقًا (تشغيل بلا فجوات) */
+  const pool = new Map();
+  function audioFor(url) {
+    let a = pool.get(url);
+    if (!a) {
+      a = new Audio();
+      a.preload = 'auto';
+      a.src = url;
+      a.addEventListener('timeupdate', () => {
+        if (a !== state.audio) return;
         $('#tCur').textContent = fmt(a.currentTime);
         $('#tDur').textContent = fmt(a.duration);
         const p = a.duration ? a.currentTime / a.duration : 0;
         $('#rail').firstElementChild.style.width = (p * 100) + '%';
       });
-      state.audio.addEventListener('ended', onEnded);
-      state.audio.addEventListener('error', onAudioError);
+      a.addEventListener('ended', () => { if (a === state.audio) onEnded(); });
+      a.addEventListener('error', () => { if (a === state.audio) onAudioError(); });
+      pool.set(url, a);
+      if (pool.size > 8) {
+        for (const [k, v] of pool) {
+          if (k !== url && v !== state.audio) { v.pause(); v.removeAttribute('src'); pool.delete(k); break; }
+        }
+      }
     }
-    const a = state.audio;
-    a.playbackRate = state.speed;
+    return a;
+  }
+
+  function loadAudio(autoplay) {
+    const L = state.lesson;
+    const url = lineAudioUrl(L, state.si, state.li);
+    if (state.audio) { try { state.audio.pause(); } catch (e) {} }
     clearTimeout(state.timer);
     $('#tCur').textContent = '0:00';
     $('#tDur').textContent = '0:00';
-    if (state.missing[url]) { onAudioError(); return; }
-    a.src = url;
-    a.load();
+    if (state.missing[url]) { state.audio = null; onAudioError(); return; }
+    const a = audioFor(url);
+    state.audio = a;
+    a.playbackRate = state.speed;
     if (autoplay) play();
     else setPlayIcon(false);
-    // preload next two
+    // تحميل السطرين التاليين مسبقًا (مع الانتقال إلى القسم التالي)
     const sec = L.sections[state.si];
-    [1, 2].forEach(k => {
+    for (let k = 1; k <= 2; k++) {
       const nx = sec.lines[state.li + k];
-      if (nx) { const p = new Audio(); p.preload = 'auto'; p.src = 'audio/' + L.id + '/' + nx.id + '.opus'; }
-    });
+      if (nx) audioFor('audio/' + L.id + '/' + nx.id + '.opus');
+      else if (k === 1 && L.sections[state.si + 1]) {
+        const f = L.sections[state.si + 1].lines[0];
+        if (f) audioFor('audio/' + L.id + '/' + f.id + '.opus');
+      }
+    }
   }
 
   function onAudioError() {
-    state.missing[state.audio && state.audio.src] = true;
+    const url = state.lesson ? lineAudioUrl(state.lesson, state.si, state.li) : null;
+    if (url) state.missing[url] = true;
     setPlayIcon(false);
     if (state.autoplay && state.playing) {
-      state.timer = setTimeout(() => advance(1), 1500);
+      state.timer = setTimeout(() => advance(1), 1200);
     }
   }
 
   function play() {
     const a = state.audio;
-    if (!a || !a.src) return;
+    if (!a || !a.getAttribute('src')) return;
     state.playing = true;
     a.playbackRate = state.speed;
     const pr = a.play();
@@ -488,7 +507,7 @@
         };
         opts.appendChild(b);
       });
-      $('#qProg', m).textContent = (i + 1) + ' / ' + quiz.q.length + (i + 1 === quiz.q.length ? '' : '');
+      $('#qProg', m).textContent = 'السؤال ' + (i + 1) + ' من ' + quiz.q.length;
       $('#qNext', m).textContent = i + 1 === quiz.q.length ? 'إغلاق' : 'التالي';
     };
     $('#qNext', m).onclick = () => { if (i + 1 < quiz.q.length) { i++; render(); } else { m.remove(); toast('أجبت ' + right + ' من ' + quiz.q.length + ' إجابة صحيحة'); } };
@@ -497,6 +516,14 @@
   }
 
   /* ---------- البحث ---------- */
+  function lessonMeta(id) {
+    if (!state.meta) {
+      state.meta = {};
+      (state.subjects || []).forEach(s => (s.lessons || []).forEach(l => { state.meta[l.id] = { t: l.title, s: s.name, n: l.n }; }));
+    }
+    return state.meta[id] || { t: id, s: '', n: '' };
+  }
+
   async function openSearch() {
     if ($('.search-overlay')) { $('.search-overlay').classList.add('open'); $('.search-overlay input').focus(); return; }
     const o = el('div', 'search-overlay open');
@@ -510,6 +537,7 @@
     $('[data-x]', o).onclick = () => o.classList.remove('open');
     o.addEventListener('click', e => { if (e.target === o) o.classList.remove('open'); });
     if (!state.search) state.search = await (await fetch('data/search.json')).json();
+    await getSubjects();
     const results = $('#results', o);
     let t = null;
     input.addEventListener('input', () => {
@@ -532,7 +560,7 @@
             // highlight on original by finding approximate position
             html = esc(txt.slice(0, idx)) + '<mark>' + esc(txt.slice(idx, idx + input.value.trim().length)) + '</mark>' + esc(txt.slice(idx + input.value.trim().length));
           }
-          b.innerHTML = `<span class="rt">${html}</span><span class="rm">${esc(h[0].replace('-', ' '))} · السطر ${h[3] + 1}</span>`;
+          b.innerHTML = `<span class="rt">${html}</span><span class="rm">${esc(lessonMeta(h[0]).s)} · الدرس ${lessonMeta(h[0]).n} · السطر ${h[3] + 1}</span>`;
           b.onclick = () => { o.classList.remove('open'); go('#/l/' + h[0] + '/' + h[2] + '/' + h[3]); };
           results.appendChild(b);
         }
@@ -561,7 +589,7 @@
   /* ---------- التوجيه ---------- */
   function go(h) { if (location.hash === h) route(); else location.hash = h; }
   async function route() {
-    if (state.audio) { state.audio.pause(); state.audio.src = ''; state.audio = null; }
+    if (state.audio) { try { state.audio.pause(); } catch (e) {} state.audio = null; }
     state.playing = false;
     const h = location.hash.replace(/^#/, '') || '/';
     const p = h.split('/').filter(Boolean);
