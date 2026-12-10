@@ -971,6 +971,858 @@
 "lesson": "arud-11",
 "md5": "d5ef842b666a190d7a07e20ece8133f1"
 },
+"arud-12-s1-l1": {
+"bytes": 28375,
+"dur": 5.907,
+"lesson": "arud-12",
+"md5": "7da6313c4da4c5daf785ea93b0105c57"
+},
+"arud-12-s1-l2": {
+"bytes": 58815,
+"dur": 13.767,
+"lesson": "arud-12",
+"md5": "bc0e986dde057ecc6e0a03c1d04c4e05"
+},
+"arud-12-s1-l3": {
+"bytes": 26783,
+"dur": 6.266,
+"lesson": "arud-12",
+"md5": "efbb2deda76fc74e6c61efe8d678b18d"
+},
+"arud-12-s1-l4": {
+"bytes": 29880,
+"dur": 7.213,
+"lesson": "arud-12",
+"md5": "9e57326eb9f698dbab55b9e1d1116684"
+},
+"arud-12-s2-l1": {
+"bytes": 11321,
+"dur": 2.767,
+"lesson": "arud-12",
+"md5": "af0175065a2d9bd701d7890f9bffd7b5"
+},
+"arud-12-s2-l10": {
+"bytes": 20370,
+"dur": 4.833,
+"lesson": "arud-12",
+"md5": "831c4906c373fa6171fa1f8ea9902d46"
+},
+"arud-12-s2-l2": {
+"bytes": 47771,
+"dur": 11.687,
+"lesson": "arud-12",
+"md5": "ee05f60ee305378559f862be2cf3de0e"
+},
+"arud-12-s2-l3": {
+"bytes": 43416,
+"dur": 10.427,
+"lesson": "arud-12",
+"md5": "302cc54b5ee54a95d8802ec10139867e"
+},
+"arud-12-s2-l4": {
+"bytes": 30692,
+"dur": 7.306,
+"lesson": "arud-12",
+"md5": "2cc2e179cbdfd0c5b4f00b2cf0f4cb1f"
+},
+"arud-12-s2-l5": {
+"bytes": 43665,
+"dur": 10.486,
+"lesson": "arud-12",
+"md5": "3b6c9b35dd038871883d850590731376"
+},
+"arud-12-s2-l6": {
+"bytes": 20146,
+"dur": 4.787,
+"lesson": "arud-12",
+"md5": "b442b7eff3b42a75b91e021c7a3d4106"
+},
+"arud-12-s2-l7": {
+"bytes": 28771,
+"dur": 7.006,
+"lesson": "arud-12",
+"md5": "bd5b874244f0b2396758747d7186b2ca"
+},
+"arud-12-s2-l8": {
+"bytes": 28139,
+"dur": 6.667,
+"lesson": "arud-12",
+"md5": "5b403f11a21467ab8bbfecf0123e686e"
+},
+"arud-12-s2-l9": {
+"bytes": 31569,
+"dur": 7.546,
+"lesson": "arud-12",
+"md5": "6ca15be7c583847a8f95ddd358f65cef"
+},
+"arud-12-s3-l1": {
+"bytes": 26370,
+"dur": 6.346,
+"lesson": "arud-12",
+"md5": "d97e11ccd594682dc814a5f40ca494e8"
+},
+"arud-12-s3-l10": {
+"bytes": 31021,
+"dur": 7.646,
+"lesson": "arud-12",
+"md5": "df3fd1083fd3e9ee8683ef902eae963f"
+},
+"arud-12-s3-l11": {
+"bytes": 35465,
+"dur": 7.973,
+"lesson": "arud-12",
+"md5": "1022b6dd5decd673f8ee173d2a1e626f"
+},
+"arud-12-s3-l2": {
+"bytes": 35171,
+"dur": 8.787,
+"lesson": "arud-12",
+"md5": "75a5fa72a16af11bf51e972a514c28e7"
+},
+"arud-12-s3-l3": {
+"bytes": 33207,
+"dur": 7.907,
+"lesson": "arud-12",
+"md5": "3f23a9a0f73ccb3f7c87da7e9e58ac88"
+},
+"arud-12-s3-l4": {
+"bytes": 41254,
+"dur": 9.607,
+"lesson": "arud-12",
+"md5": "4abbe0713037cb9a9efada0959479195"
+},
+"arud-12-s3-l5": {
+"bytes": 29265,
+"dur": 7.447,
+"lesson": "arud-12",
+"md5": "18ebfb642f436dc78264b0b9a27169f0"
+},
+"arud-12-s3-l6": {
+"bytes": 26085,
+"dur": 6.487,
+"lesson": "arud-12",
+"md5": "421cb95865671009076972cc496acc57"
+},
+"arud-12-s3-l7": {
+"bytes": 21752,
+"dur": 5.207,
+"lesson": "arud-12",
+"md5": "4d018b6d65bc7568d06771d2fc97fa5f"
+},
+"arud-12-s3-l8": {
+"bytes": 31915,
+"dur": 7.686,
+"lesson": "arud-12",
+"md5": "5ebd92135f06352f07e9796c3bbe1fa2"
+},
+"arud-12-s3-l9": {
+"bytes": 22925,
+"dur": 5.667,
+"lesson": "arud-12",
+"md5": "29276be3988390125b37c1966c0db3de"
+},
+"arud-12-s4-l1": {
+"bytes": 21521,
+"dur": 5.087,
+"lesson": "arud-12",
+"md5": "d2917df0040b1ca81c92a8b853229080"
+},
+"arud-12-s4-l10": {
+"bytes": 17606,
+"dur": 4.127,
+"lesson": "arud-12",
+"md5": "6d7df34a965a55d3f2bdfa8c64c4f869"
+},
+"arud-12-s4-l11": {
+"bytes": 26340,
+"dur": 6.193,
+"lesson": "arud-12",
+"md5": "479e95d7362ab538a6fc7581c991997c"
+},
+"arud-12-s4-l12": {
+"bytes": 51867,
+"dur": 12.287,
+"lesson": "arud-12",
+"md5": "3dce63132fec40de0c229fbc021bd547"
+},
+"arud-12-s4-l2": {
+"bytes": 37158,
+"dur": 8.867,
+"lesson": "arud-12",
+"md5": "814fff1e607f8ccf993005cd78ce485b"
+},
+"arud-12-s4-l3": {
+"bytes": 19122,
+"dur": 4.587,
+"lesson": "arud-12",
+"md5": "ec629f033691af6c4f81e31670c2667d"
+},
+"arud-12-s4-l4": {
+"bytes": 46139,
+"dur": 11.027,
+"lesson": "arud-12",
+"md5": "b188fbd7a7bf16e9d7459d24363827e5"
+},
+"arud-12-s4-l5": {
+"bytes": 30321,
+"dur": 7.167,
+"lesson": "arud-12",
+"md5": "7a92aa9b658f82c66662c259b9e8462c"
+},
+"arud-12-s4-l6": {
+"bytes": 36612,
+"dur": 8.767,
+"lesson": "arud-12",
+"md5": "120e3d611b0ec21d42ce3fe2d410058b"
+},
+"arud-12-s4-l7": {
+"bytes": 21667,
+"dur": 5.186,
+"lesson": "arud-12",
+"md5": "26d98bc6f260c189118f6091c7db3454"
+},
+"arud-12-s4-l8": {
+"bytes": 38009,
+"dur": 8.546,
+"lesson": "arud-12",
+"md5": "c17e2af23fd1c570b46874fc372aed4e"
+},
+"arud-12-s4-l9": {
+"bytes": 20132,
+"dur": 4.766,
+"lesson": "arud-12",
+"md5": "1500a3559e656b1f39f7bdc3a6d67238"
+},
+"arud-12-s5-l1": {
+"bytes": 27871,
+"dur": 6.747,
+"lesson": "arud-12",
+"md5": "2bd18b89e9f4ba13b53998c8d23a9213"
+},
+"arud-12-s5-l2": {
+"bytes": 31566,
+"dur": 7.747,
+"lesson": "arud-12",
+"md5": "417fef4363aba909378246160e9401dd"
+},
+"arud-12-s5-l3": {
+"bytes": 31202,
+"dur": 7.506,
+"lesson": "arud-12",
+"md5": "bb5b08593830a62ec30e00465ecb7691"
+},
+"arud-12-s5-l4": {
+"bytes": 48394,
+"dur": 11.927,
+"lesson": "arud-12",
+"md5": "955fe3b2c972254060c0ae40942e1113"
+},
+"arud-12-s5-l5": {
+"bytes": 19045,
+"dur": 4.673,
+"lesson": "arud-12",
+"md5": "0adf844f605e2ca82bd1a839918fe074"
+},
+"arud-12-s6-l1": {
+"bytes": 37815,
+"dur": 8.986,
+"lesson": "arud-12",
+"md5": "ce57b4a100c47e91696bf95aae016ba4"
+},
+"arud-12-s6-l10": {
+"bytes": 20602,
+"dur": 4.933,
+"lesson": "arud-12",
+"md5": "28e5ca71d311118f7b46c8d14156da13"
+},
+"arud-12-s6-l11": {
+"bytes": 48381,
+"dur": 11.607,
+"lesson": "arud-12",
+"md5": "6a0e9bc28aa5baddae72aa8fcfc36414"
+},
+"arud-12-s6-l2": {
+"bytes": 31097,
+"dur": 7.386,
+"lesson": "arud-12",
+"md5": "d430409b9c007474cddbc5d8f631981e"
+},
+"arud-12-s6-l3": {
+"bytes": 25749,
+"dur": 6.127,
+"lesson": "arud-12",
+"md5": "a1301d6a51b68cb31a26b4e3b461186f"
+},
+"arud-12-s6-l4": {
+"bytes": 37071,
+"dur": 8.986,
+"lesson": "arud-12",
+"md5": "896d7de35502a94a3b1ba5e19c4815d5"
+},
+"arud-12-s6-l5": {
+"bytes": 22258,
+"dur": 5.327,
+"lesson": "arud-12",
+"md5": "028916b8573e0ec11d13fbe6549dd044"
+},
+"arud-12-s6-l6": {
+"bytes": 36494,
+"dur": 8.806,
+"lesson": "arud-12",
+"md5": "6f3db99879001462e5069f88589f35e2"
+},
+"arud-12-s6-l7": {
+"bytes": 26232,
+"dur": 6.287,
+"lesson": "arud-12",
+"md5": "a9cbdff4b47c8c8944b00da23b1cf8b1"
+},
+"arud-12-s6-l8": {
+"bytes": 33796,
+"dur": 7.987,
+"lesson": "arud-12",
+"md5": "08fbb1212945907741ea22c5a5650b03"
+},
+"arud-12-s6-l9": {
+"bytes": 19403,
+"dur": 4.646,
+"lesson": "arud-12",
+"md5": "b693475f707fbf42132de1c5e583b54b"
+},
+"arud-12-s7-l1": {
+"bytes": 18398,
+"dur": 4.386,
+"lesson": "arud-12",
+"md5": "b12fefb9acc091276a34ee30bb867e1a"
+},
+"arud-12-s7-l10": {
+"bytes": 37761,
+"dur": 8.993,
+"lesson": "arud-12",
+"md5": "c0291474791e8a906fbf764d38f96822"
+},
+"arud-12-s7-l2": {
+"bytes": 36402,
+"dur": 8.666,
+"lesson": "arud-12",
+"md5": "4b5dfcefb1f4b80e80938a7e40f5500f"
+},
+"arud-12-s7-l3": {
+"bytes": 27567,
+"dur": 6.466,
+"lesson": "arud-12",
+"md5": "208465ee0d48e7212e69ba7dc5b20716"
+},
+"arud-12-s7-l4": {
+"bytes": 17749,
+"dur": 4.247,
+"lesson": "arud-12",
+"md5": "d705917ba29f91b08971b232c79aad26"
+},
+"arud-12-s7-l5": {
+"bytes": 57959,
+"dur": 13.746,
+"lesson": "arud-12",
+"md5": "3cb184b8ee807b860be154df31cc96f7"
+},
+"arud-12-s7-l6": {
+"bytes": 42837,
+"dur": 10.226,
+"lesson": "arud-12",
+"md5": "1c32b16e3b6ca7de20af3d5afa52cabc"
+},
+"arud-12-s7-l7": {
+"bytes": 38607,
+"dur": 9.187,
+"lesson": "arud-12",
+"md5": "8422307b7f8dd48423fd61871de5a922"
+},
+"arud-12-s7-l8": {
+"bytes": 31885,
+"dur": 7.627,
+"lesson": "arud-12",
+"md5": "640b466f0369d6bbe5ee6a321f2674ab"
+},
+"arud-12-s7-l9": {
+"bytes": 40642,
+"dur": 9.726,
+"lesson": "arud-12",
+"md5": "07bda945bec8ee40f509a4f885adfdb9"
+},
+"arud-12-s8-l1": {
+"bytes": 25081,
+"dur": 6.106,
+"lesson": "arud-12",
+"md5": "8295b0b12a9110c0082299121425c68b"
+},
+"arud-12-s8-l10": {
+"bytes": 21194,
+"dur": 5.167,
+"lesson": "arud-12",
+"md5": "644b678bcac2d3f23d09ef5c0d7fdeaf"
+},
+"arud-12-s8-l11": {
+"bytes": 22674,
+"dur": 5.173,
+"lesson": "arud-12",
+"md5": "6a1d19680cc73ae505a8869f7b965f06"
+},
+"arud-12-s8-l12": {
+"bytes": 31397,
+"dur": 7.426,
+"lesson": "arud-12",
+"md5": "13ef0fd053e984e3ce54476a4677d7a9"
+},
+"arud-12-s8-l13": {
+"bytes": 47119,
+"dur": 10.826,
+"lesson": "arud-12",
+"md5": "de91918ee1c915c14941461c69a0c7ce"
+},
+"arud-12-s8-l14": {
+"bytes": 21455,
+"dur": 5.447,
+"lesson": "arud-12",
+"md5": "19598173badfe91d9f5ab2eecd740683"
+},
+"arud-12-s8-l15": {
+"bytes": 34993,
+"dur": 8.306,
+"lesson": "arud-12",
+"md5": "d7ca4ed7d16e8d21cef265a991bc8fc6"
+},
+"arud-12-s8-l16": {
+"bytes": 31653,
+"dur": 7.487,
+"lesson": "arud-12",
+"md5": "b90ecb613601efdc7309d6732719a3d9"
+},
+"arud-12-s8-l17": {
+"bytes": 33683,
+"dur": 8.187,
+"lesson": "arud-12",
+"md5": "92a721bd3a01d616d28c93aa26dca0a1"
+},
+"arud-12-s8-l18": {
+"bytes": 22558,
+"dur": 5.266,
+"lesson": "arud-12",
+"md5": "8756826128097ec0f92a4c45fde43538"
+},
+"arud-12-s8-l19": {
+"bytes": 25009,
+"dur": 6.527,
+"lesson": "arud-12",
+"md5": "271f55e1ebd0d47401678a90a59f10e1"
+},
+"arud-12-s8-l2": {
+"bytes": 33061,
+"dur": 7.947,
+"lesson": "arud-12",
+"md5": "1ff50e642961fca51ad50e2c92812655"
+},
+"arud-12-s8-l20": {
+"bytes": 38292,
+"dur": 9.507,
+"lesson": "arud-12",
+"md5": "b7839432fa0a11d4010136c30676ade6"
+},
+"arud-12-s8-l21": {
+"bytes": 9320,
+"dur": 2.366,
+"lesson": "arud-12",
+"md5": "bd3ae34e885a7223360593cb3acb27c4"
+},
+"arud-12-s8-l22": {
+"bytes": 28594,
+"dur": 7.493,
+"lesson": "arud-12",
+"md5": "abf971cfc81da2ea01cb3f62ffea7256"
+},
+"arud-12-s8-l23": {
+"bytes": 48706,
+"dur": 10.347,
+"lesson": "arud-12",
+"md5": "d07714fc32d1df2ed19eefccb05122b9"
+},
+"arud-12-s8-l24": {
+"bytes": 46905,
+"dur": 11.313,
+"lesson": "arud-12",
+"md5": "c36977480cd878e1e20ddc61d5bb3686"
+},
+"arud-12-s8-l3": {
+"bytes": 34606,
+"dur": 8.226,
+"lesson": "arud-12",
+"md5": "c696a43f4eaeafb6672badca1155da99"
+},
+"arud-12-s8-l4": {
+"bytes": 46853,
+"dur": 10.086,
+"lesson": "arud-12",
+"md5": "7820b3db3f953bfc072964b39e9f4a5b"
+},
+"arud-12-s8-l5": {
+"bytes": 26474,
+"dur": 4.966,
+"lesson": "arud-12",
+"md5": "f576bed20984de08a524a15d5856726f"
+},
+"arud-12-s8-l6": {
+"bytes": 31387,
+"dur": 7.686,
+"lesson": "arud-12",
+"md5": "ac33ab52bd6cd5d5d2f4d2f5103c05d5"
+},
+"arud-12-s8-l7": {
+"bytes": 25686,
+"dur": 6.006,
+"lesson": "arud-12",
+"md5": "cc5e946509ad532f5733fc113519183f"
+},
+"arud-12-s8-l8": {
+"bytes": 28622,
+"dur": 6.726,
+"lesson": "arud-12",
+"md5": "bbee92f12af431fb33fc5bfa9c12034a"
+},
+"arud-12-s8-l9": {
+"bytes": 34746,
+"dur": 8.267,
+"lesson": "arud-12",
+"md5": "939d84f0a5f51d2e57f8a4d9c430c848"
+},
+"arud-13-s1-l1": {
+"bytes": 14764,
+"dur": 3.506,
+"lesson": "arud-13",
+"md5": "972845421b13484d6ee622150d17cc74"
+},
+"arud-13-s1-l2": {
+"bytes": 15233,
+"dur": 3.567,
+"lesson": "arud-13",
+"md5": "b87c59e80bdbe1701102b9c927fcb24d"
+},
+"arud-13-s1-l3": {
+"bytes": 35590,
+"dur": 8.427,
+"lesson": "arud-13",
+"md5": "ec5d91193f642be358372e2145150d7e"
+},
+"arud-13-s1-l4": {
+"bytes": 28303,
+"dur": 6.806,
+"lesson": "arud-13",
+"md5": "37f947a78bf87df2b9f7b7c870ab85c7"
+},
+"arud-13-s1-l5": {
+"bytes": 33701,
+"dur": 8.173,
+"lesson": "arud-13",
+"md5": "0a79c747899f4b57e92382a13855f74a"
+},
+"arud-13-s2-l1": {
+"bytes": 24290,
+"dur": 5.827,
+"lesson": "arud-13",
+"md5": "d00f571cd989e801c2bd108c5afb9b3a"
+},
+"arud-13-s2-l10": {
+"bytes": 20989,
+"dur": 4.867,
+"lesson": "arud-13",
+"md5": "68f843b04f4b67fe0f061c26d94605b9"
+},
+"arud-13-s2-l11": {
+"bytes": 24650,
+"dur": 5.833,
+"lesson": "arud-13",
+"md5": "dc8589bc5482fb6869d329516cb78dce"
+},
+"arud-13-s2-l12": {
+"bytes": 49901,
+"dur": 11.166,
+"lesson": "arud-13",
+"md5": "70c878e854050aac8a422d8c692e6cfd"
+},
+"arud-13-s2-l13": {
+"bytes": 26461,
+"dur": 6.346,
+"lesson": "arud-13",
+"md5": "158b43ba1312a6d95222a5bf8a82cd40"
+},
+"arud-13-s2-l14": {
+"bytes": 19751,
+"dur": 4.713,
+"lesson": "arud-13",
+"md5": "5463580be679ace60fa32260b6155905"
+},
+"arud-13-s2-l2": {
+"bytes": 42264,
+"dur": 10.107,
+"lesson": "arud-13",
+"md5": "010fd28e59d3118ee5028c6308db57e8"
+},
+"arud-13-s2-l3": {
+"bytes": 8106,
+"dur": 1.966,
+"lesson": "arud-13",
+"md5": "151520abd5a6d0ec385ce873f5476a85"
+},
+"arud-13-s2-l4": {
+"bytes": 49118,
+"dur": 11.627,
+"lesson": "arud-13",
+"md5": "0d7894744b747724169f7bb12cde04b2"
+},
+"arud-13-s2-l5": {
+"bytes": 29319,
+"dur": 6.867,
+"lesson": "arud-13",
+"md5": "1016fb9c2b49bbcd227cc9f332c79505"
+},
+"arud-13-s2-l6": {
+"bytes": 21889,
+"dur": 5.127,
+"lesson": "arud-13",
+"md5": "0bf287d575a1512bccc213484ccd907c"
+},
+"arud-13-s2-l7": {
+"bytes": 37357,
+"dur": 8.806,
+"lesson": "arud-13",
+"md5": "29f2a9c81e8b53f0e814060baa08ce85"
+},
+"arud-13-s2-l8": {
+"bytes": 17008,
+"dur": 4.027,
+"lesson": "arud-13",
+"md5": "f10495798e91cb5eeec19b058dd075fc"
+},
+"arud-13-s2-l9": {
+"bytes": 18717,
+"dur": 4.346,
+"lesson": "arud-13",
+"md5": "28560763d22389eaf365da51f99a78eb"
+},
+"arud-13-s3-l1": {
+"bytes": 22433,
+"dur": 5.346,
+"lesson": "arud-13",
+"md5": "74830b343d1e3850d65a5167f10c2c57"
+},
+"arud-13-s3-l10": {
+"bytes": 41888,
+"dur": 9.986,
+"lesson": "arud-13",
+"md5": "19cb2df6aad66db7c2950ec0e102fded"
+},
+"arud-13-s3-l11": {
+"bytes": 29513,
+"dur": 7.127,
+"lesson": "arud-13",
+"md5": "bdb1c3514cad785f9a3889c5793d5ddc"
+},
+"arud-13-s3-l12": {
+"bytes": 30753,
+"dur": 7.213,
+"lesson": "arud-13",
+"md5": "39bdea42cb11e0252bba7907f6582c3a"
+},
+"arud-13-s3-l13": {
+"bytes": 17239,
+"dur": 4.127,
+"lesson": "arud-13",
+"md5": "194b720febc6cf80573687f18d690c0b"
+},
+"arud-13-s3-l14": {
+"bytes": 43654,
+"dur": 10.386,
+"lesson": "arud-13",
+"md5": "f2b39ad2bbbf90bc7fb33724e89cc557"
+},
+"arud-13-s3-l15": {
+"bytes": 14449,
+"dur": 3.486,
+"lesson": "arud-13",
+"md5": "461bfa1f876c2b01644c6473f2d040ba"
+},
+"arud-13-s3-l16": {
+"bytes": 22718,
+"dur": 5.393,
+"lesson": "arud-13",
+"md5": "95edec103730de6232f66fb09f07203f"
+},
+"arud-13-s3-l2": {
+"bytes": 33873,
+"dur": 7.867,
+"lesson": "arud-13",
+"md5": "81aa4545dd35c9ae4fdfd31ae6389d09"
+},
+"arud-13-s3-l3": {
+"bytes": 23531,
+"dur": 5.027,
+"lesson": "arud-13",
+"md5": "9497f671955abbc352d950a59ee11713"
+},
+"arud-13-s3-l4": {
+"bytes": 27649,
+"dur": 6.747,
+"lesson": "arud-13",
+"md5": "459f2776e8c990324306d65d0d28a783"
+},
+"arud-13-s3-l5": {
+"bytes": 13536,
+"dur": 3.207,
+"lesson": "arud-13",
+"md5": "b6858a7b1ec17bdcab16a3a883c75920"
+},
+"arud-13-s3-l6": {
+"bytes": 42121,
+"dur": 10.267,
+"lesson": "arud-13",
+"md5": "0dde3172f6c653d3dc6031f73ac33a76"
+},
+"arud-13-s3-l7": {
+"bytes": 25099,
+"dur": 6.127,
+"lesson": "arud-13",
+"md5": "4599dd880e76caf40fef1883465dffb4"
+},
+"arud-13-s3-l8": {
+"bytes": 27260,
+"dur": 6.447,
+"lesson": "arud-13",
+"md5": "8ef6b143c1a7a3a4db874071884fce4d"
+},
+"arud-13-s3-l9": {
+"bytes": 25879,
+"dur": 6.207,
+"lesson": "arud-13",
+"md5": "a6c4761eea7ef46a274a0c3101aa087b"
+},
+"arud-13-s4-l1": {
+"bytes": 14172,
+"dur": 3.346,
+"lesson": "arud-13",
+"md5": "1533718b55c5759b74cab270a29fcb09"
+},
+"arud-13-s4-l10": {
+"bytes": 32480,
+"dur": 7.713,
+"lesson": "arud-13",
+"md5": "452eb1dd924502f7b23b35869bcfb1bf"
+},
+"arud-13-s4-l11": {
+"bytes": 62300,
+"dur": 14.607,
+"lesson": "arud-13",
+"md5": "787254e5dd024e551d5d4bbc8a6fd39b"
+},
+"arud-13-s4-l2": {
+"bytes": 26116,
+"dur": 6.186,
+"lesson": "arud-13",
+"md5": "02930dc5079a132d0500a6b10354006e"
+},
+"arud-13-s4-l3": {
+"bytes": 33332,
+"dur": 7.907,
+"lesson": "arud-13",
+"md5": "385fd1059c499c97c2b40cbbf80cce0a"
+},
+"arud-13-s4-l4": {
+"bytes": 26165,
+"dur": 6.127,
+"lesson": "arud-13",
+"md5": "4b42d04672b4924b1312f8c3749f930b"
+},
+"arud-13-s4-l5": {
+"bytes": 42344,
+"dur": 9.367,
+"lesson": "arud-13",
+"md5": "ed9f33caac0ab1c46a905024580b058e"
+},
+"arud-13-s4-l6": {
+"bytes": 36595,
+"dur": 8.746,
+"lesson": "arud-13",
+"md5": "7c21ec3f0e2d05fad9e2868e09abb830"
+},
+"arud-13-s4-l7": {
+"bytes": 33414,
+"dur": 6.846,
+"lesson": "arud-13",
+"md5": "5d40c3858c676b521553093a34489295"
+},
+"arud-13-s4-l8": {
+"bytes": 27259,
+"dur": 6.506,
+"lesson": "arud-13",
+"md5": "f2c724bc7cf9144ab204e02e1d1e9220"
+},
+"arud-13-s4-l9": {
+"bytes": 32201,
+"dur": 7.686,
+"lesson": "arud-13",
+"md5": "872b3a25db803c18df1c5b70d2bf997c"
+},
+"arud-13-s5-l1": {
+"bytes": 44002,
+"dur": 10.406,
+"lesson": "arud-13",
+"md5": "e85e2a4ab070995280cc084cb3d29f4b"
+},
+"arud-13-s5-l2": {
+"bytes": 35111,
+"dur": 8.027,
+"lesson": "arud-13",
+"md5": "5f8128ab788ca8c4514f34358569947a"
+},
+"arud-13-s5-l3": {
+"bytes": 32370,
+"dur": 7.027,
+"lesson": "arud-13",
+"md5": "e0c3b851379ecaac1fee700344015ffd"
+},
+"arud-13-s5-l4": {
+"bytes": 33623,
+"dur": 7.966,
+"lesson": "arud-13",
+"md5": "a93b87ed7846a72366d365d41a3c37ea"
+},
+"arud-13-s5-l5": {
+"bytes": 19633,
+"dur": 4.787,
+"lesson": "arud-13",
+"md5": "bc5de7438bfc96ed9afd4b090059caac"
+},
+"arud-13-s5-l6": {
+"bytes": 36273,
+"dur": 8.646,
+"lesson": "arud-13",
+"md5": "32a6db12295d4a3454844a787cd00edf"
+},
+"arud-13-s5-l7": {
+"bytes": 43650,
+"dur": 10.666,
+"lesson": "arud-13",
+"md5": "45b6005a6d2b55048d524fa139609682"
+},
+"arud-13-s5-l8": {
+"bytes": 42235,
+"dur": 9.886,
+"lesson": "arud-13",
+"md5": "68c0b2ce9cefb35e891a1b6db56db6ef"
+},
+"arud-13-s5-l9": {
+"bytes": 39914,
+"dur": 9.733,
+"lesson": "arud-13",
+"md5": "95912b885db8d67932b470e1c6d1474b"
+},
 "arud-2-s1-l1": {
 "bytes": 37979,
 "dur": 9.066,
@@ -3766,6 +4618,2484 @@
 "dur": 1.067,
 "lesson": "logic-10",
 "md5": "d8eb4d99e00ea5d14a5811528cf93488"
+},
+"logic-11-s1-l1": {
+"bytes": 58065,
+"dur": 11.287,
+"lesson": "logic-11",
+"md5": "c345e425ddf3545f4314279c404d6844"
+},
+"logic-11-s1-l2": {
+"bytes": 45264,
+"dur": 10.826,
+"lesson": "logic-11",
+"md5": "f76dfe671e60908bd21ad8f7a3e059d4"
+},
+"logic-11-s1-l3": {
+"bytes": 22040,
+"dur": 5.233,
+"lesson": "logic-11",
+"md5": "a363038db5d390de82e2a6fcf555472d"
+},
+"logic-11-s2-l1": {
+"bytes": 14864,
+"dur": 3.046,
+"lesson": "logic-11",
+"md5": "51d9e88b210bdecad93504833e4605f5"
+},
+"logic-11-s2-l2": {
+"bytes": 23249,
+"dur": 4.886,
+"lesson": "logic-11",
+"md5": "2c83d8b40eb523c6d219b93ae077b512"
+},
+"logic-11-s2-l3": {
+"bytes": 20374,
+"dur": 4.926,
+"lesson": "logic-11",
+"md5": "0ab4b870f45121f0331d5210ebe6df2b"
+},
+"logic-11-s2-l4": {
+"bytes": 47996,
+"dur": 11.326,
+"lesson": "logic-11",
+"md5": "4c20c4de0e8f9aa5862fc8605a8c9e40"
+},
+"logic-11-s2-l5": {
+"bytes": 12121,
+"dur": 2.906,
+"lesson": "logic-11",
+"md5": "8794654b25be086178392798aa9e2728"
+},
+"logic-11-s2-l6": {
+"bytes": 13011,
+"dur": 3.147,
+"lesson": "logic-11",
+"md5": "2f235088b2d91093df084753f35eade1"
+},
+"logic-11-s2-l7": {
+"bytes": 41060,
+"dur": 9.927,
+"lesson": "logic-11",
+"md5": "f2cf3b14ee815a7475b6788e30326819"
+},
+"logic-11-s2-l8": {
+"bytes": 12363,
+"dur": 3.046,
+"lesson": "logic-11",
+"md5": "58103d5b3dbd48002b2b6d629d5d09a8"
+},
+"logic-11-s2-l9": {
+"bytes": 40866,
+"dur": 9.653,
+"lesson": "logic-11",
+"md5": "4383378f1d64a9b5d8d3dc1eaa5ec1b5"
+},
+"logic-11-s3-l1": {
+"bytes": 14292,
+"dur": 3.526,
+"lesson": "logic-11",
+"md5": "882b0b23be0315f1f7f55acf9c5957f7"
+},
+"logic-11-s3-l10": {
+"bytes": 53925,
+"dur": 12.966,
+"lesson": "logic-11",
+"md5": "520b095c5b44f4a9837b4984a04d72f3"
+},
+"logic-11-s3-l11": {
+"bytes": 22306,
+"dur": 5.327,
+"lesson": "logic-11",
+"md5": "ff444e6f7c48d7ec275380ec01c4c435"
+},
+"logic-11-s3-l12": {
+"bytes": 21869,
+"dur": 5.233,
+"lesson": "logic-11",
+"md5": "089dd8802a103a054e902b5a3b0f1c80"
+},
+"logic-11-s3-l13": {
+"bytes": 20807,
+"dur": 5.167,
+"lesson": "logic-11",
+"md5": "99ba83ab8977efb0b3f3b4da7cb28f85"
+},
+"logic-11-s3-l14": {
+"bytes": 34197,
+"dur": 8.267,
+"lesson": "logic-11",
+"md5": "0639f15589ad4c7e6a4c450083d9514f"
+},
+"logic-11-s3-l15": {
+"bytes": 53177,
+"dur": 12.713,
+"lesson": "logic-11",
+"md5": "0df7dd0c8201431c61ca8d26521e3a11"
+},
+"logic-11-s3-l2": {
+"bytes": 36299,
+"dur": 7.966,
+"lesson": "logic-11",
+"md5": "1ef77e7001c8758d8f77ed05df3cf8e2"
+},
+"logic-11-s3-l3": {
+"bytes": 25986,
+"dur": 6.247,
+"lesson": "logic-11",
+"md5": "dba2e7f637988af160d69c54aa1e2488"
+},
+"logic-11-s3-l4": {
+"bytes": 54287,
+"dur": 13.246,
+"lesson": "logic-11",
+"md5": "5e38b4c9f6a8bb6b04976c7387398be7"
+},
+"logic-11-s3-l5": {
+"bytes": 16792,
+"dur": 4.247,
+"lesson": "logic-11",
+"md5": "338f627e6ad6bc70344b8ba5a1f52c01"
+},
+"logic-11-s3-l6": {
+"bytes": 38693,
+"dur": 8.566,
+"lesson": "logic-11",
+"md5": "d31e70ca2b8b93947b7910321f63266f"
+},
+"logic-11-s3-l7": {
+"bytes": 17757,
+"dur": 4.207,
+"lesson": "logic-11",
+"md5": "0d9d69c1fee1b98cbb107b3d80344f37"
+},
+"logic-11-s3-l8": {
+"bytes": 16194,
+"dur": 3.926,
+"lesson": "logic-11",
+"md5": "83be82df3e76fdf7e4af7c042875ed24"
+},
+"logic-11-s3-l9": {
+"bytes": 13665,
+"dur": 3.346,
+"lesson": "logic-11",
+"md5": "7e6831653fb9ff15b4a441c882dd62ab"
+},
+"logic-11-s4-l1": {
+"bytes": 14206,
+"dur": 3.067,
+"lesson": "logic-11",
+"md5": "2e44e196f8ce1311338a98e592d8e98b"
+},
+"logic-11-s4-l10": {
+"bytes": 23691,
+"dur": 5.926,
+"lesson": "logic-11",
+"md5": "f29f7e4924fd62635a1d0ec652ada662"
+},
+"logic-11-s4-l11": {
+"bytes": 11282,
+"dur": 2.826,
+"lesson": "logic-11",
+"md5": "0770c65383005322a81bd2877bf3f34f"
+},
+"logic-11-s4-l12": {
+"bytes": 14917,
+"dur": 3.767,
+"lesson": "logic-11",
+"md5": "ecee3ea7d0687d3cb18765fc36a181ff"
+},
+"logic-11-s4-l13": {
+"bytes": 7211,
+"dur": 1.806,
+"lesson": "logic-11",
+"md5": "8c70e7dc8981fece231546a1e08c20f6"
+},
+"logic-11-s4-l14": {
+"bytes": 49830,
+"dur": 12.133,
+"lesson": "logic-11",
+"md5": "d955952119efc1011393e1f4be575d6d"
+},
+"logic-11-s4-l15": {
+"bytes": 22595,
+"dur": 5.327,
+"lesson": "logic-11",
+"md5": "55a4b576c01fa5a89f427454953c4327"
+},
+"logic-11-s4-l16": {
+"bytes": 34744,
+"dur": 8.666,
+"lesson": "logic-11",
+"md5": "b673cb638b8be199facc3f9b4da5decb"
+},
+"logic-11-s4-l17": {
+"bytes": 40345,
+"dur": 9.633,
+"lesson": "logic-11",
+"md5": "eb2f0f1f6e860df8f3d70549600b95ff"
+},
+"logic-11-s4-l2": {
+"bytes": 19358,
+"dur": 4.726,
+"lesson": "logic-11",
+"md5": "8a4bdd3fd9af207d86c9906ab414f34e"
+},
+"logic-11-s4-l3": {
+"bytes": 26111,
+"dur": 6.367,
+"lesson": "logic-11",
+"md5": "6cb04d42751a5a8d8d3c78c43a13b841"
+},
+"logic-11-s4-l4": {
+"bytes": 29004,
+"dur": 7.226,
+"lesson": "logic-11",
+"md5": "c2d9af434c75b76181d82a4070f7d22f"
+},
+"logic-11-s4-l5": {
+"bytes": 15766,
+"dur": 3.826,
+"lesson": "logic-11",
+"md5": "35e91c30cb3f84f8fc426451c1205396"
+},
+"logic-11-s4-l6": {
+"bytes": 6803,
+"dur": 1.687,
+"lesson": "logic-11",
+"md5": "f3b95197eadae158d4a10238eaa5b6e6"
+},
+"logic-11-s4-l7": {
+"bytes": 24411,
+"dur": 6.087,
+"lesson": "logic-11",
+"md5": "9c98355a89076dfdf8b3e58da0be55ff"
+},
+"logic-11-s4-l8": {
+"bytes": 9999,
+"dur": 2.386,
+"lesson": "logic-11",
+"md5": "338226a61fab6efc4afd951cbf5c1b18"
+},
+"logic-11-s4-l9": {
+"bytes": 34757,
+"dur": 8.267,
+"lesson": "logic-11",
+"md5": "a85d4926016a63f5b60f82487214f266"
+},
+"logic-11-s5-l1": {
+"bytes": 15132,
+"dur": 3.207,
+"lesson": "logic-11",
+"md5": "ef1d08e66339ff4ab0703920593b5c1c"
+},
+"logic-11-s5-l2": {
+"bytes": 44099,
+"dur": 10.146,
+"lesson": "logic-11",
+"md5": "460ea2905245e7248e557a1ddafdfd69"
+},
+"logic-11-s5-l3": {
+"bytes": 26730,
+"dur": 6.386,
+"lesson": "logic-11",
+"md5": "ecd003e550134337982173cc3ab3a9f7"
+},
+"logic-11-s5-l4": {
+"bytes": 11052,
+"dur": 2.707,
+"lesson": "logic-11",
+"md5": "fd4d56727aa82770e521c91699bd0907"
+},
+"logic-11-s5-l5": {
+"bytes": 28370,
+"dur": 6.886,
+"lesson": "logic-11",
+"md5": "7ecab1bd33c5d39e5251bf2d737cf464"
+},
+"logic-11-s5-l6": {
+"bytes": 48992,
+"dur": 11.913,
+"lesson": "logic-11",
+"md5": "41ea9d87ecbcfb83d5e665d5f9f90362"
+},
+"logic-11-s6-l1": {
+"bytes": 24364,
+"dur": 5.947,
+"lesson": "logic-11",
+"md5": "d725d4fd3fac1a9e50559a23a03e131c"
+},
+"logic-11-s6-l10": {
+"bytes": 27924,
+"dur": 6.907,
+"lesson": "logic-11",
+"md5": "430a381d673e643c9b4d6a597f1a2f75"
+},
+"logic-11-s6-l11": {
+"bytes": 27626,
+"dur": 6.713,
+"lesson": "logic-11",
+"md5": "40d68cda6268893a2e935b5802ac556e"
+},
+"logic-11-s6-l2": {
+"bytes": 27060,
+"dur": 6.506,
+"lesson": "logic-11",
+"md5": "85976b8e98e5f9224cd74778d12b70c3"
+},
+"logic-11-s6-l3": {
+"bytes": 23347,
+"dur": 5.707,
+"lesson": "logic-11",
+"md5": "383b1e598a486c94fba85e9544815e04"
+},
+"logic-11-s6-l4": {
+"bytes": 26701,
+"dur": 6.487,
+"lesson": "logic-11",
+"md5": "0a0a56aa23dd1991a3067e591dc6564d"
+},
+"logic-11-s6-l5": {
+"bytes": 20522,
+"dur": 4.686,
+"lesson": "logic-11",
+"md5": "3a6469e8ddab7687266465466341a787"
+},
+"logic-11-s6-l6": {
+"bytes": 35418,
+"dur": 8.806,
+"lesson": "logic-11",
+"md5": "d0167a1b5bacb32fb20a991116a6d527"
+},
+"logic-11-s6-l7": {
+"bytes": 12325,
+"dur": 2.906,
+"lesson": "logic-11",
+"md5": "4e3b9da76dac632a62a19dfff257c407"
+},
+"logic-11-s6-l8": {
+"bytes": 50565,
+"dur": 12.166,
+"lesson": "logic-11",
+"md5": "1334d7bbbc270bc9abdf8f520b268ebd"
+},
+"logic-11-s6-l9": {
+"bytes": 34669,
+"dur": 7.487,
+"lesson": "logic-11",
+"md5": "942cbac43f2f3b01b115bf57ccbb4199"
+},
+"logic-12-s1-l1": {
+"bytes": 39934,
+"dur": 9.527,
+"lesson": "logic-12",
+"md5": "2d2377779c53951ea782547e379e7174"
+},
+"logic-12-s1-l2": {
+"bytes": 27625,
+"dur": 6.627,
+"lesson": "logic-12",
+"md5": "e27a4bcbb2595c06d80d7ff225224992"
+},
+"logic-12-s1-l3": {
+"bytes": 22448,
+"dur": 4.846,
+"lesson": "logic-12",
+"md5": "2572cd07dbf0a0ba87e1e108be77bbd3"
+},
+"logic-12-s1-l4": {
+"bytes": 33631,
+"dur": 8.073,
+"lesson": "logic-12",
+"md5": "fd650b494bce9b13d9670ca0a56c5782"
+},
+"logic-12-s2-l1": {
+"bytes": 31696,
+"dur": 6.566,
+"lesson": "logic-12",
+"md5": "7355dc0c25217de302fd73cfde342a40"
+},
+"logic-12-s2-l10": {
+"bytes": 35214,
+"dur": 8.513,
+"lesson": "logic-12",
+"md5": "de89cb4c54fe119bfd1f85d439eda65a"
+},
+"logic-12-s2-l2": {
+"bytes": 27901,
+"dur": 6.846,
+"lesson": "logic-12",
+"md5": "a1c93950da9cb39f7552921d814796a2"
+},
+"logic-12-s2-l3": {
+"bytes": 25035,
+"dur": 6.127,
+"lesson": "logic-12",
+"md5": "d5aa433d2b249aff6fbbe13c128c8f08"
+},
+"logic-12-s2-l4": {
+"bytes": 20665,
+"dur": 4.987,
+"lesson": "logic-12",
+"md5": "b83df4c8c4b28636cc66a2f4dc62c01f"
+},
+"logic-12-s2-l5": {
+"bytes": 32128,
+"dur": 7.886,
+"lesson": "logic-12",
+"md5": "a8cafcc834a9439e4f04b804b1854ca3"
+},
+"logic-12-s2-l6": {
+"bytes": 18893,
+"dur": 4.487,
+"lesson": "logic-12",
+"md5": "299f024763b64782b964eea6b791bf66"
+},
+"logic-12-s2-l7": {
+"bytes": 24364,
+"dur": 5.907,
+"lesson": "logic-12",
+"md5": "5836034179ee34b550fecb0ddfdb68ab"
+},
+"logic-12-s2-l8": {
+"bytes": 42190,
+"dur": 10.146,
+"lesson": "logic-12",
+"md5": "fbb678d7645fc9cf46d843bf4c3223c4"
+},
+"logic-12-s2-l9": {
+"bytes": 31660,
+"dur": 7.806,
+"lesson": "logic-12",
+"md5": "73e0e8bc411c469909a4f4a4f2a9ae04"
+},
+"logic-12-s3-l1": {
+"bytes": 21910,
+"dur": 4.646,
+"lesson": "logic-12",
+"md5": "fd4524b1cc3d337658b922827b578206"
+},
+"logic-12-s3-l2": {
+"bytes": 35825,
+"dur": 8.966,
+"lesson": "logic-12",
+"md5": "60478dfbe0c897d5f6de8522de4edd71"
+},
+"logic-12-s3-l3": {
+"bytes": 20667,
+"dur": 4.827,
+"lesson": "logic-12",
+"md5": "42c71aac3630097346ba000ac63b7d89"
+},
+"logic-12-s3-l4": {
+"bytes": 33676,
+"dur": 8.287,
+"lesson": "logic-12",
+"md5": "8a5ca5c118f15abf4b5bd8f0798a73bb"
+},
+"logic-12-s3-l5": {
+"bytes": 33392,
+"dur": 7.766,
+"lesson": "logic-12",
+"md5": "9a80a4f867579771766f55dc227d7a3b"
+},
+"logic-12-s3-l6": {
+"bytes": 41457,
+"dur": 9.347,
+"lesson": "logic-12",
+"md5": "90235159185e42c988a0838bd153d7f1"
+},
+"logic-12-s3-l7": {
+"bytes": 39706,
+"dur": 9.107,
+"lesson": "logic-12",
+"md5": "109ce7ec32d6a382f3934598e74150f8"
+},
+"logic-12-s3-l8": {
+"bytes": 22837,
+"dur": 5.633,
+"lesson": "logic-12",
+"md5": "4e25ce1aee01fa1ff73f92d03fa4f4e5"
+},
+"logic-12-s4-l1": {
+"bytes": 36995,
+"dur": 8.966,
+"lesson": "logic-12",
+"md5": "533ce6edd081a73c6ff3e30ac987f1ee"
+},
+"logic-12-s4-l2": {
+"bytes": 26032,
+"dur": 6.346,
+"lesson": "logic-12",
+"md5": "9586345f339961c7efd657ad64600266"
+},
+"logic-12-s4-l3": {
+"bytes": 21641,
+"dur": 4.947,
+"lesson": "logic-12",
+"md5": "78f30d376da44adecd404f871598d992"
+},
+"logic-12-s4-l4": {
+"bytes": 22895,
+"dur": 5.527,
+"lesson": "logic-12",
+"md5": "c7655bbdad131bcf551465e0f60c4a57"
+},
+"logic-12-s4-l5": {
+"bytes": 33424,
+"dur": 8.027,
+"lesson": "logic-12",
+"md5": "f7091b813680630d7f8429869fa6d3c3"
+},
+"logic-12-s4-l6": {
+"bytes": 12812,
+"dur": 3.087,
+"lesson": "logic-12",
+"md5": "0f7de7124e39d74a5937962fc3016755"
+},
+"logic-12-s4-l7": {
+"bytes": 12367,
+"dur": 2.953,
+"lesson": "logic-12",
+"md5": "5f8826c8506ae480eb29911c486cfbdb"
+},
+"logic-12-s5-l1": {
+"bytes": 45918,
+"dur": 10.207,
+"lesson": "logic-12",
+"md5": "edb1e423abee3657b34e846f42e76117"
+},
+"logic-12-s5-l10": {
+"bytes": 24766,
+"dur": 5.947,
+"lesson": "logic-12",
+"md5": "f7579fe64ef1523cadce8d991d0af1ba"
+},
+"logic-12-s5-l11": {
+"bytes": 30832,
+"dur": 7.333,
+"lesson": "logic-12",
+"md5": "6fbc5d4dba14e756894ecd90a9ef9010"
+},
+"logic-12-s5-l12": {
+"bytes": 53803,
+"dur": 12.646,
+"lesson": "logic-12",
+"md5": "a49a4a4c8d844e2564c0ccaa8187223c"
+},
+"logic-12-s5-l13": {
+"bytes": 11826,
+"dur": 2.946,
+"lesson": "logic-12",
+"md5": "95c1629698ad6bf5dbf28f20a6dfa93a"
+},
+"logic-12-s5-l14": {
+"bytes": 12233,
+"dur": 2.926,
+"lesson": "logic-12",
+"md5": "b31674ce4f456ba0bc1baaa33654561d"
+},
+"logic-12-s5-l15": {
+"bytes": 25137,
+"dur": 5.993,
+"lesson": "logic-12",
+"md5": "c293c420f7ab458f6f07ee42dec6641a"
+},
+"logic-12-s5-l2": {
+"bytes": 40035,
+"dur": 9.527,
+"lesson": "logic-12",
+"md5": "748950e081f6be98d907316dc19e9f0e"
+},
+"logic-12-s5-l3": {
+"bytes": 30027,
+"dur": 7.367,
+"lesson": "logic-12",
+"md5": "c59079f65bccb7b2b18cf1bb1abf80b0"
+},
+"logic-12-s5-l4": {
+"bytes": 29635,
+"dur": 7.127,
+"lesson": "logic-12",
+"md5": "ba6150bd37b4d5ad4113eead2730dd98"
+},
+"logic-12-s5-l5": {
+"bytes": 31374,
+"dur": 7.506,
+"lesson": "logic-12",
+"md5": "c33e8a3803713be421cc81a67a8c0608"
+},
+"logic-12-s5-l6": {
+"bytes": 10929,
+"dur": 2.707,
+"lesson": "logic-12",
+"md5": "eba01e16e1000a6cc151865766d8777e"
+},
+"logic-12-s5-l7": {
+"bytes": 22081,
+"dur": 5.367,
+"lesson": "logic-12",
+"md5": "09101dfd3dfcfda5b43c6a79a5c7af3d"
+},
+"logic-12-s5-l8": {
+"bytes": 31550,
+"dur": 7.587,
+"lesson": "logic-12",
+"md5": "3acc58e91fc1831cf9b202a5e28b4125"
+},
+"logic-12-s5-l9": {
+"bytes": 25216,
+"dur": 6.046,
+"lesson": "logic-12",
+"md5": "47f6c56c255221443a5a6ac582fb644b"
+},
+"logic-12-s6-l1": {
+"bytes": 31649,
+"dur": 7.266,
+"lesson": "logic-12",
+"md5": "c9daac631805e47e117eeaab8e0c14d0"
+},
+"logic-12-s6-l10": {
+"bytes": 14915,
+"dur": 3.627,
+"lesson": "logic-12",
+"md5": "0cb25eff1111e577c5696a14662eb8f2"
+},
+"logic-12-s6-l11": {
+"bytes": 18289,
+"dur": 4.487,
+"lesson": "logic-12",
+"md5": "24a58e060d786e1a20fe9dcafde85476"
+},
+"logic-12-s6-l12": {
+"bytes": 20317,
+"dur": 4.633,
+"lesson": "logic-12",
+"md5": "25573186c29af6fbf56c525b74043c45"
+},
+"logic-12-s6-l13": {
+"bytes": 68848,
+"dur": 14.986,
+"lesson": "logic-12",
+"md5": "54934f429d8844f51955ef7980a6200c"
+},
+"logic-12-s6-l14": {
+"bytes": 34663,
+"dur": 8.593,
+"lesson": "logic-12",
+"md5": "dd357f1b33c6f6d513a084e9e9c94dab"
+},
+"logic-12-s6-l2": {
+"bytes": 31306,
+"dur": 7.426,
+"lesson": "logic-12",
+"md5": "277077565074a7fa26b0c632bcc05a5c"
+},
+"logic-12-s6-l3": {
+"bytes": 34096,
+"dur": 8.046,
+"lesson": "logic-12",
+"md5": "f2f8e85c992ec73de72118b193805419"
+},
+"logic-12-s6-l4": {
+"bytes": 32999,
+"dur": 7.926,
+"lesson": "logic-12",
+"md5": "b7176ef34c06a71df4ab61ec7ff57930"
+},
+"logic-12-s6-l5": {
+"bytes": 11362,
+"dur": 2.787,
+"lesson": "logic-12",
+"md5": "233ab97d3bc54702f1cc8f017a23a5b9"
+},
+"logic-12-s6-l6": {
+"bytes": 33112,
+"dur": 8.066,
+"lesson": "logic-12",
+"md5": "8b9f27b7102d598601a54badf5058549"
+},
+"logic-12-s6-l7": {
+"bytes": 27535,
+"dur": 6.566,
+"lesson": "logic-12",
+"md5": "59ae37a2a471e480aa9b6b4a8b2b0df9"
+},
+"logic-12-s6-l8": {
+"bytes": 19634,
+"dur": 4.707,
+"lesson": "logic-12",
+"md5": "224b4310b6696729beee08eaa3a9f6c0"
+},
+"logic-12-s6-l9": {
+"bytes": 44167,
+"dur": 10.867,
+"lesson": "logic-12",
+"md5": "ca0dcc3ee7accd8eb47103189a9ce3a9"
+},
+"logic-2-s1-l1": {
+"bytes": 47579,
+"dur": 9.546,
+"lesson": "logic-2",
+"md5": "d69f55b5d38efe399b6987d888c3a70c"
+},
+"logic-2-s1-l2": {
+"bytes": 51479,
+"dur": 12.287,
+"lesson": "logic-2",
+"md5": "8545e3ea66ff5189d952b0e09cac447e"
+},
+"logic-2-s1-l3": {
+"bytes": 35805,
+"dur": 8.753,
+"lesson": "logic-2",
+"md5": "52ed8f6920ccbc879ef68340519ebfd8"
+},
+"logic-2-s2-l1": {
+"bytes": 11122,
+"dur": 2.667,
+"lesson": "logic-2",
+"md5": "ecf9e228044948696de2c080cec3f2ee"
+},
+"logic-2-s2-l10": {
+"bytes": 34599,
+"dur": 7.886,
+"lesson": "logic-2",
+"md5": "bd17cc0b7417324dcdd05c9f2c0a6192"
+},
+"logic-2-s2-l11": {
+"bytes": 22665,
+"dur": 5.346,
+"lesson": "logic-2",
+"md5": "dbe7eebbb7b2b09c46b57da7a272e6a8"
+},
+"logic-2-s2-l12": {
+"bytes": 15093,
+"dur": 3.553,
+"lesson": "logic-2",
+"md5": "37bd723b08eafd9545eb87afa3e61209"
+},
+"logic-2-s2-l2": {
+"bytes": 38950,
+"dur": 8.287,
+"lesson": "logic-2",
+"md5": "1d1aed433593e2b56eb316fcecef2b47"
+},
+"logic-2-s2-l3": {
+"bytes": 14131,
+"dur": 3.006,
+"lesson": "logic-2",
+"md5": "3bf1e96ef0245a7b3da96e3e262a84b2"
+},
+"logic-2-s2-l4": {
+"bytes": 40380,
+"dur": 9.486,
+"lesson": "logic-2",
+"md5": "3949046e46d2a8c2897f20b43d3b6af8"
+},
+"logic-2-s2-l5": {
+"bytes": 14827,
+"dur": 3.486,
+"lesson": "logic-2",
+"md5": "be4f767515bd85ba55df0d283da656d6"
+},
+"logic-2-s2-l6": {
+"bytes": 20492,
+"dur": 5.006,
+"lesson": "logic-2",
+"md5": "29897c74bd5572cf353787b79d2532f5"
+},
+"logic-2-s2-l7": {
+"bytes": 19850,
+"dur": 4.726,
+"lesson": "logic-2",
+"md5": "3229bf27a3393db401cfa675afb95e07"
+},
+"logic-2-s2-l8": {
+"bytes": 22865,
+"dur": 5.447,
+"lesson": "logic-2",
+"md5": "76304befbd8aa999b9bcb91de3aee14f"
+},
+"logic-2-s2-l9": {
+"bytes": 12327,
+"dur": 2.986,
+"lesson": "logic-2",
+"md5": "1e1f54427e97553fe22d7d9edd9a77a1"
+},
+"logic-2-s3-l1": {
+"bytes": 20392,
+"dur": 5.046,
+"lesson": "logic-2",
+"md5": "e914d8830b0bb46b5e49319c2644fcc5"
+},
+"logic-2-s3-l10": {
+"bytes": 49887,
+"dur": 11.973,
+"lesson": "logic-2",
+"md5": "810cc667ca9eadc85c3e12743891478e"
+},
+"logic-2-s3-l2": {
+"bytes": 26878,
+"dur": 6.167,
+"lesson": "logic-2",
+"md5": "b3450e0a61448ade3f455aa874f1fb03"
+},
+"logic-2-s3-l3": {
+"bytes": 19257,
+"dur": 4.447,
+"lesson": "logic-2",
+"md5": "3e796cb465394b4ce2aeba5849353c82"
+},
+"logic-2-s3-l4": {
+"bytes": 41104,
+"dur": 9.306,
+"lesson": "logic-2",
+"md5": "f0f0e5410bca6ab25e268716e5200840"
+},
+"logic-2-s3-l5": {
+"bytes": 30737,
+"dur": 7.367,
+"lesson": "logic-2",
+"md5": "fe48c754aa08e310a835fc5277f029ab"
+},
+"logic-2-s3-l6": {
+"bytes": 29329,
+"dur": 6.827,
+"lesson": "logic-2",
+"md5": "3da6c165da7e46744827cf0a784c72f8"
+},
+"logic-2-s3-l7": {
+"bytes": 5356,
+"dur": 1.266,
+"lesson": "logic-2",
+"md5": "0f7ac361e20f8efda2148525719dd414"
+},
+"logic-2-s3-l8": {
+"bytes": 35009,
+"dur": 8.507,
+"lesson": "logic-2",
+"md5": "4804bf17641325ccdc43776a31523bf4"
+},
+"logic-2-s3-l9": {
+"bytes": 24419,
+"dur": 5.646,
+"lesson": "logic-2",
+"md5": "4e0287775b9b6b83c93e0a1f263efe58"
+},
+"logic-2-s4-l1": {
+"bytes": 18481,
+"dur": 4.487,
+"lesson": "logic-2",
+"md5": "ac7ee472eb900f5a616fc2fc2055d3ed"
+},
+"logic-2-s4-l10": {
+"bytes": 18261,
+"dur": 4.466,
+"lesson": "logic-2",
+"md5": "6c50b575013f627edf487cd6ff0191b7"
+},
+"logic-2-s4-l11": {
+"bytes": 30720,
+"dur": 7.407,
+"lesson": "logic-2",
+"md5": "20acef17460b1261cd0e88808d36a0e3"
+},
+"logic-2-s4-l12": {
+"bytes": 14816,
+"dur": 3.593,
+"lesson": "logic-2",
+"md5": "cb8f0824a48fc6811aaba2a48f300c3f"
+},
+"logic-2-s4-l13": {
+"bytes": 11800,
+"dur": 2.667,
+"lesson": "logic-2",
+"md5": "e86f9e16afb47abca5ace9e7fd3fe68b"
+},
+"logic-2-s4-l14": {
+"bytes": 13921,
+"dur": 3.386,
+"lesson": "logic-2",
+"md5": "c57dcc66b98ca64a9e59e0db85fb72a6"
+},
+"logic-2-s4-l15": {
+"bytes": 57930,
+"dur": 14.166,
+"lesson": "logic-2",
+"md5": "562b6207fd3a9913f5a335a6187fc1ee"
+},
+"logic-2-s4-l16": {
+"bytes": 20312,
+"dur": 4.987,
+"lesson": "logic-2",
+"md5": "0500bfcb6c59d6e586d429ac2506de13"
+},
+"logic-2-s4-l17": {
+"bytes": 66977,
+"dur": 16.306,
+"lesson": "logic-2",
+"md5": "b1795f0872ce684ee545a440f795f0f0"
+},
+"logic-2-s4-l18": {
+"bytes": 18403,
+"dur": 4.533,
+"lesson": "logic-2",
+"md5": "23241012eca8e58a6e138fab058858af"
+},
+"logic-2-s4-l2": {
+"bytes": 47845,
+"dur": 11.246,
+"lesson": "logic-2",
+"md5": "57dd4e3fd2ca90fe229973375dc9391d"
+},
+"logic-2-s4-l3": {
+"bytes": 48527,
+"dur": 10.787,
+"lesson": "logic-2",
+"md5": "77625fec6b305df412580906363865b7"
+},
+"logic-2-s4-l4": {
+"bytes": 23493,
+"dur": 5.747,
+"lesson": "logic-2",
+"md5": "43a231f416d133e3555bad90a575a129"
+},
+"logic-2-s4-l5": {
+"bytes": 38938,
+"dur": 9.447,
+"lesson": "logic-2",
+"md5": "24e63e9357d5dcdea58e19aae07e9a22"
+},
+"logic-2-s4-l6": {
+"bytes": 7504,
+"dur": 1.946,
+"lesson": "logic-2",
+"md5": "e27e9e7c36a0cc95a06d4d46824472a1"
+},
+"logic-2-s4-l7": {
+"bytes": 36681,
+"dur": 8.847,
+"lesson": "logic-2",
+"md5": "6f04f3bcbcfedc1c828c0fbb86a07211"
+},
+"logic-2-s4-l8": {
+"bytes": 26172,
+"dur": 6.407,
+"lesson": "logic-2",
+"md5": "329fec607fb7a99d2469c65e155427ab"
+},
+"logic-2-s4-l9": {
+"bytes": 35862,
+"dur": 8.986,
+"lesson": "logic-2",
+"md5": "c11f5dc23928d6c2eb80da4c85a518f3"
+},
+"logic-2-s5-l1": {
+"bytes": 23727,
+"dur": 5.646,
+"lesson": "logic-2",
+"md5": "2e2e221f414d8e738735a618c28d1cef"
+},
+"logic-2-s5-l10": {
+"bytes": 37111,
+"dur": 9.007,
+"lesson": "logic-2",
+"md5": "0d736c0cc04c27ff739febf0ed637c7e"
+},
+"logic-2-s5-l11": {
+"bytes": 26336,
+"dur": 6.273,
+"lesson": "logic-2",
+"md5": "57c82f96b3b1f95982b0015314698db5"
+},
+"logic-2-s5-l12": {
+"bytes": 28687,
+"dur": 6.546,
+"lesson": "logic-2",
+"md5": "37b3bc82b99eb5f874809b53b5c4be34"
+},
+"logic-2-s5-l13": {
+"bytes": 36021,
+"dur": 8.546,
+"lesson": "logic-2",
+"md5": "145d4064d7af2731aa487a57e798969b"
+},
+"logic-2-s5-l14": {
+"bytes": 32219,
+"dur": 7.653,
+"lesson": "logic-2",
+"md5": "455f68049ead5bac30cb0e6ffdaa8f7b"
+},
+"logic-2-s5-l2": {
+"bytes": 18950,
+"dur": 4.726,
+"lesson": "logic-2",
+"md5": "e3bbfa6d314947f64a2cb328512e5422"
+},
+"logic-2-s5-l3": {
+"bytes": 44433,
+"dur": 10.826,
+"lesson": "logic-2",
+"md5": "1df8971ccbbd71cc32dece43c8eaf830"
+},
+"logic-2-s5-l4": {
+"bytes": 31826,
+"dur": 7.546,
+"lesson": "logic-2",
+"md5": "ef83d56486337b0f68f7d3a9b7b8532c"
+},
+"logic-2-s5-l5": {
+"bytes": 30243,
+"dur": 7.506,
+"lesson": "logic-2",
+"md5": "a88ac3c48ec89e0562b7dd532c0b3e8d"
+},
+"logic-2-s5-l6": {
+"bytes": 29390,
+"dur": 7.247,
+"lesson": "logic-2",
+"md5": "e21fca788d88d13ddafa96c08c72f444"
+},
+"logic-2-s5-l7": {
+"bytes": 38941,
+"dur": 9.566,
+"lesson": "logic-2",
+"md5": "965fb56ba17ce9a5fa1b028da7441dd1"
+},
+"logic-2-s5-l8": {
+"bytes": 18857,
+"dur": 4.566,
+"lesson": "logic-2",
+"md5": "e46fc29a7caaceea72883fbd58df619f"
+},
+"logic-2-s5-l9": {
+"bytes": 33271,
+"dur": 7.926,
+"lesson": "logic-2",
+"md5": "7e1ad12cc7499f26d8c5278188f2ca62"
+},
+"logic-2-s6-l1": {
+"bytes": 44295,
+"dur": 10.947,
+"lesson": "logic-2",
+"md5": "2a57e54bce99baee323a96f5e2b318ed"
+},
+"logic-2-s6-l10": {
+"bytes": 11993,
+"dur": 3.046,
+"lesson": "logic-2",
+"md5": "f8afc3f36498a470d54dc6bc254a745f"
+},
+"logic-2-s6-l11": {
+"bytes": 11641,
+"dur": 2.733,
+"lesson": "logic-2",
+"md5": "0a6e1eab9918604e9baeab0c3e1c35db"
+},
+"logic-2-s6-l12": {
+"bytes": 18833,
+"dur": 4.447,
+"lesson": "logic-2",
+"md5": "3e8f90734d2ed2af0655b11605bb1168"
+},
+"logic-2-s6-l13": {
+"bytes": 33957,
+"dur": 8.046,
+"lesson": "logic-2",
+"md5": "2a28d12b6d69c5676e7f281f6b291313"
+},
+"logic-2-s6-l14": {
+"bytes": 42748,
+"dur": 9.767,
+"lesson": "logic-2",
+"md5": "a7a094473567b708ccd9d932c623c344"
+},
+"logic-2-s6-l15": {
+"bytes": 17417,
+"dur": 3.307,
+"lesson": "logic-2",
+"md5": "3c15c10314a165fd7ccb7415449b2cf1"
+},
+"logic-2-s6-l16": {
+"bytes": 56451,
+"dur": 12.046,
+"lesson": "logic-2",
+"md5": "ca04467099201d62f5387fe7e7a12417"
+},
+"logic-2-s6-l17": {
+"bytes": 34868,
+"dur": 8.187,
+"lesson": "logic-2",
+"md5": "9dd088bca02f043844fce97ec60b3c03"
+},
+"logic-2-s6-l18": {
+"bytes": 30527,
+"dur": 6.733,
+"lesson": "logic-2",
+"md5": "ed4ba2d1ef0f274c9f71d59db0e3523a"
+},
+"logic-2-s6-l2": {
+"bytes": 58440,
+"dur": 13.746,
+"lesson": "logic-2",
+"md5": "ab84eaccc15fd5aa1b781cb45714a349"
+},
+"logic-2-s6-l3": {
+"bytes": 34109,
+"dur": 8.386,
+"lesson": "logic-2",
+"md5": "cfbb68503bc08f9966d19b396af4018f"
+},
+"logic-2-s6-l4": {
+"bytes": 50731,
+"dur": 12.267,
+"lesson": "logic-2",
+"md5": "72406402f2994fa8cea7ea01ba415774"
+},
+"logic-2-s6-l5": {
+"bytes": 25957,
+"dur": 5.667,
+"lesson": "logic-2",
+"md5": "55b7c4c43b61be62ae150ff7edebf236"
+},
+"logic-2-s6-l6": {
+"bytes": 24397,
+"dur": 5.886,
+"lesson": "logic-2",
+"md5": "507bc99c3049de218aa707b39ec1688b"
+},
+"logic-2-s6-l7": {
+"bytes": 26743,
+"dur": 6.287,
+"lesson": "logic-2",
+"md5": "683b62bd96e66ef36afc3d0acc5382c3"
+},
+"logic-2-s6-l8": {
+"bytes": 28062,
+"dur": 6.686,
+"lesson": "logic-2",
+"md5": "ee045b0e1ab2dd23138f134112b6bca9"
+},
+"logic-2-s6-l9": {
+"bytes": 22112,
+"dur": 5.587,
+"lesson": "logic-2",
+"md5": "689a2e7414ae9132444b5335a3af46e3"
+},
+"logic-3-s1-l1": {
+"bytes": 41773,
+"dur": 9.986,
+"lesson": "logic-3",
+"md5": "91be7dd7827c40015876152aa8310d38"
+},
+"logic-3-s1-l2": {
+"bytes": 34688,
+"dur": 7.726,
+"lesson": "logic-3",
+"md5": "e5e1db1b3f709b8636ca8417b9f8b5a4"
+},
+"logic-3-s1-l3": {
+"bytes": 50997,
+"dur": 11.793,
+"lesson": "logic-3",
+"md5": "8db4a9e13fe2c49e3c7fbf5c5ededaf5"
+},
+"logic-3-s2-l1": {
+"bytes": 12893,
+"dur": 2.627,
+"lesson": "logic-3",
+"md5": "eeba5bf32794125dffed061e08c7018d"
+},
+"logic-3-s2-l10": {
+"bytes": 9076,
+"dur": 2.247,
+"lesson": "logic-3",
+"md5": "78ca70e9525648c2d04c42a7928b5b5f"
+},
+"logic-3-s2-l11": {
+"bytes": 20212,
+"dur": 4.813,
+"lesson": "logic-3",
+"md5": "abef3df46825bc7ed5c1a2232a1a97aa"
+},
+"logic-3-s2-l12": {
+"bytes": 24243,
+"dur": 5.867,
+"lesson": "logic-3",
+"md5": "6a83e0c81405b2854df903b8e56bf8ef"
+},
+"logic-3-s2-l13": {
+"bytes": 43100,
+"dur": 10.393,
+"lesson": "logic-3",
+"md5": "9572a121f9bc556a474e43c645036ba6"
+},
+"logic-3-s2-l2": {
+"bytes": 49947,
+"dur": 12.086,
+"lesson": "logic-3",
+"md5": "6406b3fcec5c7dc70dab07633885e489"
+},
+"logic-3-s2-l3": {
+"bytes": 42696,
+"dur": 10.146,
+"lesson": "logic-3",
+"md5": "e8e0fe8c4afc1127127c492f0a94b41a"
+},
+"logic-3-s2-l4": {
+"bytes": 16273,
+"dur": 3.906,
+"lesson": "logic-3",
+"md5": "3488dbaa5951f3d188ba50671d8a3402"
+},
+"logic-3-s2-l5": {
+"bytes": 6503,
+"dur": 1.587,
+"lesson": "logic-3",
+"md5": "9a295bd23cda39fca2f3ceb064f1ccc6"
+},
+"logic-3-s2-l6": {
+"bytes": 30188,
+"dur": 7.266,
+"lesson": "logic-3",
+"md5": "5eefbb0457c7ac565061a6ed1b52b5d9"
+},
+"logic-3-s2-l7": {
+"bytes": 26356,
+"dur": 6.346,
+"lesson": "logic-3",
+"md5": "6167c7211e443d90d2a14e85d9c5b195"
+},
+"logic-3-s2-l8": {
+"bytes": 39047,
+"dur": 9.267,
+"lesson": "logic-3",
+"md5": "c48fc13ccbc62e1681b7a84b26952992"
+},
+"logic-3-s2-l9": {
+"bytes": 43496,
+"dur": 10.226,
+"lesson": "logic-3",
+"md5": "779aea42bb6c094e4e14dda054c98e5a"
+},
+"logic-3-s3-l1": {
+"bytes": 47589,
+"dur": 11.226,
+"lesson": "logic-3",
+"md5": "93a96e66db4acbff52c16c2f25d2afa8"
+},
+"logic-3-s3-l2": {
+"bytes": 32461,
+"dur": 7.947,
+"lesson": "logic-3",
+"md5": "53ca83a75200682a4088955a408ffa00"
+},
+"logic-3-s3-l3": {
+"bytes": 51266,
+"dur": 11.886,
+"lesson": "logic-3",
+"md5": "63971fc8a43d57cf3dd58b7f948cceb6"
+},
+"logic-3-s3-l4": {
+"bytes": 38894,
+"dur": 9.246,
+"lesson": "logic-3",
+"md5": "e7277d28af7fee3b6d1e7f8aded32163"
+},
+"logic-3-s3-l5": {
+"bytes": 17984,
+"dur": 4.226,
+"lesson": "logic-3",
+"md5": "b820aa83f79980fad21558ba85e1d2eb"
+},
+"logic-3-s3-l6": {
+"bytes": 36800,
+"dur": 8.707,
+"lesson": "logic-3",
+"md5": "52e47a12bf4ac23ede10b2a2a650b911"
+},
+"logic-3-s3-l7": {
+"bytes": 32544,
+"dur": 7.046,
+"lesson": "logic-3",
+"md5": "e0fc37142c6337cabb25484867658767"
+},
+"logic-3-s3-l8": {
+"bytes": 38487,
+"dur": 9.213,
+"lesson": "logic-3",
+"md5": "b0f392dfe1aa5fa47909de4231bc4c7e"
+},
+"logic-3-s4-l1": {
+"bytes": 33789,
+"dur": 7.447,
+"lesson": "logic-3",
+"md5": "7e6b1f3790236b422f496962e75ec66d"
+},
+"logic-3-s4-l10": {
+"bytes": 5192,
+"dur": 1.246,
+"lesson": "logic-3",
+"md5": "a32d513837da2e8a39572997bd3babf1"
+},
+"logic-3-s4-l11": {
+"bytes": 55872,
+"dur": 13.107,
+"lesson": "logic-3",
+"md5": "d40d141fed5a45f2cc09c364a246eb0e"
+},
+"logic-3-s4-l12": {
+"bytes": 1872,
+"dur": 0.447,
+"lesson": "logic-3",
+"md5": "847c3ee6d8c8ed2dd7b41cba060485b4"
+},
+"logic-3-s4-l13": {
+"bytes": 28993,
+"dur": 6.893,
+"lesson": "logic-3",
+"md5": "3acdac213125933d18c2d58c1a6b2ca1"
+},
+"logic-3-s4-l14": {
+"bytes": 21117,
+"dur": 5.066,
+"lesson": "logic-3",
+"md5": "bbbb82ecf06cf1cd55d977f3f1094b4b"
+},
+"logic-3-s4-l15": {
+"bytes": 35308,
+"dur": 8.473,
+"lesson": "logic-3",
+"md5": "8f50a3cc488678eb758093407acaeaa0"
+},
+"logic-3-s4-l2": {
+"bytes": 26147,
+"dur": 6.247,
+"lesson": "logic-3",
+"md5": "a95794262ee02f1b2db43be0c5a236a9"
+},
+"logic-3-s4-l3": {
+"bytes": 14389,
+"dur": 3.366,
+"lesson": "logic-3",
+"md5": "379cd37d5b8aa0a077e17b070f83512a"
+},
+"logic-3-s4-l4": {
+"bytes": 27809,
+"dur": 6.627,
+"lesson": "logic-3",
+"md5": "606a31955fd33ca4ffee648c6bfbde3d"
+},
+"logic-3-s4-l5": {
+"bytes": 14776,
+"dur": 3.426,
+"lesson": "logic-3",
+"md5": "c1929f33f8077bc5348084047bd652a0"
+},
+"logic-3-s4-l6": {
+"bytes": 34372,
+"dur": 8.287,
+"lesson": "logic-3",
+"md5": "c55222fe04866b85ada32e3abec4cd64"
+},
+"logic-3-s4-l7": {
+"bytes": 3738,
+"dur": 0.906,
+"lesson": "logic-3",
+"md5": "4e3887d298aec945e856f9df33b2eb40"
+},
+"logic-3-s4-l8": {
+"bytes": 7428,
+"dur": 1.786,
+"lesson": "logic-3",
+"md5": "422dd6a24d5ed1f97a8ae270ebc2ee8d"
+},
+"logic-3-s4-l9": {
+"bytes": 26844,
+"dur": 6.306,
+"lesson": "logic-3",
+"md5": "3d3026c5ac59a71a7bae3bbb0acae047"
+},
+"logic-3-s5-l1": {
+"bytes": 32474,
+"dur": 7.606,
+"lesson": "logic-3",
+"md5": "aa0349fe824d627ac42e4905497a10ea"
+},
+"logic-3-s5-l2": {
+"bytes": 33323,
+"dur": 8.007,
+"lesson": "logic-3",
+"md5": "1bd55529d8fb860420cc6665652ece73"
+},
+"logic-3-s5-l3": {
+"bytes": 37937,
+"dur": 9.086,
+"lesson": "logic-3",
+"md5": "9bda1eac756f844bc820a78cc5c17aa3"
+},
+"logic-3-s5-l4": {
+"bytes": 16080,
+"dur": 3.906,
+"lesson": "logic-3",
+"md5": "50b2af03d8ccb425fac4db6df0c57322"
+},
+"logic-3-s5-l5": {
+"bytes": 17100,
+"dur": 4.106,
+"lesson": "logic-3",
+"md5": "95335bd6dff7b2b47d138e6747a0c8f5"
+},
+"logic-3-s5-l6": {
+"bytes": 19794,
+"dur": 4.686,
+"lesson": "logic-3",
+"md5": "e66f4a47373dd0c880876964c83d85cd"
+},
+"logic-3-s5-l7": {
+"bytes": 43267,
+"dur": 10.267,
+"lesson": "logic-3",
+"md5": "acfacb48e6a8a709991c215ac74c4d86"
+},
+"logic-3-s5-l8": {
+"bytes": 26627,
+"dur": 6.266,
+"lesson": "logic-3",
+"md5": "1f80dcde24e7b9ad4a57e005854a64d3"
+},
+"logic-3-s5-l9": {
+"bytes": 19213,
+"dur": 4.653,
+"lesson": "logic-3",
+"md5": "f7c3e31a07ab27132533915189c8215c"
+},
+"logic-3-s6-l1": {
+"bytes": 14740,
+"dur": 3.426,
+"lesson": "logic-3",
+"md5": "c4b35790beb7545c8561b1596188f4ba"
+},
+"logic-3-s6-l10": {
+"bytes": 16816,
+"dur": 3.687,
+"lesson": "logic-3",
+"md5": "ec7b9fda1c834ec57a630482c796e973"
+},
+"logic-3-s6-l11": {
+"bytes": 46512,
+"dur": 10.953,
+"lesson": "logic-3",
+"md5": "8ec95f08c6e737edb34991ba5c2ca8bf"
+},
+"logic-3-s6-l12": {
+"bytes": 46300,
+"dur": 11.046,
+"lesson": "logic-3",
+"md5": "36659b5c4010a6a6cb6b9cf8417e22c8"
+},
+"logic-3-s6-l13": {
+"bytes": 23074,
+"dur": 5.127,
+"lesson": "logic-3",
+"md5": "a5196a5f7ea63f0ab8dd0c4ed105301f"
+},
+"logic-3-s6-l14": {
+"bytes": 22703,
+"dur": 5.306,
+"lesson": "logic-3",
+"md5": "ef533b27ced5c160200827c3d45c2fdd"
+},
+"logic-3-s6-l15": {
+"bytes": 22802,
+"dur": 5.846,
+"lesson": "logic-3",
+"md5": "72d912387f63e07d60e42ef7cfbe0faa"
+},
+"logic-3-s6-l16": {
+"bytes": 25296,
+"dur": 6.066,
+"lesson": "logic-3",
+"md5": "89956a2e4532a581377fd38c7e89ce30"
+},
+"logic-3-s6-l17": {
+"bytes": 33112,
+"dur": 7.907,
+"lesson": "logic-3",
+"md5": "27f62e368a18fab785e4ffe4eb9482be"
+},
+"logic-3-s6-l18": {
+"bytes": 13305,
+"dur": 3.366,
+"lesson": "logic-3",
+"md5": "837261d889cd000d93db0cd5288e9457"
+},
+"logic-3-s6-l19": {
+"bytes": 29273,
+"dur": 7.027,
+"lesson": "logic-3",
+"md5": "415a92abbb3b7211e7edced4d3d77a67"
+},
+"logic-3-s6-l2": {
+"bytes": 38514,
+"dur": 8.246,
+"lesson": "logic-3",
+"md5": "2d25a3f5273693a5a7ce682a588999e8"
+},
+"logic-3-s6-l20": {
+"bytes": 20666,
+"dur": 4.926,
+"lesson": "logic-3",
+"md5": "3a8033c0e806a81ac4994422d444aff9"
+},
+"logic-3-s6-l21": {
+"bytes": 10610,
+"dur": 2.546,
+"lesson": "logic-3",
+"md5": "488854b26a66d59cb6e982f74bab8d52"
+},
+"logic-3-s6-l22": {
+"bytes": 34681,
+"dur": 8.353,
+"lesson": "logic-3",
+"md5": "a1d528c7a9644dab8cdfda216968a5e3"
+},
+"logic-3-s6-l23": {
+"bytes": 53959,
+"dur": 12.767,
+"lesson": "logic-3",
+"md5": "0645872f89f900878995ee685e73f342"
+},
+"logic-3-s6-l3": {
+"bytes": 20668,
+"dur": 4.046,
+"lesson": "logic-3",
+"md5": "8f04a61b9af1cd23a102449f9e50565b"
+},
+"logic-3-s6-l4": {
+"bytes": 34237,
+"dur": 8.246,
+"lesson": "logic-3",
+"md5": "98717a16c036f1bcaf09787aba2d5621"
+},
+"logic-3-s6-l5": {
+"bytes": 35508,
+"dur": 8.586,
+"lesson": "logic-3",
+"md5": "30a2c217ecb89797fe5366837834801b"
+},
+"logic-3-s6-l6": {
+"bytes": 32929,
+"dur": 7.787,
+"lesson": "logic-3",
+"md5": "7b1976c01ed611a956a8321437f442ba"
+},
+"logic-3-s6-l7": {
+"bytes": 30525,
+"dur": 7.027,
+"lesson": "logic-3",
+"md5": "9b0764465774d5d83a71b799e90bf466"
+},
+"logic-3-s6-l8": {
+"bytes": 23923,
+"dur": 5.806,
+"lesson": "logic-3",
+"md5": "810a04b8febe439d6ed43ddc3aed4c1a"
+},
+"logic-3-s6-l9": {
+"bytes": 26594,
+"dur": 6.106,
+"lesson": "logic-3",
+"md5": "11d28bc6cef030189846edb10c9cc959"
+},
+"logic-5-s1-l1": {
+"bytes": 46126,
+"dur": 10.666,
+"lesson": "logic-5",
+"md5": "dd9f14fd036edcda255958a37fd72b6c"
+},
+"logic-5-s1-l2": {
+"bytes": 44871,
+"dur": 10.646,
+"lesson": "logic-5",
+"md5": "fd24b3065142bac6a7b338c1cc4f2b75"
+},
+"logic-5-s1-l3": {
+"bytes": 27092,
+"dur": 6.433,
+"lesson": "logic-5",
+"md5": "88df69bf59cc0da41026b6e59af5cf80"
+},
+"logic-5-s2-l1": {
+"bytes": 13341,
+"dur": 2.707,
+"lesson": "logic-5",
+"md5": "22493bf29ab3228ac1510f7bd3284b98"
+},
+"logic-5-s2-l10": {
+"bytes": 25251,
+"dur": 5.973,
+"lesson": "logic-5",
+"md5": "4e4b80fab0a59fa710dc99d6005e2a22"
+},
+"logic-5-s2-l2": {
+"bytes": 12453,
+"dur": 2.986,
+"lesson": "logic-5",
+"md5": "ef3759e56ce23410d56ee2ffdc4b06fe"
+},
+"logic-5-s2-l3": {
+"bytes": 24404,
+"dur": 5.886,
+"lesson": "logic-5",
+"md5": "dcfa2c047a98f32b32d049374fc2a47b"
+},
+"logic-5-s2-l4": {
+"bytes": 36892,
+"dur": 8.927,
+"lesson": "logic-5",
+"md5": "635268c69e89586c09e3cbdda48343a5"
+},
+"logic-5-s2-l5": {
+"bytes": 25794,
+"dur": 6.186,
+"lesson": "logic-5",
+"md5": "9f329a7dd1cca6bd5e716a64a973b851"
+},
+"logic-5-s2-l6": {
+"bytes": 55759,
+"dur": 12.787,
+"lesson": "logic-5",
+"md5": "6c2adbfcffd284fab3f6990703af1acc"
+},
+"logic-5-s2-l7": {
+"bytes": 17677,
+"dur": 4.186,
+"lesson": "logic-5",
+"md5": "1dc2b1a8d408d5f77dcc28ff162f06c3"
+},
+"logic-5-s2-l8": {
+"bytes": 17931,
+"dur": 4.266,
+"lesson": "logic-5",
+"md5": "7d07ebb1323a7bbd319b3d2fdf7ccc61"
+},
+"logic-5-s2-l9": {
+"bytes": 47284,
+"dur": 10.166,
+"lesson": "logic-5",
+"md5": "aafe3db479f5b308d0a698fd6cdd4255"
+},
+"logic-5-s3-l1": {
+"bytes": 56793,
+"dur": 13.886,
+"lesson": "logic-5",
+"md5": "b0d35b132528466f14cf9171ab7c6d73"
+},
+"logic-5-s3-l2": {
+"bytes": 14710,
+"dur": 3.627,
+"lesson": "logic-5",
+"md5": "046704bd9cd08b38336d814afb7f9e36"
+},
+"logic-5-s3-l3": {
+"bytes": 21290,
+"dur": 5.066,
+"lesson": "logic-5",
+"md5": "6a485a668b310f52ff8b69941aee7720"
+},
+"logic-5-s3-l4": {
+"bytes": 24471,
+"dur": 6.027,
+"lesson": "logic-5",
+"md5": "096f48a7ae809b3f965b0615dc5f2a0f"
+},
+"logic-5-s3-l5": {
+"bytes": 55078,
+"dur": 13.586,
+"lesson": "logic-5",
+"md5": "fcd400f28677e5d1a7037b1c8ce73b4b"
+},
+"logic-5-s3-l6": {
+"bytes": 16725,
+"dur": 4.106,
+"lesson": "logic-5",
+"md5": "aa5fed25edd9726cddaf69625d45e3a2"
+},
+"logic-5-s3-l7": {
+"bytes": 41384,
+"dur": 9.833,
+"lesson": "logic-5",
+"md5": "87769790176f41f75c2fcf354670e2ca"
+},
+"logic-5-s4-l1": {
+"bytes": 27560,
+"dur": 6.046,
+"lesson": "logic-5",
+"md5": "8a4b8a7f291e20d922fdfb670c7dc81e"
+},
+"logic-5-s4-l2": {
+"bytes": 24653,
+"dur": 5.787,
+"lesson": "logic-5",
+"md5": "6a1ff53ed950b46b0d8556eb22c5b1e9"
+},
+"logic-5-s4-l3": {
+"bytes": 28295,
+"dur": 6.747,
+"lesson": "logic-5",
+"md5": "3d5f2ed7fb27b99be96c0cfa7386e51c"
+},
+"logic-5-s4-l4": {
+"bytes": 44740,
+"dur": 10.806,
+"lesson": "logic-5",
+"md5": "f58b0cab243758d4b347c5742af750a1"
+},
+"logic-5-s4-l5": {
+"bytes": 15599,
+"dur": 3.707,
+"lesson": "logic-5",
+"md5": "fcabe46732a5c90c3e3f80c5665c7a81"
+},
+"logic-5-s4-l6": {
+"bytes": 31895,
+"dur": 7.667,
+"lesson": "logic-5",
+"md5": "e30388c4551b0cad1c7c80a39feca866"
+},
+"logic-5-s4-l7": {
+"bytes": 23035,
+"dur": 5.527,
+"lesson": "logic-5",
+"md5": "a7275f29bc0b09698b7cd2a62a0ed615"
+},
+"logic-5-s4-l8": {
+"bytes": 42771,
+"dur": 9.853,
+"lesson": "logic-5",
+"md5": "2b8edc40968cca722eefce9437cc4109"
+},
+"logic-6-s1-l1": {
+"bytes": 43736,
+"dur": 10.246,
+"lesson": "logic-6",
+"md5": "0dde3a93667ce32a3ee03649c8092528"
+},
+"logic-6-s1-l2": {
+"bytes": 36156,
+"dur": 8.486,
+"lesson": "logic-6",
+"md5": "f013624e095b5d7cdf2a62fbd21bb648"
+},
+"logic-6-s1-l3": {
+"bytes": 39635,
+"dur": 9.493,
+"lesson": "logic-6",
+"md5": "c389dca2080ae320db15970651148c6c"
+},
+"logic-6-s2-l1": {
+"bytes": 10918,
+"dur": 2.607,
+"lesson": "logic-6",
+"md5": "8ef777aea536433a66f6b7bcef12dabb"
+},
+"logic-6-s2-l2": {
+"bytes": 26642,
+"dur": 6.287,
+"lesson": "logic-6",
+"md5": "e61b3c1f42751b27b0d1e992d34c4c4f"
+},
+"logic-6-s2-l3": {
+"bytes": 23022,
+"dur": 5.426,
+"lesson": "logic-6",
+"md5": "56cbd53e227be1d94f795bd89c85df8c"
+},
+"logic-6-s2-l4": {
+"bytes": 37471,
+"dur": 8.806,
+"lesson": "logic-6",
+"md5": "fca1145b364e901f3de908ab1d887db2"
+},
+"logic-6-s2-l5": {
+"bytes": 10583,
+"dur": 2.687,
+"lesson": "logic-6",
+"md5": "c81e55ac845b682eb70fed3bb4de3f1e"
+},
+"logic-6-s2-l6": {
+"bytes": 27866,
+"dur": 6.506,
+"lesson": "logic-6",
+"md5": "1b5f6a396cf3eeebfabe0f69bceb0e94"
+},
+"logic-6-s2-l7": {
+"bytes": 33536,
+"dur": 7.846,
+"lesson": "logic-6",
+"md5": "76d60ff76df7a686e49ba74581cb2402"
+},
+"logic-6-s2-l8": {
+"bytes": 41487,
+"dur": 9.767,
+"lesson": "logic-6",
+"md5": "4c09c9f9413cdba7631f4987c657561f"
+},
+"logic-6-s2-l9": {
+"bytes": 35987,
+"dur": 7.613,
+"lesson": "logic-6",
+"md5": "b5fd5e3ac5aa6d30ad751cef27c98d8a"
+},
+"logic-6-s3-l1": {
+"bytes": 31658,
+"dur": 7.506,
+"lesson": "logic-6",
+"md5": "dda9620f441fe98a923b761ce1120a6a"
+},
+"logic-6-s3-l2": {
+"bytes": 37268,
+"dur": 8.726,
+"lesson": "logic-6",
+"md5": "f608b1cfe01d6022eb36434f12beadea"
+},
+"logic-6-s3-l3": {
+"bytes": 16046,
+"dur": 3.866,
+"lesson": "logic-6",
+"md5": "d9a0121e88d9c05d2fc28aa62614cef5"
+},
+"logic-6-s3-l4": {
+"bytes": 42500,
+"dur": 10.127,
+"lesson": "logic-6",
+"md5": "5f2978669391461d418ebc0756a976f4"
+},
+"logic-6-s3-l5": {
+"bytes": 39344,
+"dur": 9.246,
+"lesson": "logic-6",
+"md5": "7efcd372703eaf3f04405211f36121dc"
+},
+"logic-6-s3-l6": {
+"bytes": 11940,
+"dur": 2.866,
+"lesson": "logic-6",
+"md5": "f3279aa8c864a1d2f0e7596130790fd8"
+},
+"logic-6-s3-l7": {
+"bytes": 18891,
+"dur": 4.447,
+"lesson": "logic-6",
+"md5": "e10af94e9b6e36911b58b10933575eab"
+},
+"logic-6-s3-l8": {
+"bytes": 28937,
+"dur": 6.793,
+"lesson": "logic-6",
+"md5": "bc436c9d21f7bb069a3d8c565bd4b1a6"
+},
+"logic-6-s4-l1": {
+"bytes": 16964,
+"dur": 4.027,
+"lesson": "logic-6",
+"md5": "48b012772d5b038e658fac474912cc98"
+},
+"logic-6-s4-l10": {
+"bytes": 27543,
+"dur": 6.546,
+"lesson": "logic-6",
+"md5": "23a1acb42ef3901be746f143ac5f7e05"
+},
+"logic-6-s4-l11": {
+"bytes": 23842,
+"dur": 5.587,
+"lesson": "logic-6",
+"md5": "fc3be18cda0a686a998de43b13460b2a"
+},
+"logic-6-s4-l12": {
+"bytes": 21354,
+"dur": 5.073,
+"lesson": "logic-6",
+"md5": "2df8e5e5c5081d3f97e1d4de076874f5"
+},
+"logic-6-s4-l13": {
+"bytes": 47162,
+"dur": 11.326,
+"lesson": "logic-6",
+"md5": "7dafe5c78fa542d6864428c87a3d64dc"
+},
+"logic-6-s4-l14": {
+"bytes": 43386,
+"dur": 10.287,
+"lesson": "logic-6",
+"md5": "3e93f28ec036a128df39284466574502"
+},
+"logic-6-s4-l15": {
+"bytes": 24366,
+"dur": 5.893,
+"lesson": "logic-6",
+"md5": "fed3a2f178ca2b4a47fc7b2f0ecc5c5e"
+},
+"logic-6-s4-l2": {
+"bytes": 34794,
+"dur": 8.187,
+"lesson": "logic-6",
+"md5": "a9eefea5abb941a943a89c7bd31a2cb1"
+},
+"logic-6-s4-l3": {
+"bytes": 22929,
+"dur": 5.587,
+"lesson": "logic-6",
+"md5": "665224ebe0e4b0d8aac002d352a3ecb7"
+},
+"logic-6-s4-l4": {
+"bytes": 31684,
+"dur": 6.186,
+"lesson": "logic-6",
+"md5": "9cd047eb78894d85546766157df18af0"
+},
+"logic-6-s4-l5": {
+"bytes": 13623,
+"dur": 3.187,
+"lesson": "logic-6",
+"md5": "ddeeec757fd6cfe4f082a06e27e78e3e"
+},
+"logic-6-s4-l6": {
+"bytes": 30607,
+"dur": 7.407,
+"lesson": "logic-6",
+"md5": "3c07b0f9b36c7c699effaa7db218529d"
+},
+"logic-6-s4-l7": {
+"bytes": 33704,
+"dur": 7.966,
+"lesson": "logic-6",
+"md5": "ca6808eae03ca9134a26573fa7ac8396"
+},
+"logic-6-s4-l8": {
+"bytes": 24659,
+"dur": 5.947,
+"lesson": "logic-6",
+"md5": "8ea421d2411b10bf694c13f3f5ed4b27"
+},
+"logic-6-s4-l9": {
+"bytes": 24543,
+"dur": 5.747,
+"lesson": "logic-6",
+"md5": "7aa806801f25d1feffc40d2a2697c1b2"
+},
+"logic-6-s5-l1": {
+"bytes": 17345,
+"dur": 4.266,
+"lesson": "logic-6",
+"md5": "450b611438ba4cf0bd23a7180715fa65"
+},
+"logic-6-s5-l10": {
+"bytes": 15231,
+"dur": 3.846,
+"lesson": "logic-6",
+"md5": "b06248995a28be195f169b196c92abaf"
+},
+"logic-6-s5-l11": {
+"bytes": 34500,
+"dur": 8.607,
+"lesson": "logic-6",
+"md5": "9307f40e689c075e1bb403b39d41c876"
+},
+"logic-6-s5-l12": {
+"bytes": 35802,
+"dur": 8.826,
+"lesson": "logic-6",
+"md5": "9f8529f7c9a07d75bf1b9450bdd87cb7"
+},
+"logic-6-s5-l13": {
+"bytes": 28677,
+"dur": 7.113,
+"lesson": "logic-6",
+"md5": "7554d9ec5ebf3304ad93335f365c89b9"
+},
+"logic-6-s5-l14": {
+"bytes": 31043,
+"dur": 7.646,
+"lesson": "logic-6",
+"md5": "a8b54fed0f8a6298c48cb3057cda5a86"
+},
+"logic-6-s5-l15": {
+"bytes": 32798,
+"dur": 8.027,
+"lesson": "logic-6",
+"md5": "d4df72d451594fbbeaa7e1affbcef01c"
+},
+"logic-6-s5-l16": {
+"bytes": 48568,
+"dur": 11.906,
+"lesson": "logic-6",
+"md5": "2e08c0506bc886d6cc04bfd44a235271"
+},
+"logic-6-s5-l17": {
+"bytes": 24729,
+"dur": 6.013,
+"lesson": "logic-6",
+"md5": "45a2cd41cc61b705ba842d588e1de961"
+},
+"logic-6-s5-l2": {
+"bytes": 31291,
+"dur": 7.587,
+"lesson": "logic-6",
+"md5": "48c9575bc0b2ca946ad4b658044527d6"
+},
+"logic-6-s5-l3": {
+"bytes": 29781,
+"dur": 6.907,
+"lesson": "logic-6",
+"md5": "31e4bb0ae66d50bb47d72ee496a47814"
+},
+"logic-6-s5-l4": {
+"bytes": 5523,
+"dur": 1.486,
+"lesson": "logic-6",
+"md5": "949aa8992d0e7b79e00c363510790b65"
+},
+"logic-6-s5-l5": {
+"bytes": 14797,
+"dur": 3.866,
+"lesson": "logic-6",
+"md5": "a10782666eb131a87cdbea1d27599fd6"
+},
+"logic-6-s5-l6": {
+"bytes": 28076,
+"dur": 7.066,
+"lesson": "logic-6",
+"md5": "a7737d92b4bdcef35bccf827c8461cab"
+},
+"logic-6-s5-l7": {
+"bytes": 32001,
+"dur": 7.926,
+"lesson": "logic-6",
+"md5": "a45fbc303d719e8f509f710a2247c12c"
+},
+"logic-6-s5-l8": {
+"bytes": 14561,
+"dur": 3.667,
+"lesson": "logic-6",
+"md5": "11af12174bdaf764da8c93cba9bcb8f0"
+},
+"logic-6-s5-l9": {
+"bytes": 29227,
+"dur": 7.447,
+"lesson": "logic-6",
+"md5": "5c428487ee9b2fb5317115fb5f31ae28"
+},
+"logic-6-s6-l1": {
+"bytes": 21283,
+"dur": 5.306,
+"lesson": "logic-6",
+"md5": "cf9cb96f1eba9c4d282e72a3c6768e82"
+},
+"logic-6-s6-l10": {
+"bytes": 39613,
+"dur": 9.373,
+"lesson": "logic-6",
+"md5": "e9b856abb43098e217a3a59eba1b7b0b"
+},
+"logic-6-s6-l2": {
+"bytes": 17217,
+"dur": 4.087,
+"lesson": "logic-6",
+"md5": "793db720a93d43ad46ca7e4ed1af0dc6"
+},
+"logic-6-s6-l3": {
+"bytes": 6228,
+"dur": 1.486,
+"lesson": "logic-6",
+"md5": "1d2d00223f82a23dede23e7582bb8da9"
+},
+"logic-6-s6-l4": {
+"bytes": 9739,
+"dur": 2.466,
+"lesson": "logic-6",
+"md5": "ca4b7e0aac18f07699793f821934ec91"
+},
+"logic-6-s6-l5": {
+"bytes": 13443,
+"dur": 3.167,
+"lesson": "logic-6",
+"md5": "6a9a061fd5aa43fd9aed0e4d49cbe043"
+},
+"logic-6-s6-l6": {
+"bytes": 19063,
+"dur": 4.627,
+"lesson": "logic-6",
+"md5": "a37caba5d2ebbd09b8afa984e4f6b1b6"
+},
+"logic-6-s6-l7": {
+"bytes": 17218,
+"dur": 4.207,
+"lesson": "logic-6",
+"md5": "0e63ee01e2ccffaf2579239c7c1f96dc"
+},
+"logic-6-s6-l8": {
+"bytes": 37216,
+"dur": 8.806,
+"lesson": "logic-6",
+"md5": "2d3bbe202036f858d522378e7c754b0c"
+},
+"logic-6-s6-l9": {
+"bytes": 16654,
+"dur": 3.946,
+"lesson": "logic-6",
+"md5": "bc16159a6203f8e1fc6b2f91be8437b9"
+},
+"logic-7-s1-l1": {
+"bytes": 28499,
+"dur": 5.926,
+"lesson": "logic-7",
+"md5": "4da914532749e31b4421abd772b4e7cc"
+},
+"logic-7-s1-l2": {
+"bytes": 44700,
+"dur": 10.707,
+"lesson": "logic-7",
+"md5": "6dbf862f1355170568c4f4d22cd7eeb9"
+},
+"logic-7-s1-l3": {
+"bytes": 41117,
+"dur": 9.826,
+"lesson": "logic-7",
+"md5": "757292c72eb407ce2576c1feaa2c5ad4"
+},
+"logic-7-s1-l4": {
+"bytes": 20738,
+"dur": 4.933,
+"lesson": "logic-7",
+"md5": "a172fec32abc9f34c6883a1230d02b59"
+},
+"logic-7-s2-l1": {
+"bytes": 11991,
+"dur": 2.986,
+"lesson": "logic-7",
+"md5": "375e981731aae2f16d76064101a4cd2b"
+},
+"logic-7-s2-l2": {
+"bytes": 46182,
+"dur": 11.046,
+"lesson": "logic-7",
+"md5": "5ba3ebdaeec1108e8b0476e0774c168f"
+},
+"logic-7-s2-l3": {
+"bytes": 46540,
+"dur": 11.046,
+"lesson": "logic-7",
+"md5": "7555affa03a89919456a1ff5df1005fe"
+},
+"logic-7-s2-l4": {
+"bytes": 7312,
+"dur": 1.786,
+"lesson": "logic-7",
+"md5": "d0c1181b70c1073f51eada3ae74527e6"
+},
+"logic-7-s2-l5": {
+"bytes": 22253,
+"dur": 5.327,
+"lesson": "logic-7",
+"md5": "933822a8fccd3dd8044b9989f76b54b2"
+},
+"logic-7-s2-l6": {
+"bytes": 16858,
+"dur": 4.006,
+"lesson": "logic-7",
+"md5": "24946b97215f69b85ca5917c544259dd"
+},
+"logic-7-s2-l7": {
+"bytes": 32619,
+"dur": 7.693,
+"lesson": "logic-7",
+"md5": "a31e0afe4b078e06b19987546c760bfd"
+},
+"logic-7-s3-l1": {
+"bytes": 20295,
+"dur": 5.006,
+"lesson": "logic-7",
+"md5": "9729f3fc731141d1b37841613e1beec7"
+},
+"logic-7-s3-l2": {
+"bytes": 24073,
+"dur": 5.987,
+"lesson": "logic-7",
+"md5": "7c455af949741e01bd10452d1749d6be"
+},
+"logic-7-s3-l3": {
+"bytes": 25714,
+"dur": 6.327,
+"lesson": "logic-7",
+"md5": "26259382fa347af54bd1045c859eb879"
+},
+"logic-7-s3-l4": {
+"bytes": 25352,
+"dur": 6.506,
+"lesson": "logic-7",
+"md5": "267233047db09a2823ec0eee38c4c196"
+},
+"logic-7-s3-l5": {
+"bytes": 17895,
+"dur": 4.346,
+"lesson": "logic-7",
+"md5": "04285132c0fe474bb00af1220c128258"
+},
+"logic-7-s3-l6": {
+"bytes": 15853,
+"dur": 3.546,
+"lesson": "logic-7",
+"md5": "acfdb28d5ab2439217c41f6b2fad1606"
+},
+"logic-7-s3-l7": {
+"bytes": 20946,
+"dur": 5.346,
+"lesson": "logic-7",
+"md5": "6bc4bcc4cd87d1fe0cf63ad12a296daa"
+},
+"logic-7-s3-l8": {
+"bytes": 17184,
+"dur": 4.327,
+"lesson": "logic-7",
+"md5": "cd025128615934a95ca804a77b901bd3"
+},
+"logic-7-s3-l9": {
+"bytes": 33143,
+"dur": 8.073,
+"lesson": "logic-7",
+"md5": "35ea13ff1cc8e4ad8dbd18cfbf7898f9"
+},
+"logic-7-s4-l1": {
+"bytes": 29424,
+"dur": 7.327,
+"lesson": "logic-7",
+"md5": "f78c823054a770d89770e4dbe177772c"
+},
+"logic-7-s4-l10": {
+"bytes": 42086,
+"dur": 10.127,
+"lesson": "logic-7",
+"md5": "b241df6b8795cddad13058e820c658f2"
+},
+"logic-7-s4-l11": {
+"bytes": 36573,
+"dur": 8.733,
+"lesson": "logic-7",
+"md5": "f9393d640305cadf17527921a2145211"
+},
+"logic-7-s4-l12": {
+"bytes": 33262,
+"dur": 7.907,
+"lesson": "logic-7",
+"md5": "0e98cb39ade78ffbb3e2c64cd5c42965"
+},
+"logic-7-s4-l13": {
+"bytes": 44984,
+"dur": 10.646,
+"lesson": "logic-7",
+"md5": "598c800ea14e824341dd1b9a7b483d05"
+},
+"logic-7-s4-l14": {
+"bytes": 22254,
+"dur": 5.327,
+"lesson": "logic-7",
+"md5": "0cb6df085acc83810b6d48766f82ad07"
+},
+"logic-7-s4-l15": {
+"bytes": 32138,
+"dur": 7.546,
+"lesson": "logic-7",
+"md5": "6e5a9228872c5f1ac4745c3a72a3ec69"
+},
+"logic-7-s4-l16": {
+"bytes": 53609,
+"dur": 12.653,
+"lesson": "logic-7",
+"md5": "de2ee0bfa4b6071d0b5511fbb1e5bbe0"
+},
+"logic-7-s4-l2": {
+"bytes": 28769,
+"dur": 6.867,
+"lesson": "logic-7",
+"md5": "e97f90c69995c20b421b217f2ccdc197"
+},
+"logic-7-s4-l3": {
+"bytes": 10883,
+"dur": 2.687,
+"lesson": "logic-7",
+"md5": "7014b3db84f9de8ad91fcdd0a38e783f"
+},
+"logic-7-s4-l4": {
+"bytes": 25351,
+"dur": 6.186,
+"lesson": "logic-7",
+"md5": "081b5f549b887a19620f690c96c915f1"
+},
+"logic-7-s4-l5": {
+"bytes": 32179,
+"dur": 7.846,
+"lesson": "logic-7",
+"md5": "66e39f3a4165894a95bd6ee8008cbfcd"
+},
+"logic-7-s4-l6": {
+"bytes": 30101,
+"dur": 7.006,
+"lesson": "logic-7",
+"md5": "742d7c34f121ca6053bf094942787284"
+},
+"logic-7-s4-l7": {
+"bytes": 33423,
+"dur": 8.027,
+"lesson": "logic-7",
+"md5": "8cef45b15b1d9857dc6ac8501a1cee99"
+},
+"logic-7-s4-l8": {
+"bytes": 52884,
+"dur": 12.646,
+"lesson": "logic-7",
+"md5": "5cedb0946a098f722e281c79aefa8d04"
+},
+"logic-7-s4-l9": {
+"bytes": 13076,
+"dur": 3.307,
+"lesson": "logic-7",
+"md5": "a28b807f6cd39d382fb64864b40acc38"
+},
+"logic-7-s5-l1": {
+"bytes": 30187,
+"dur": 7.186,
+"lesson": "logic-7",
+"md5": "d3885a4815103d561c0dcde174402862"
+},
+"logic-7-s5-l2": {
+"bytes": 56117,
+"dur": 12.687,
+"lesson": "logic-7",
+"md5": "3375934ef4f8e149d3718d7672bce976"
+},
+"logic-7-s5-l3": {
+"bytes": 20575,
+"dur": 4.926,
+"lesson": "logic-7",
+"md5": "9df6d0c54b81b2e2d40c7f5de5fca2d1"
+},
+"logic-7-s5-l4": {
+"bytes": 22159,
+"dur": 5.287,
+"lesson": "logic-7",
+"md5": "8f4e0b728a2f4c414ff4b542682695a1"
+},
+"logic-7-s5-l5": {
+"bytes": 10466,
+"dur": 2.506,
+"lesson": "logic-7",
+"md5": "53e804a7ba5b0ae8a9fba44e88f3b58a"
+},
+"logic-7-s5-l6": {
+"bytes": 15966,
+"dur": 3.946,
+"lesson": "logic-7",
+"md5": "8b30683ef059645f8cfa2bf5b437bd56"
+},
+"logic-7-s5-l7": {
+"bytes": 26407,
+"dur": 6.306,
+"lesson": "logic-7",
+"md5": "449c10e01a20f94ad33f5f3c1a339c22"
+},
+"logic-7-s5-l8": {
+"bytes": 45931,
+"dur": 11.093,
+"lesson": "logic-7",
+"md5": "6960cfc6f4ebff2dceadc87fd9604314"
+},
+"logic-7-s6-l1": {
+"bytes": 44502,
+"dur": 10.086,
+"lesson": "logic-7",
+"md5": "aaf2aa39d51715688a9d31bff5be9053"
+},
+"logic-7-s6-l10": {
+"bytes": 57036,
+"dur": 13.873,
+"lesson": "logic-7",
+"md5": "99166ffd44cd6ee633648b66e8d24edc"
+},
+"logic-7-s6-l11": {
+"bytes": 16545,
+"dur": 4.027,
+"lesson": "logic-7",
+"md5": "e4157e215e866c8a0281d8348f10ea24"
+},
+"logic-7-s6-l12": {
+"bytes": 13684,
+"dur": 3.307,
+"lesson": "logic-7",
+"md5": "9f848a1ac386c88154c9ec30a9030363"
+},
+"logic-7-s6-l13": {
+"bytes": 23205,
+"dur": 5.587,
+"lesson": "logic-7",
+"md5": "38fec223e60f667e8d9f3ce0b734dc30"
+},
+"logic-7-s6-l14": {
+"bytes": 23992,
+"dur": 5.833,
+"lesson": "logic-7",
+"md5": "6981578b51221e994aacbf0b1953e4a6"
+},
+"logic-7-s6-l2": {
+"bytes": 19675,
+"dur": 4.846,
+"lesson": "logic-7",
+"md5": "f9946b6678b21093e9491e3562100bc4"
+},
+"logic-7-s6-l3": {
+"bytes": 56844,
+"dur": 13.546,
+"lesson": "logic-7",
+"md5": "f2de87445425236788e7adae97f9fa11"
+},
+"logic-7-s6-l4": {
+"bytes": 23470,
+"dur": 5.466,
+"lesson": "logic-7",
+"md5": "e00d276fa55561bbf7a523dab38fe4c2"
+},
+"logic-7-s6-l5": {
+"bytes": 27307,
+"dur": 6.367,
+"lesson": "logic-7",
+"md5": "c77f043d0e0852dee856b3eff2a8dfa0"
+},
+"logic-7-s6-l6": {
+"bytes": 34857,
+"dur": 8.207,
+"lesson": "logic-7",
+"md5": "dd3f4b5639533673c0bc8026b55efc56"
+},
+"logic-7-s6-l7": {
+"bytes": 20165,
+"dur": 4.947,
+"lesson": "logic-7",
+"md5": "4c5b0353b7e7242f4ed5547758c36e78"
+},
+"logic-7-s6-l8": {
+"bytes": 42500,
+"dur": 9.986,
+"lesson": "logic-7",
+"md5": "baf077b290fb43ade72ad39009a6b8b7"
+},
+"logic-7-s6-l9": {
+"bytes": 30702,
+"dur": 7.306,
+"lesson": "logic-7",
+"md5": "8162464ba0da36a9c8a3527f6fec4f3e"
 },
 "sarf-1-s1-l1": {
 "bytes": 11639,
