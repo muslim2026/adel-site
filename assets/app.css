@@ -256,8 +256,7 @@ html.hidetext .aline:not(.cur){opacity:0}
 .cbtn.big .ic{width:26px;height:26px}
 .cbtn .lbl{font-size:11px;font-weight:600}
 
-.sections{display:flex;gap:8px;overflow-x:auto;padding:6px 0 12px;scrollbar-width:none}
-.sections::-webkit-scrollbar{display:none}
+.sections{display:flex;gap:8px;overflow-x:auto;padding:6px 0 12px;scrollbar-width:none}.sections::-webkit-scrollbar{display:none}
 .schip{
   flex:none;padding:8px 14px;border-radius:99px;background:var(--surface);border:1px solid var(--line);
   font-size:13px;color:var(--ink-2);white-space:nowrap;transition:all var(--dur) var(--ease);
@@ -266,6 +265,15 @@ html.hidetext .aline:not(.cur){opacity:0}
 .schip.on{background:var(--accent);border-color:var(--accent);color:#fff}
 .schip .n{opacity:.7;margin-inline-end:5px;font-variant-numeric:tabular-nums}
 
+.transcript{display:none;max-height:46vh;overflow:auto;margin:0 0 18px;padding:6px 2px;border-radius:var(--r-m);border:1px solid var(--line);background:var(--surface)}
+.transcript.open{display:block}
+.tline{
+  display:block;width:100%;text-align:right;padding:9px 14px;font-family:var(--font-read);
+  font-size:17px;line-height:1.95;color:var(--ink-2);border-inline-start:3px solid transparent;
+  transition:background var(--dur),color var(--dur),border-color var(--dur);
+}
+.tline:hover{background:var(--surface-2);color:var(--ink)}
+.tline.cur{color:var(--ink);font-weight:600;background:color-mix(in srgb,var(--accent) 12%,transparent);border-inline-start-color:var(--accent)}
 .quizcta{
   display:flex;align-items:center;gap:12px;padding:14px 16px;margin:4px 0 26px;border-radius:var(--r-m);
   background:color-mix(in srgb,var(--hue) 10%,var(--surface));border:1px solid color-mix(in srgb,var(--hue) 30%,var(--line));
@@ -348,16 +356,25 @@ html[dir=rtl] @keyframes slide{from{transform:translateX(-24px)}}
 .ditem:hover{background:var(--surface-2);color:var(--ink)}
 .ditem.on{background:color-mix(in srgb,var(--accent) 14%,transparent);color:var(--ink);font-weight:600}
 .ditem .dn{color:var(--muted);font-size:12px;margin-inline-end:6px}
+.drow{display:flex;flex-wrap:wrap;gap:8px}
+.dchip{padding:7px 14px;border-radius:99px;border:1px solid var(--line);background:var(--surface-2);font-size:13px;color:var(--ink-2);transition:all var(--dur) var(--ease)}
+.dchip:hover{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));color:var(--ink)}
+.dchip.on{background:var(--accent);border-color:var(--accent);color:#fff}
 
 @media (max-width:640px){
-  .stage{min-height:40vh;border-radius:var(--r-l)}
+  .stage{min-height:38vh;border-radius:var(--r-l)}
   .phead h1{font-size:16px}
-  .cbtn{width:42px;height:42px}
-  .cbtn.big{width:58px;height:58px}
+  .phead .sub{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:70vw}
+  .controls{gap:6px;padding:12px 0 6px}
+  .cbtn{width:40px;height:40px;border-radius:12px}
+  .cbtn.big{width:56px;height:56px;border-radius:18px}
+  .cbtn .lbl{font-size:10px}
+  #btnSpeed,#btnFont{display:none}
   .grid{grid-template-columns:1fr 1fr;gap:10px}
   .scard{padding:14px;min-height:150px}
   .scard h3{font-size:16px}
   .hero h1{font-size:clamp(30px,9vw,44px)}
+  .pbar .t{min-width:44px;font-size:11px}
 }
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.01ms!important;transition-duration:.01ms!important}

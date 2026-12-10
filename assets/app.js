@@ -211,6 +211,7 @@
           <circle class="bg" cx="28" cy="28" r="23"></circle>
           <circle class="fg" cx="28" cy="28" r="23" stroke-dasharray="${C}" stroke-dashoffset="${C - C * pct / 100}"></circle>
         </svg><i>${pct}%</i></span>`;
+      row.addEventListener('mouseenter', () => { if (!lessonCache[l.id]) getLesson(l.id).catch(() => {}); }, { once: true });
       box.appendChild(row);
     }
     wireCommon();
@@ -231,7 +232,7 @@
       <div class="phead">
         <div class="tt">
           <div class="k"><span class="tag">${esc(L.subject)}</span><span>الدرس ${L.n}</span></div>
-          <h1>${esc(L.title)}</h1>
+          <h1>${esc(String(L.title).replace(/^الدرس\s*\d+\s*[:：]\s*/, ''))}</h1>
           <div class="sub" id="secTitle"></div>
         </div>
         <span class="linecount" id="lineCount" dir="ltr">1 / 1</span>
@@ -254,16 +255,32 @@
         <button class="cbtn" id="btnNext" aria-label="السطر التالي">${ICON.next}</button>
         <button class="cbtn" id="btnRepeat" aria-label="تكرار السطر">${ICON.repeat}</button>
         <button class="cbtn" id="btnHide" aria-label="إخفاء النص">${ICON.eye}</button>
+        <button class="cbtn" id="btnText" aria-label="نص القسم كاملًا">${ICON.text}</button>
         <button class="cbtn" id="btnSpeed" aria-label="السرعة"><span class="lbl">1×</span></button>
         <button class="cbtn" id="btnFont" aria-label="حجم الخط"><span class="lbl">A</span></button>
       </div>
 
       <div class="sections" id="chips"></div>
+      <div class="transcript" id="transcript"></div>
       <div id="quizBox"></div>
       ${footer()}
     </main>
     <div class="drawer" id="drawer"><div class="backdrop" data-close-drawer></div>
-      <div class="panel"><h4>أقسام الدرس</h4><div id="drawerList"></div></div>
+      <div class="panel"><h4>أقسام الدرس</h4><div id="drawerList"></div>
+        <h4 style="margin-top:22px">السرعة وحجم الخط</h4>
+        <div class="drow" id="speedRow">
+          <button class="dchip" data-speed="0.75">0.75×</button>
+          <button class="dchip" data-speed="1">1×</button>
+          <button class="dchip" data-speed="1.25">1.25×</button>
+          <button class="dchip" data-speed="1.5">1.5×</button>
+        </div>
+        <div class="drow" id="fsRow" style="margin-top:8px">
+          <button class="dchip" data-fs="26">صغير</button>
+          <button class="dchip" data-fs="30">وسط</button>
+          <button class="dchip" data-fs="34">كبير</button>
+          <button class="dchip" data-fs="38">أكبر</button>
+        </div>
+      </div>
     </div>`;
 
     wirePlayer();
@@ -306,6 +323,23 @@
     }
   }
 
+  function paintTranscript() {
+    const t = $('#transcript');
+    if (!t) return;
+    const sec = state.lesson.sections[state.si];
+    t.innerHTML = '';
+    sec.lines.forEach((ln, i) => {
+      const b = el('button', 'tline' + (i === state.li ? ' cur' : ''));
+      b.textContent = ln.t;
+      b.onclick = () => setLine(i, state.playing);
+      t.appendChild(b);
+    });
+  }
+  function scrollTranscript() {
+    const c = $('#transcript .tline.cur');
+    if (c) c.scrollIntoView({ block: 'nearest' });
+  }
+
   function lineAudioUrl(L, si, li) {
     const sec = L.sections[si], ln = sec.lines[li];
     return 'audio/' + L.id + '/' + ln.id + '.opus';
@@ -323,6 +357,7 @@
     document.documentElement.style.setProperty('--fs', state.fs + 'px');
     setProg(L.id, state.si, state.li);
     updateRail();
+    if ($('#transcript') && $('#transcript').classList.contains('open')) { paintTranscript(); scrollTranscript(); }
     loadAudio(autoplay);
     if (state.li === sec.lines.length - 1) { /* CTA stays visible */ }
   }
@@ -454,7 +489,15 @@
       LS.set('fs', state.fs);
       document.documentElement.style.setProperty('--fs', state.fs + 'px');
     };
-    $('#btnDrawer').onclick = () => $('#drawer').classList.add('open');
+    $('#btnDrawer').onclick = () => { $('#drawer').classList.add('open'); markSettings(); };
+    $$('#speedRow .dchip').forEach(b => b.onclick = () => { state.speed = parseFloat(b.dataset.speed); LS.set('speed', state.speed); if (state.audio) state.audio.playbackRate = state.speed; const l = $('#btnSpeed .lbl'); if (l) l.textContent = state.speed + '×'; markSettings(); });
+    $$('#fsRow .dchip').forEach(b => b.onclick = () => { state.fs = parseInt(b.dataset.fs, 10); LS.set('fs', state.fs); document.documentElement.style.setProperty('--fs', state.fs + 'px'); markSettings(); });
+    $('#btnText').onclick = (e) => {
+      const t = $('#transcript');
+      const open = t.classList.toggle('open');
+      e.currentTarget.classList.toggle('on', open);
+      if (open) { paintTranscript(); scrollTranscript(); }
+    };
     $$('[data-close-drawer]').forEach(x => x.onclick = closeDrawer);
     $('#rail').onclick = (e) => {
       const r = e.currentTarget.getBoundingClientRect();
@@ -465,6 +508,11 @@
     document.addEventListener('keydown', keyHandler);
     wireCommon();
   }
+  function markSettings() {
+    $$('#speedRow .dchip').forEach(b => b.classList.toggle('on', parseFloat(b.dataset.speed) === state.speed));
+    $$('#fsRow .dchip').forEach(b => b.classList.toggle('on', parseInt(b.dataset.fs, 10) === state.fs));
+  }
+
   function closeDrawer() { const d = $('#drawer'); if (d) d.classList.remove('open'); }
 
   function keyHandler(e) {
