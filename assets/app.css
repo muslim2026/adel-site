@@ -409,3 +409,12 @@ html[dir=rtl] @keyframes slide{from{transform:translateX(-24px)}}
 }
 .keys span{font-size:15px;color:var(--ink-2)}
 @media(max-width:420px){.keys span{font-size:14px}.keys kbd{min-width:58px;padding:8px 6px}}
+
+/* ===== تغطية الصوت ===== */
+.cov{margin-top:16px;max-width:520px}
+.covt{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--muted);margin-bottom:6px}
+.covbar{height:6px;border-radius:99px;background:var(--surface-2);border:1px solid var(--line);overflow:hidden}
+.covbar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--accent),#C98B3E)}
+.achip{display:inline-block;margin-inline-start:6px;padding:2px 8px;border-radius:99px;font-size:11px;
+  font-weight:600;color:var(--accent-ink);background:var(--accent-soft);border:1px solid color-mix(in srgb,var(--accent) 28%,transparent);vertical-align:1px}
+.achip.on{color:#1D6B4F;background:color-mix(in srgb,#3FA796 16%,transparent);border-color:color-mix(in srgb,#3FA796 34%,transparent)}

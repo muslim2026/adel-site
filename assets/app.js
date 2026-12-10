@@ -72,6 +72,12 @@
     if (!state.subjects) state.subjects = await (await fetch('data/subjects.json')).json();
     return state.subjects;
   }
+  async function getAudioCover() {
+    if (state.cover !== undefined) return state.cover;
+    try { state.cover = await (await fetch('data/audio.json')).json(); }
+    catch (e) { state.cover = null; }
+    return state.cover;
+  }
   async function getLesson(id) {
     if (lessonCache[id]) return lessonCache[id];
     const r = await fetch('data/lessons/' + id + '.json');
@@ -156,6 +162,18 @@
         </a>`;
       } catch (e) {}
     }
+    const cover = (await getAudioCover()) || {};
+    let covHtml = '';
+    {
+      const vals = Object.values(cover);
+      const have = vals.reduce((a, v) => a + v[0], 0), tot = vals.reduce((a, v) => a + v[1], 0);
+      const doneLessons = vals.filter(v => v[0] && v[0] >= v[1]).length;
+      if (have && tot) {
+        const pct = Math.round(1000 * have / tot) / 10;
+        covHtml = `<div class="cov"><div class="covt"><span>الصوت الجاهز</span><span>${have.toLocaleString('en-US')} من ${tot.toLocaleString('en-US')} سطرًا · ${doneLessons} درسًا كاملًا</span></div>
+          <div class="covbar"><i style="width:${pct}%"></i></div></div>`;
+      }
+    }
     app.innerHTML = topbar() + `<main class="wrap">
       <section class="hero">
         <h1>اسمَع الدرس، <em>سطرًا سطرًا</em>.</h1>
@@ -166,6 +184,7 @@
           <span class="chip"><b>${totalLines.toLocaleString('ar-EG')}</b> سطرًا مسموعًا</span>
           <span class="chip">حفظ الموضع · بحث · وضع ليلي</span>
         </div>
+        ${covHtml}
         ${resumeHtml}
         <label class="searchbar">${ICON.search}<input id="homeSearch" type="search" placeholder="ابحث في كل الدروس والخطوط…" autocomplete="off"></label>
       </section>
@@ -207,6 +226,7 @@
       ${footer()}
     </main>`;
     const box = $('#lessons');
+    const cover = (await getAudioCover()) || {};
     for (const l of s.lessons) {
       const row = el('a', 'lrow');
       row.href = '#/l/' + l.id;
@@ -214,8 +234,12 @@
       const pct = p ? Math.round((p.l + 1) / Math.max(1, l.lines) * 100) : 0;
       const C = 2 * Math.PI * 23;
       const cleanTitle = String(l.title).replace(/^الدرس\s*\d+\s*[:：]\s*/, '');
+      const cv = cover[l.id];
+      const badge = !cv || !cv[0] ? '' : (cv[0] >= cv[1]
+        ? '<span class="achip on" title="الصوت جاهز لكل أسطر الدرس">صوت كامل</span>'
+        : `<span class="achip" title="الصوت جاهز لبعض الأسطر">صوت ${cv[0]}/${cv[1]}</span>`);
       row.innerHTML = `<span class="num">${l.n}</span>
-        <span class="body"><b>${esc(cleanTitle)}</b><small>${l.sections} أقسام · ${l.lines} سطرًا</small></span>
+        <span class="body"><b>${esc(cleanTitle)}</b><small>${l.sections} أقسام · ${l.lines} سطرًا${badge ? ' · ' + badge : ''}</small></span>
         <span class="progwrap"><svg class="prog ring" viewBox="0 0 56 56" width="56" height="56">
           <circle class="bg" cx="28" cy="28" r="23"></circle>
           <circle class="fg" cx="28" cy="28" r="23" stroke-dasharray="${C}" stroke-dashoffset="${C - C * pct / 100}"></circle>
