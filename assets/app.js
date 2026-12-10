@@ -425,6 +425,7 @@
 
   /* محرّك الصوت: عنصر لكل سطر، مع تحميل السطرين التاليين مسبقًا (تشغيل بلا فجوات) */
   const pool = new Map();
+  state.keep = new Set();
   function audioFor(url) {
     let a = pool.get(url);
     if (!a) {
@@ -441,10 +442,11 @@
       });
       a.addEventListener('ended', () => { if (a === state.audio) onEnded(); });
       a.addEventListener('error', () => { if (a === state.audio) onAudioError(); });
+      a.addEventListener('playing', () => { if (a === state.audio) prefetchAhead(); });
       pool.set(url, a);
-      if (pool.size > 8) {
+      if (pool.size > 10) {
         for (const [k, v] of pool) {
-          if (k !== url && v !== state.audio) { v.pause(); v.removeAttribute('src'); pool.delete(k); break; }
+          if (k !== url && v !== state.audio && !state.keep.has(k)) { v.pause(); v.removeAttribute('src'); pool.delete(k); break; }
         }
       }
     }
@@ -469,16 +471,25 @@
     if (D0) $('#tDur').textContent = fmt(D0);
     if (autoplay) play();
     else setPlayIcon(false);
-    // تحميل السطرين التاليين مسبقًا (مع الانتقال إلى القسم التالي)
-    const sec = L.sections[state.si];
-    for (let k = 1; k <= 2; k++) {
-      const nx = sec.lines[state.li + k];
-      if (nx) audioFor('audio/' + L.id + '/' + nx.id + '.opus');
-      else if (k === 1 && L.sections[state.si + 1]) {
-        const f = L.sections[state.si + 1].lines[0];
-        if (f) audioFor('audio/' + L.id + '/' + f.id + '.opus');
-      }
+    // تحميل الأسطر التالية مسبقًا فور بدء السطر الحالي
+    prefetchAhead();
+  }
+
+  /* يجلب صوت الأسطر الثلاثة التالية (ويعبر إلى القسم التالي) قبل الحاجة إليه */
+  function prefetchAhead() {
+    const L = state.lesson;
+    if (!L) return;
+    const urls = [];
+    let si = state.si, li = state.li;
+    while (urls.length < 3 && si < L.sections.length) {
+      const sec = L.sections[si];
+      li++;
+      if (li >= sec.lines.length) { si++; li = -1; continue; }
+      const line = sec.lines[li];
+      if (line) urls.push('audio/' + L.id + '/' + line.id + '.opus');
     }
+    state.keep = new Set(urls);
+    for (const u of urls) if (!state.missing[u]) audioFor(u);
   }
 
   function onAudioError() {
@@ -749,21 +760,53 @@
   }
 
   /* ---------- التوجيه ---------- */
-  function go(h) { if (location.hash === h) route(); else location.hash = h; }
+  /* مواضع التمرير لكل صفحة، مع إدارة يدوية لاستعادة الموضع عند الرجوع */
+  const scrollMem = new Map();
+  let scrollT = 0;
+  try { if ('scrollRestoration' in history) history.scrollRestoration = 'manual'; } catch (e) {}
+  window.addEventListener('scroll', () => {
+    const now = Date.now();
+    if (now - scrollT < 150) return;
+    scrollT = now;
+    scrollMem.set(location.hash || '/', Math.round(window.scrollY));
+  }, { passive: true });
+
+  function go(h) {
+    if (location.hash === h) route(); else location.hash = h;
+  }
+  window.addEventListener('hashchange', route);
+  window.addEventListener('popstate', () => { state.navBack = true; });
+
   async function route() {
     if (state.audio) { try { state.audio.pause(); } catch (e) {} state.audio = null; }
     state.playing = false;
     const h = location.hash.replace(/^#/, '') || '/';
     const p = h.split('/').filter(Boolean);
-    window.scrollTo(0, 0);
-    if (!p.length) return renderHome();
-    if (p[0] === 's' && p[1]) return renderSubject(p[1]);
-    if (p[0] === 'l' && p[1]) return renderPlayer(p[1], p[2], p[3]);
-    return renderHome();
+    const back = state.navBack;
+    state.navBack = false;
+    clearTimeout(window.__bootTimer);
+    let out;
+    if (!p.length) out = renderHome();
+    else if (p[0] === 's' && p[1]) out = renderSubject(p[1]);
+    else if (p[0] === 'l' && p[1]) out = renderPlayer(p[1], p[2], p[3]);
+    else out = renderHome();
+    await out;
+    // أول تحميل: نترك التركيز كما هو حتى يصل أول Tab إلى رابط «تجاوز إلى المحتوى»
+    if (state.firstRoute === undefined) state.firstRoute = false;
+    else focusMain();
+    // تنقل جديد يبدأ من الأعلى، والرجوع يستعيد موضع الصفحة السابقة
+    const target = back ? (scrollMem.get(location.hash || '/') || 0) : 0;
+    window.scrollTo(0, target);
+    requestAnimationFrame(() => window.scrollTo(0, target));
   }
-  window.addEventListener('hashchange', route);
 
-  initTheme();
-  document.documentElement.style.setProperty('--fs', state.fs + 'px');
+  /* نقل التركيز إلى المحتوى بعد كل تنقل، مع الإبقاء على موضع التمرير عند الرجوع */
+  function focusMain() {
+    const main = document.querySelector('main');
+    if (!main) return;
+    if (!main.hasAttribute('tabindex')) main.setAttribute('tabindex', '-1');
+    try { main.focus({ preventScroll: true }); } catch (e) {}
+  }
+
   route();
 })();

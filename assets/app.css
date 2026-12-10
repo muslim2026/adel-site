@@ -1,5 +1,4 @@
 /* موقع عادل — أسلوب الواجهة */
-@import url('https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap');
 
 :root{
   --font-display:'Reem Kufi','IBM Plex Sans Arabic',system-ui,sans-serif;
@@ -428,3 +427,36 @@ html[dir=rtl] @keyframes slide{from{transform:translateX(-24px)}}
 .anotebar.soft{background:var(--surface-2);border-color:var(--line);color:var(--muted)}
 .cbtn[disabled]{opacity:.35;cursor:not-allowed;box-shadow:none}
 .cbtn.big[disabled]{background:var(--surface-2);color:var(--muted);border-color:var(--line)}
+
+/* ===== إتاحة ===== */
+.skip{
+  position:absolute;inset-inline-start:12px;top:-60px;z-index:200;
+  padding:10px 16px;border-radius:0 0 var(--r-s) var(--r-s);
+  background:var(--accent);color:#fff;font-family:var(--font-ui);font-weight:600;font-size:14px;
+  text-decoration:none;transition:top 140ms var(--ease);
+}
+.skip:focus{top:0}
+main:focus{outline:none}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.cbtn:focus-visible,.iconbtn:focus-visible,.btn:focus-visible{outline-offset:2px}
+
+/* ===== هيكل ساكن (قبل تحميل JS) ===== */
+.static-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px;margin:8px 0 40px}
+.sblk{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-m);padding:16px 18px;box-shadow:var(--shadow)}
+.sblk h3{margin:0 0 10px;font-family:var(--font-display);font-size:17px}
+.sblk h3 a{color:var(--ink);text-decoration:none}
+.sblk h3 a:hover{color:var(--accent)}
+.sblk .sc{font-size:12px;color:var(--muted);font-weight:400}
+.sblk ul{margin:0;padding:0;list-style:none;display:grid;gap:6px}
+.sblk li a{display:flex;justify-content:space-between;gap:10px;color:var(--ink-2);text-decoration:none;font-size:14px;padding:4px 0;border-bottom:1px solid var(--line-soft)}
+.sblk li:last-child a{border-bottom:0}
+.sblk li a:hover{color:var(--accent)}
+.sblk .sk{color:var(--muted);font-size:12px;white-space:nowrap}
+
+/* ===== رسائل الإقلاع ===== */
+#boot-error{
+  margin:24px auto;max-width:640px;padding:16px 18px;border-radius:var(--r-m);
+  background:#FDF0EE;border:1px solid #E7B7B0;color:#8A2B1E;font-family:var(--font-ui);font-size:14px;line-height:1.8;
+}
+html[data-theme="night"] #boot-error{background:#2A1512;border-color:#5A2A22;color:#F0B7AE}
+.boot-note{padding:16px;font-family:var(--font-ui);color:var(--ink-2)}
