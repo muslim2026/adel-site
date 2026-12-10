@@ -53,6 +53,13 @@
       .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي')
       .toLowerCase();
   }
+  // بعض المتصفحات تعطي Infinity لمدة أوبوس قبل التحميل الكامل؛ نعتمد المدة المحسوبة سلفًا كبديل
+  function durOf(a) {
+    if (a && isFinite(a.duration) && a.duration > 0) return a.duration;
+    const d = a && parseFloat(a.dataset.dur || '');
+    return isFinite(d) && d > 0 ? d : 0;
+  }
+
   function fmt(t) {
     if (!isFinite(t)) return '0:00';
     const m = Math.floor(t / 60), s = Math.floor(t % 60);
@@ -390,9 +397,10 @@
       a.src = url;
       a.addEventListener('timeupdate', () => {
         if (a !== state.audio) return;
+        const D = durOf(a);
         $('#tCur').textContent = fmt(a.currentTime);
-        $('#tDur').textContent = fmt(a.duration);
-        const p = a.duration ? a.currentTime / a.duration : 0;
+        $('#tDur').textContent = D ? fmt(D) : '—';
+        const p = D ? Math.min(1, a.currentTime / D) : 0;
         $('#rail').firstElementChild.style.width = (p * 100) + '%';
       });
       a.addEventListener('ended', () => { if (a === state.audio) onEnded(); });
@@ -417,8 +425,12 @@
     $('#tDur').textContent = '0:00';
     if (state.missing[url]) { state.audio = null; onAudioError(); return; }
     const a = audioFor(url);
+    const cur = L.sections[state.si].lines[state.li];
+    if (cur && cur.d) a.dataset.dur = cur.d; else a.removeAttribute('data-dur');
     state.audio = a;
     a.playbackRate = state.speed;
+    const D0 = durOf(a);
+    if (D0) $('#tDur').textContent = fmt(D0);
     if (autoplay) play();
     else setPlayIcon(false);
     // تحميل السطرين التاليين مسبقًا (مع الانتقال إلى القسم التالي)
