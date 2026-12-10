@@ -1,0 +1,579 @@
+/* موقع عادل — منطق الواجهة */
+(function () {
+  'use strict';
+
+  const LS = {
+    get(k, d) { try { const v = localStorage.getItem('adel:' + k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+    set(k, v) { try { localStorage.setItem('adel:' + k, JSON.stringify(v)); } catch (e) {} }
+  };
+
+  const state = {
+    subjects: null,
+    lesson: null,
+    si: 0,
+    li: 0,
+    playing: false,
+    repeat: LS.get('repeat', false),
+    autoplay: LS.get('autoplay', true),
+    speed: LS.get('speed', 1),
+    hideText: LS.get('hideText', false),
+    fs: LS.get('fs', 30),
+    theme: LS.get('theme', null),
+    search: null,
+    audio: null,
+    missing: {},
+    timer: null
+  };
+
+  const $ = (s, r) => (r || document).querySelector(s);
+  const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+  const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+  const esc = (s) => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  /* ---------- الثيم ---------- */
+  function applyTheme(t) {
+    document.documentElement.setAttribute('data-theme', t);
+    state.theme = t;
+    LS.set('theme', t);
+    const m = $('meta[name=theme-color]');
+    if (m) m.setAttribute('content', t === 'night' ? '#080D17' : '#F6F2E9');
+  }
+  function initTheme() {
+    let t = state.theme;
+    const q = new URLSearchParams(location.search).get('theme');
+    if (q === 'day' || q === 'night') t = q;
+    if (!t) t = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches ? 'day' : 'night';
+    applyTheme(t);
+  }
+
+  /* ---------- أدوات النص ---------- */
+  const AR_DIAC = /[\u064B-\u0652\u0670\u0640]/g;
+  function norm(s) {
+    return String(s).replace(AR_DIAC, '')
+      .replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/ؤ/g, 'و').replace(/ئ/g, 'ي')
+      .toLowerCase();
+  }
+  function fmt(t) {
+    if (!isFinite(t)) return '0:00';
+    const m = Math.floor(t / 60), s = Math.floor(t % 60);
+    return m + ':' + (s < 10 ? '0' : '') + s;
+  }
+
+  /* ---------- البيانات ---------- */
+  const lessonCache = {};
+  async function getSubjects() {
+    if (!state.subjects) state.subjects = await (await fetch('data/subjects.json')).json();
+    return state.subjects;
+  }
+  async function getLesson(id) {
+    if (lessonCache[id]) return lessonCache[id];
+    const r = await fetch('data/lessons/' + id + '.json');
+    if (!r.ok) throw new Error('lesson');
+    const d = await r.json();
+    lessonCache[id] = d;
+    return d;
+  }
+
+  /* ---------- التقدّم ---------- */
+  function prog() { return LS.get('prog', {}); }
+  function setProg(lessonId, si, li) {
+    const p = prog();
+    p[lessonId] = { s: si, l: li, t: Date.now() };
+    LS.set('prog', p);
+    LS.set('last', { id: lessonId, s: si, l: li, t: Date.now() });
+  }
+  function lessonProgress(L) {
+    const p = prog()[L.id];
+    if (!p) return 0;
+    const total = L.sections.reduce((a, s) => a + s.lines.length, 0);
+    let done = 0;
+    for (let i = 0; i < p.s; i++) done += L.sections[i].lines.length;
+    done += p.l;
+    return total ? Math.min(1, done / total) : 0;
+  }
+
+  /* ---------- الرسم العام ---------- */
+  const app = $('#app');
+  const ICON = {
+    play: '<svg class="ic" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="currentColor" stroke="none"/></svg>',
+    pause: '<svg class="ic" viewBox="0 0 24 24"><path d="M8 5h3v14H8zM13 5h3v14h-3z" fill="currentColor" stroke="none"/></svg>',
+    prev: '<svg class="ic" viewBox="0 0 24 24"><path d="M18 5v14"/><path d="M5 5.5v13L15 12z" fill="currentColor" stroke="none"/></svg>',
+    next: '<svg class="ic" viewBox="0 0 24 24"><path d="M6 5v14"/><path d="M19 5.5v13L9 12z" fill="currentColor" stroke="none"/></svg>',
+    repeat: '<svg class="ic" viewBox="0 0 24 24"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>',
+    eye: '<svg class="ic" viewBox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>',
+    eyeoff: '<svg class="ic" viewBox="0 0 24 24"><path d="M3 3l18 18"/><path d="M10.6 6.2A9.7 9.7 0 0 1 12 6c6.4 0 10 6 10 6a17 17 0 0 1-3.3 4"/><path d="M6.5 7.8C3.7 9.7 2 12 2 12s3.6 7 10 7a9.6 9.6 0 0 0 4-.9"/><path d="M9.9 9.9a3 3 0 0 0 4.2 4.2"/></svg>',
+    search: '<svg class="ic" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.6-3.6"/></svg>',
+    sun: '<svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/></svg>',
+    moon: '<svg class="ic" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>',
+    menu: '<svg class="ic" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg>',
+    back: '<svg class="ic" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>',
+    quiz: '<svg class="ic" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="3"/><path d="M9 11l2 2 4-4"/></svg>',
+    text: '<svg class="ic" viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h13"/></svg>',
+    speed: '<svg class="ic" viewBox="0 0 24 24"><path d="M12 20a8 8 0 1 1 8-8"/><path d="M12 12l4-4"/></svg>'
+  };
+
+  function topbar(backHref) {
+    return `<header class="topbar"><div class="wrap row">
+      ${backHref ? `<button class="iconbtn" data-nav="${backHref}" aria-label="رجوع">${ICON.back}</button>` : `<a class="brand" href="#/"><span class="mark">ع</span><span>عادل</span></a>`}
+      <div class="spacer"></div>
+      <button class="iconbtn" id="btnSearch" aria-label="بحث">${ICON.search}</button>
+      <button class="iconbtn" id="btnTheme" aria-label="الوضع الليلي">${state.theme === 'night' ? ICON.sun : ICON.moon}</button>
+    </div></header>`;
+  }
+
+  function footer() {
+    return `<footer class="site"><div class="wrap">
+      <div><b>موقع عادل</b> — منصة سماع وقراءة للمواد السبع، الصوت فيها مولّد من النصوص سطرًا سطرًا.</div>
+      <div class="fine">الغرض الوحيد من هذا الموقع تبسيط المواد للطلبة مع اقتراب الامتحانات، وهو لا يغني عن محاضرات الأساتذة لمن فاتته، ففي أوراق الأساتذة الأصلية فوائد قد تفوت هنا، مع خالص التحية والاحترام لجهود أساتذتنا طيلة السنة.</div>
+    </div></footer>`;
+  }
+
+  /* ---------- الرئيسية ---------- */
+  async function renderHome() {
+    const subs = await getSubjects();
+    const totalLines = subs.reduce((a, s) => a + s.line_count, 0);
+    const totalLessons = subs.reduce((a, s) => a + s.lesson_count, 0);
+    const last = LS.get('last', null);
+    let resumeHtml = '';
+    if (last) {
+      try {
+        const L = await getLesson(last.id);
+        const sec = L.sections[last.s];
+        resumeHtml = `<a class="resume" href="#/l/${L.id}/${last.s}/${last.l}">
+          <span class="go">${ICON.play}</span>
+          <span class="rb"><span class="k">تابع من حيث توقفت</span>
+          <span class="t">${esc(L.subject)} · ${esc(L.title)}</span>
+          <span class="k">${esc(sec ? sec.title : '')} — السطر ${last.l + 1}</span></span>
+        </a>`;
+      } catch (e) {}
+    }
+    app.innerHTML = topbar() + `<main class="wrap">
+      <section class="hero">
+        <h1>اسمَع الدرس، <em>سطرًا سطرًا</em>.</h1>
+        <p class="lead">المواد السبع كاملة: النص أمامك في سطر واحد كبير، والصوت يقرأ السطر نفسه، ثم يمضي وحده إلى الذي بعده. توقّف حيث شئت، وعُد من حيث توقفت.</p>
+        <div class="stats">
+          <span class="chip"><i class="dot"></i><b>${subs.length}</b> مواد</span>
+          <span class="chip"><b>${totalLessons}</b> درسًا</span>
+          <span class="chip"><b>${totalLines.toLocaleString('ar-EG')}</b> سطرًا مسموعًا</span>
+          <span class="chip">حفظ الموضع · بحث · وضع ليلي</span>
+        </div>
+        ${resumeHtml}
+        <label class="searchbar">${ICON.search}<input id="homeSearch" type="search" placeholder="ابحث في كل الدروس والخطوط…" autocomplete="off"></label>
+      </section>
+      <div class="sec-title"><h2>المواد</h2><span class="ln"></span></div>
+      <div class="grid" id="grid"></div>
+      ${footer()}
+    </main>`;
+    const grid = $('#grid');
+    for (const s of subs) {
+      const card = el('a', 'scard');
+      card.href = '#/s/' + s.key;
+      card.style.setProperty('--hue', s.hue);
+      const done = s.lessons.reduce((a, l) => a + (prog()[l.id] ? 1 : 0), 0);
+      const pct = s.lesson_count ? Math.round(done / s.lesson_count * 100) : 0;
+      card.innerHTML = `<span class="glyph">${esc(s.glyph)}</span>
+        <h3>${esc(s.name)}</h3>
+        <div class="meta">${esc(s.teacher || '')}</div>
+        <div class="pct"><span>${s.lesson_count} درسًا · ${s.line_count.toLocaleString('ar-EG')} سطرًا</span><span>${pct}%</span></div>
+        <div class="bar"><i style="width:${pct}%"></i></div>`;
+      grid.appendChild(card);
+    }
+    $('#homeSearch').addEventListener('focus', openSearch);
+    $('#homeSearch').addEventListener('click', openSearch);
+    wireCommon();
+  }
+
+  /* ---------- صفحة المادة ---------- */
+  async function renderSubject(key) {
+    const subs = await getSubjects();
+    const s = subs.find(x => x.key === key);
+    if (!s) return go('#/');
+    app.innerHTML = topbar('#/') + `<main class="wrap" style="--hue:${s.hue}">
+      <section class="subhead">
+        <div class="crumb"><a href="#/">الرئيسية</a> / <span>${esc(s.name)}</span></div>
+        <h1>${esc(s.name)}</h1>
+        <div class="t2">${esc(s.teacher || '')} · ${s.lesson_count} درسًا · ${s.line_count.toLocaleString('ar-EG')} سطرًا مسموعًا</div>
+      </section>
+      <div class="lessons" id="lessons"></div>
+      ${footer()}
+    </main>`;
+    const box = $('#lessons');
+    for (const l of s.lessons) {
+      const row = el('a', 'lrow');
+      row.href = '#/l/' + l.id;
+      const p = prog()[l.id];
+      const pct = p ? Math.round((p.l + 1) / Math.max(1, l.lines) * 100) : 0;
+      const C = 2 * Math.PI * 23;
+      const cleanTitle = String(l.title).replace(/^الدرس\s*\d+\s*[:：]\s*/, '');
+      row.innerHTML = `<span class="num">${l.n}</span>
+        <span class="body"><b>${esc(cleanTitle)}</b><small>${l.sections} أقسام · ${l.lines} سطرًا</small></span>
+        <span class="progwrap"><svg class="prog ring" viewBox="0 0 56 56" width="56" height="56">
+          <circle class="bg" cx="28" cy="28" r="23"></circle>
+          <circle class="fg" cx="28" cy="28" r="23" stroke-dasharray="${C}" stroke-dashoffset="${C - C * pct / 100}"></circle>
+        </svg><i>${pct}%</i></span>`;
+      box.appendChild(row);
+    }
+    wireCommon();
+  }
+
+  /* ---------- المشغّل ---------- */
+  async function renderPlayer(lessonId, si, li) {
+    let L;
+    try { L = await getLesson(lessonId); } catch (e) { return go('#/'); }
+    state.lesson = L;
+    const saved = prog()[lessonId];
+    state.si = si != null ? +si : (saved ? saved.s : 0);
+    state.li = li != null ? +li : (saved ? saved.l : 0);
+    if (!L.sections[state.si]) state.si = 0;
+    if (!L.sections[state.si].lines[state.li]) state.li = 0;
+
+    app.innerHTML = topbar('#/s/' + L.acc) + `<main class="wrap player" style="--hue:${L.hue}">
+      <div class="phead">
+        <div class="tt">
+          <div class="k"><span class="tag">${esc(L.subject)}</span><span>الدرس ${L.n}</span></div>
+          <h1>${esc(L.title)}</h1>
+          <div class="sub" id="secTitle"></div>
+        </div>
+        <span class="linecount" id="lineCount" dir="ltr">1 / 1</span>
+        <button class="iconbtn" id="btnDrawer" aria-label="الأقسام">${ICON.menu}</button>
+      </div>
+
+      <div class="stage" id="stage">
+        <div class="linewrap" id="lines"></div>
+      </div>
+
+      <div class="pbar">
+        <span class="t" id="tCur">0:00</span>
+        <div class="rail" id="rail"><i></i></div>
+        <span class="t" id="tDur">0:00</span>
+      </div>
+
+      <div class="controls">
+        <button class="cbtn" id="btnPrev" aria-label="السطر السابق">${ICON.prev}</button>
+        <button class="cbtn big" id="btnPlay" aria-label="تشغيل">${ICON.play}</button>
+        <button class="cbtn" id="btnNext" aria-label="السطر التالي">${ICON.next}</button>
+        <button class="cbtn" id="btnRepeat" aria-label="تكرار السطر">${ICON.repeat}</button>
+        <button class="cbtn" id="btnHide" aria-label="إخفاء النص">${ICON.eye}</button>
+        <button class="cbtn" id="btnSpeed" aria-label="السرعة"><span class="lbl">1×</span></button>
+        <button class="cbtn" id="btnFont" aria-label="حجم الخط"><span class="lbl">A</span></button>
+      </div>
+
+      <div class="sections" id="chips"></div>
+      <div id="quizBox"></div>
+      ${footer()}
+    </main>
+    <div class="drawer" id="drawer"><div class="backdrop" data-close-drawer></div>
+      <div class="panel"><h4>أقسام الدرس</h4><div id="drawerList"></div></div>
+    </div>`;
+
+    wirePlayer();
+    paintSection();
+    setLine(state.li, false);
+  }
+
+  function paintSection() {
+    const L = state.lesson, sec = L.sections[state.si];
+    $('#secTitle').textContent = sec.title;
+    // chips
+    const chips = $('#chips');
+    chips.innerHTML = '';
+    L.sections.forEach((s, i) => {
+      const c = el('button', 'schip' + (i === state.si ? ' on' : ''));
+      c.innerHTML = `<span class="n">${i + 1}</span>${esc(s.title.length > 26 ? s.title.slice(0, 26) + '…' : s.title)}`;
+      c.onclick = () => { state.si = i; state.li = 0; paintSection(); setLine(0, state.playing); };
+      chips.appendChild(c);
+    });
+    const on = chips.querySelector('.schip.on');
+    if (on) on.scrollIntoView({ inline: 'center', block: 'nearest' });
+    // drawer
+    const dl = $('#drawerList');
+    dl.innerHTML = '';
+    L.sections.forEach((s, i) => {
+      const b = el('button', 'ditem' + (i === state.si ? ' on' : ''));
+      b.innerHTML = `<span class="dn">${i + 1}</span>${esc(s.title)}`;
+      b.onclick = () => { state.si = i; state.li = 0; closeDrawer(); paintSection(); setLine(0, state.playing); };
+      dl.appendChild(b);
+    });
+    // quiz
+    const qb = $('#quizBox');
+    qb.innerHTML = '';
+    if (sec.quiz && sec.quiz.q && sec.quiz.q.length) {
+      const d = el('div', 'quizcta');
+      d.innerHTML = `<div class="qb"><b>اختبر نفسك</b><small>${sec.quiz.q.length} أسئلة على هذا القسم، مع تفسير كل جواب</small></div>
+        <button class="btn">${ICON.quiz} ابدأ</button>`;
+      d.querySelector('.btn').onclick = () => openQuiz(sec.quiz);
+      qb.appendChild(d);
+    }
+  }
+
+  function lineAudioUrl(L, si, li) {
+    const sec = L.sections[si], ln = sec.lines[li];
+    return 'audio/' + L.id + '/' + ln.id + '.opus';
+  }
+
+  function setLine(li, autoplay) {
+    const L = state.lesson, sec = L.sections[state.si];
+    state.li = Math.max(0, Math.min(sec.lines.length - 1, li));
+    const wrap = $('#lines');
+    const prev = sec.lines[state.li - 1], cur = sec.lines[state.li], next = sec.lines[state.li + 1];
+    wrap.innerHTML =
+      (prev ? `<div class="aline">${esc(prev.t)}</div>` : '') +
+      `<div class="aline cur">${esc(cur.t)}</div>` +
+      (next ? `<div class="aline">${esc(next.t)}</div>` : '');
+    document.documentElement.style.setProperty('--fs', state.fs + 'px');
+    setProg(L.id, state.si, state.li);
+    updateRail();
+    loadAudio(autoplay);
+    if (state.li === sec.lines.length - 1) { /* CTA stays visible */ }
+  }
+
+  function updateRail() {
+    const L = state.lesson, sec = L.sections[state.si];
+    const total = sec.lines.length;
+    const pct = total <= 1 ? 0 : state.li / (total - 1) * 100;
+    $('#rail').firstElementChild.style.width = pct + '%';
+    $('#rail').title = 'السطر ' + (state.li + 1) + ' من ' + total;
+    const lc = $('#lineCount');
+    if (lc) lc.textContent = (state.li + 1) + ' / ' + total;
+  }
+
+  function loadAudio(autoplay) {
+    const L = state.lesson;
+    const url = lineAudioUrl(L, state.si, state.li);
+    if (!state.audio) {
+      state.audio = new Audio();
+      state.audio.preload = 'auto';
+      state.audio.addEventListener('timeupdate', () => {
+        const a = state.audio;
+        $('#tCur').textContent = fmt(a.currentTime);
+        $('#tDur').textContent = fmt(a.duration);
+        const p = a.duration ? a.currentTime / a.duration : 0;
+        $('#rail').firstElementChild.style.width = (p * 100) + '%';
+      });
+      state.audio.addEventListener('ended', onEnded);
+      state.audio.addEventListener('error', onAudioError);
+    }
+    const a = state.audio;
+    a.playbackRate = state.speed;
+    clearTimeout(state.timer);
+    $('#tCur').textContent = '0:00';
+    $('#tDur').textContent = '0:00';
+    if (state.missing[url]) { onAudioError(); return; }
+    a.src = url;
+    a.load();
+    if (autoplay) play();
+    else setPlayIcon(false);
+    // preload next two
+    const sec = L.sections[state.si];
+    [1, 2].forEach(k => {
+      const nx = sec.lines[state.li + k];
+      if (nx) { const p = new Audio(); p.preload = 'auto'; p.src = 'audio/' + L.id + '/' + nx.id + '.opus'; }
+    });
+  }
+
+  function onAudioError() {
+    state.missing[state.audio && state.audio.src] = true;
+    setPlayIcon(false);
+    if (state.autoplay && state.playing) {
+      state.timer = setTimeout(() => advance(1), 1500);
+    }
+  }
+
+  function play() {
+    const a = state.audio;
+    if (!a || !a.src) return;
+    state.playing = true;
+    a.playbackRate = state.speed;
+    const pr = a.play();
+    if (pr && pr.catch) pr.catch(() => { setPlayIcon(false); });
+    setPlayIcon(true);
+  }
+  function pause() { state.playing = false; if (state.audio) state.audio.pause(); setPlayIcon(false); clearTimeout(state.timer); }
+  function toggle() { state.playing ? pause() : play(); }
+  function setPlayIcon(on) {
+    const b = $('#btnPlay');
+    if (b) b.innerHTML = on ? ICON.pause : ICON.play;
+  }
+  function onEnded() {
+    if (state.repeat) { state.audio.currentTime = 0; state.audio.play(); return; }
+    if (state.autoplay) advance(1);
+    else { state.playing = false; setPlayIcon(false); }
+  }
+  function advance(d) {
+    const L = state.lesson, sec = L.sections[state.si];
+    const ni = state.li + d;
+    if (ni < 0) { if (state.si > 0) { state.si--; paintSection(); setLine(L.sections[state.si].lines.length - 1, state.playing); } return; }
+    if (ni >= sec.lines.length) {
+      if (state.si < L.sections.length - 1) { state.si++; paintSection(); setLine(0, state.playing); }
+      else { pause(); toast('انتهى الدرس'); }
+      return;
+    }
+    setLine(ni, state.playing || d > 0 && state.autoplay);
+  }
+
+  function wirePlayer() {
+    $('#btnPlay').onclick = toggle;
+    $('#btnPrev').onclick = () => advance(-1);
+    $('#btnNext').onclick = () => { const was = state.playing; state.playing = was; advance(1); };
+    $('#btnRepeat').onclick = (e) => { state.repeat = !state.repeat; LS.set('repeat', state.repeat); e.currentTarget.classList.toggle('on', state.repeat); toast(state.repeat ? 'تكرار السطر: مُفعّل' : 'تكرار السطر: مُطفأ'); };
+    $('#btnRepeat').classList.toggle('on', state.repeat);
+    $('#btnHide').onclick = (e) => { state.hideText = !state.hideText; LS.set('hideText', state.hideText); document.documentElement.classList.toggle('hidetext', state.hideText); e.currentTarget.innerHTML = state.hideText ? ICON.eyeoff : ICON.eye; toast(state.hideText ? 'النص مخفي' : 'النص ظاهر'); };
+    $('#btnHide').innerHTML = state.hideText ? ICON.eyeoff : ICON.eye;
+    document.documentElement.classList.toggle('hidetext', state.hideText);
+    const sp = $('#btnSpeed');
+    const speeds = [1, 1.25, 1.5, 0.75];
+    sp.querySelector('.lbl').textContent = state.speed + '×';
+    sp.onclick = () => {
+      state.speed = speeds[(speeds.indexOf(state.speed) + 1) % speeds.length];
+      LS.set('speed', state.speed);
+      sp.querySelector('.lbl').textContent = state.speed + '×';
+      if (state.audio) state.audio.playbackRate = state.speed;
+    };
+    $('#btnFont').onclick = () => {
+      const sizes = [26, 30, 34, 38, 22];
+      state.fs = sizes[(sizes.indexOf(state.fs) + 1) % sizes.length];
+      LS.set('fs', state.fs);
+      document.documentElement.style.setProperty('--fs', state.fs + 'px');
+    };
+    $('#btnDrawer').onclick = () => $('#drawer').classList.add('open');
+    $$('[data-close-drawer]').forEach(x => x.onclick = closeDrawer);
+    $('#rail').onclick = (e) => {
+      const r = e.currentTarget.getBoundingClientRect();
+      const p = (e.clientX - r.left) / r.width;
+      const sec = state.lesson.sections[state.si];
+      setLine(Math.round(p * (sec.lines.length - 1)), state.playing);
+    };
+    document.addEventListener('keydown', keyHandler);
+    wireCommon();
+  }
+  function closeDrawer() { const d = $('#drawer'); if (d) d.classList.remove('open'); }
+
+  function keyHandler(e) {
+    if (e.target.matches('input,textarea')) return;
+    if (!$('#btnPlay')) return;
+    if (e.code === 'Space') { e.preventDefault(); toggle(); }
+    else if (e.code === 'ArrowLeft') { e.preventDefault(); advance(1); }
+    else if (e.code === 'ArrowRight') { e.preventDefault(); advance(-1); }
+    else if (e.key === 'r' || e.key === 'R') { $('#btnRepeat').click(); }
+    else if (e.key === 'h' || e.key === 'H') { $('#btnHide').click(); }
+  }
+
+  /* ---------- الاختبار ---------- */
+  function openQuiz(quiz) {
+    let i = 0, right = 0;
+    const m = el('div', 'modal open');
+    m.innerHTML = `<div class="backdrop" data-x></div><div class="card">
+      <button class="iconbtn x" data-x aria-label="إغلاق">✕</button>
+      <h3>اختبر نفسك</h3><div class="qsub">${esc(quiz.title || '')}</div>
+      <div id="qbody"></div>
+      <div class="qfoot"><button class="btn ghost" id="qNext">التالي</button><span class="qprog" id="qProg"></span></div>
+    </div>`;
+    document.body.appendChild(m);
+    const body = $('#qbody', m);
+    const render = () => {
+      const q = quiz.q[i];
+      body.innerHTML = `<div class="qtext">${esc(q.q)}</div><div class="opts" id="opts"></div>`;
+      const opts = $('#opts', m);
+      q.o.forEach((o, oi) => {
+        const b = el('button', 'opt');
+        b.innerHTML = esc(o);
+        b.onclick = () => {
+          if (b.dataset.done) return;
+          $$('.opt', m).forEach((x, xi) => {
+            x.dataset.done = '1';
+            if (xi === q.a) { x.classList.add('ok'); if (q.w && q.w[xi]) x.insertAdjacentHTML('beforeend', `<span class="why">${esc(q.w[xi])}</span>`); }
+            else if (xi === oi) { x.classList.add('no'); if (q.w && q.w[xi]) x.insertAdjacentHTML('beforeend', `<span class="why">${esc(q.w[xi])}</span>`); }
+          });
+          if (oi === q.a) right++;
+        };
+        opts.appendChild(b);
+      });
+      $('#qProg', m).textContent = (i + 1) + ' / ' + quiz.q.length + (i + 1 === quiz.q.length ? '' : '');
+      $('#qNext', m).textContent = i + 1 === quiz.q.length ? 'إغلاق' : 'التالي';
+    };
+    $('#qNext', m).onclick = () => { if (i + 1 < quiz.q.length) { i++; render(); } else { m.remove(); toast('أجبت ' + right + ' من ' + quiz.q.length + ' إجابة صحيحة'); } };
+    $$('[data-x]', m).forEach(x => x.onclick = () => m.remove());
+    render();
+  }
+
+  /* ---------- البحث ---------- */
+  async function openSearch() {
+    if ($('.search-overlay')) { $('.search-overlay').classList.add('open'); $('.search-overlay input').focus(); return; }
+    const o = el('div', 'search-overlay open');
+    o.innerHTML = `<div class="sbox">
+      <div class="inp">${ICON.search}<input type="search" placeholder="ابحث في 7,101 سطرًا…" autocomplete="off"><button class="iconbtn" data-x aria-label="إغلاق">✕</button></div>
+      <div class="results" id="results"><div class="nores">اكتب كلمة أو جملة…</div></div>
+    </div>`;
+    document.body.appendChild(o);
+    const input = $('input', o);
+    input.focus();
+    $('[data-x]', o).onclick = () => o.classList.remove('open');
+    o.addEventListener('click', e => { if (e.target === o) o.classList.remove('open'); });
+    if (!state.search) state.search = await (await fetch('data/search.json')).json();
+    const results = $('#results', o);
+    let t = null;
+    input.addEventListener('input', () => {
+      clearTimeout(t);
+      t = setTimeout(() => {
+        const q = norm(input.value.trim());
+        if (q.length < 2) { results.innerHTML = '<div class="nores">اكتب حرفين على الأقل…</div>'; return; }
+        const hits = [];
+        for (const r of state.search) {
+          if (norm(r[4]).indexOf(q) >= 0) { hits.push(r); if (hits.length >= 40) break; }
+        }
+        if (!hits.length) { results.innerHTML = '<div class="nores">لا نتائج</div>'; return; }
+        results.innerHTML = '';
+        for (const h of hits) {
+          const b = el('button', 'rrow');
+          const txt = h[4];
+          const idx = norm(txt).indexOf(q);
+          let html = esc(txt);
+          if (idx >= 0) {
+            // highlight on original by finding approximate position
+            html = esc(txt.slice(0, idx)) + '<mark>' + esc(txt.slice(idx, idx + input.value.trim().length)) + '</mark>' + esc(txt.slice(idx + input.value.trim().length));
+          }
+          b.innerHTML = `<span class="rt">${html}</span><span class="rm">${esc(h[0].replace('-', ' '))} · السطر ${h[3] + 1}</span>`;
+          b.onclick = () => { o.classList.remove('open'); go('#/l/' + h[0] + '/' + h[2] + '/' + h[3]); };
+          results.appendChild(b);
+        }
+      }, 140);
+    });
+  }
+
+  /* ---------- أدوات مشتركة ---------- */
+  function wireCommon() {
+    const b = $('#btnTheme');
+    if (b) b.onclick = () => { applyTheme(state.theme === 'night' ? 'day' : 'night'); b.innerHTML = state.theme === 'night' ? ICON.sun : ICON.moon; };
+    const s = $('#btnSearch');
+    if (s) s.onclick = openSearch;
+    $$('[data-nav]').forEach(x => x.onclick = () => go(x.dataset.nav));
+  }
+  let toastT = null;
+  function toast(msg) {
+    let t = $('.toast');
+    if (!t) { t = el('div', 'toast'); document.body.appendChild(t); }
+    t.textContent = msg;
+    requestAnimationFrame(() => t.classList.add('show'));
+    clearTimeout(toastT);
+    toastT = setTimeout(() => t.classList.remove('show'), 1800);
+  }
+
+  /* ---------- التوجيه ---------- */
+  function go(h) { if (location.hash === h) route(); else location.hash = h; }
+  async function route() {
+    if (state.audio) { state.audio.pause(); state.audio.src = ''; state.audio = null; }
+    state.playing = false;
+    const h = location.hash.replace(/^#/, '') || '/';
+    const p = h.split('/').filter(Boolean);
+    window.scrollTo(0, 0);
+    if (!p.length) return renderHome();
+    if (p[0] === 's' && p[1]) return renderSubject(p[1]);
+    if (p[0] === 'l' && p[1]) return renderPlayer(p[1], p[2], p[3]);
+    return renderHome();
+  }
+  window.addEventListener('hashchange', route);
+
+  initTheme();
+  document.documentElement.style.setProperty('--fs', state.fs + 'px');
+  route();
+})();
