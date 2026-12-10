@@ -3749,6 +3749,3300 @@
 "lesson": "arud-8",
 "md5": "9ad6d195db3d790d47817838fa569cbb"
 },
+"crit-1-s1-l1": {
+"bytes": 51044,
+"dur": 10.406,
+"lesson": "crit-1",
+"md5": "238fbde5ed825953a1077e991edbd043"
+},
+"crit-1-s1-l2": {
+"bytes": 22912,
+"dur": 5.386,
+"lesson": "crit-1",
+"md5": "d4e71cce08c46aa29c1126a8b63b257b"
+},
+"crit-1-s1-l3": {
+"bytes": 47108,
+"dur": 11.166,
+"lesson": "crit-1",
+"md5": "b4079f37061e84d11bddb1b4cdefe9a1"
+},
+"crit-1-s1-l4": {
+"bytes": 31550,
+"dur": 6.633,
+"lesson": "crit-1",
+"md5": "d0c1d3953115756f09fcc57d5ad61acd"
+},
+"crit-1-s10-l1": {
+"bytes": 39547,
+"dur": 9.306,
+"lesson": "crit-1",
+"md5": "158dd26f743ba56b4f938bf8b73fc0b3"
+},
+"crit-1-s10-l10": {
+"bytes": 34026,
+"dur": 8.033,
+"lesson": "crit-1",
+"md5": "5ae5bfaa1d07e95785d27f590b768146"
+},
+"crit-1-s10-l11": {
+"bytes": 51236,
+"dur": 10.187,
+"lesson": "crit-1",
+"md5": "54d3a97eb6851d45b1ff0ad514a1d300"
+},
+"crit-1-s10-l12": {
+"bytes": 21566,
+"dur": 5.146,
+"lesson": "crit-1",
+"md5": "e75d3c1878e6e6bc52f31b23ee573ec7"
+},
+"crit-1-s10-l13": {
+"bytes": 48109,
+"dur": 10.627,
+"lesson": "crit-1",
+"md5": "1910a4fc2b82d8e4c0b3fe8336d9dafe"
+},
+"crit-1-s10-l14": {
+"bytes": 48217,
+"dur": 11.353,
+"lesson": "crit-1",
+"md5": "a6b1a983f95e0e042382e20ac52b5098"
+},
+"crit-1-s10-l2": {
+"bytes": 40168,
+"dur": 9.546,
+"lesson": "crit-1",
+"md5": "8b836839d596a88c35056f47a24ce001"
+},
+"crit-1-s10-l3": {
+"bytes": 36070,
+"dur": 8.707,
+"lesson": "crit-1",
+"md5": "bddd868fe290fd466d4076b9c8fcce16"
+},
+"crit-1-s10-l4": {
+"bytes": 19031,
+"dur": 4.667,
+"lesson": "crit-1",
+"md5": "565ec947c162b407696bb7887ae9e2b5"
+},
+"crit-1-s10-l5": {
+"bytes": 22787,
+"dur": 5.506,
+"lesson": "crit-1",
+"md5": "b4c6983dd16766b542458f4a58dffa88"
+},
+"crit-1-s10-l6": {
+"bytes": 18554,
+"dur": 4.367,
+"lesson": "crit-1",
+"md5": "47bd82fcf3db148eb4dac56188d295ba"
+},
+"crit-1-s10-l7": {
+"bytes": 46665,
+"dur": 10.966,
+"lesson": "crit-1",
+"md5": "17ca7a32ffad36942e442cd8da7dd838"
+},
+"crit-1-s10-l8": {
+"bytes": 36990,
+"dur": 8.347,
+"lesson": "crit-1",
+"md5": "6d334a341ca8c25571a39c3f5c3b4f00"
+},
+"crit-1-s10-l9": {
+"bytes": 24439,
+"dur": 5.827,
+"lesson": "crit-1",
+"md5": "ac19af085ee4f4d8478145af392ee88a"
+},
+"crit-1-s11-l1": {
+"bytes": 26131,
+"dur": 6.186,
+"lesson": "crit-1",
+"md5": "5951a897dd54591ea65baaa6dddeb105"
+},
+"crit-1-s11-l10": {
+"bytes": 17219,
+"dur": 4.186,
+"lesson": "crit-1",
+"md5": "d9f8355d68c135766de273899e112feb"
+},
+"crit-1-s11-l11": {
+"bytes": 43779,
+"dur": 10.313,
+"lesson": "crit-1",
+"md5": "1931b8532bd2bbba4265830efd77c1cc"
+},
+"crit-1-s11-l12": {
+"bytes": 19366,
+"dur": 4.646,
+"lesson": "crit-1",
+"md5": "28c5c81197a4cb9051cc48c5c826e873"
+},
+"crit-1-s11-l13": {
+"bytes": 39931,
+"dur": 9.066,
+"lesson": "crit-1",
+"md5": "7f510ddef2f44001244e731ddc3cada7"
+},
+"crit-1-s11-l14": {
+"bytes": 53284,
+"dur": 12.486,
+"lesson": "crit-1",
+"md5": "66f4a2d50d3f5332d596efbce1f3a5e5"
+},
+"crit-1-s11-l15": {
+"bytes": 32052,
+"dur": 7.726,
+"lesson": "crit-1",
+"md5": "f740b482b5540eabb03c3ed6568bb903"
+},
+"crit-1-s11-l16": {
+"bytes": 20450,
+"dur": 4.846,
+"lesson": "crit-1",
+"md5": "7c3915ea8449454bd720b5c800d63d35"
+},
+"crit-1-s11-l17": {
+"bytes": 37518,
+"dur": 8.833,
+"lesson": "crit-1",
+"md5": "a66142215baed19a91f3e0b61a7d3ae7"
+},
+"crit-1-s11-l2": {
+"bytes": 27898,
+"dur": 6.546,
+"lesson": "crit-1",
+"md5": "831f74a6b4005b48d35f7d83ecb6001c"
+},
+"crit-1-s11-l3": {
+"bytes": 36243,
+"dur": 8.486,
+"lesson": "crit-1",
+"md5": "c20d81c0a045519c09dff8a585616c86"
+},
+"crit-1-s11-l4": {
+"bytes": 25386,
+"dur": 6.006,
+"lesson": "crit-1",
+"md5": "ce07e1ae6fadf2267188d5579e774784"
+},
+"crit-1-s11-l5": {
+"bytes": 30232,
+"dur": 7.226,
+"lesson": "crit-1",
+"md5": "93175c973d5b95cd3c22668a3e4b72ab"
+},
+"crit-1-s11-l6": {
+"bytes": 17789,
+"dur": 4.287,
+"lesson": "crit-1",
+"md5": "30df93d4ee440537120c96b2efcefb72"
+},
+"crit-1-s11-l7": {
+"bytes": 42197,
+"dur": 10.326,
+"lesson": "crit-1",
+"md5": "bd3c5200d9957833c273445a4b2608ff"
+},
+"crit-1-s11-l8": {
+"bytes": 34451,
+"dur": 8.207,
+"lesson": "crit-1",
+"md5": "546c46bd54950c03b016e1c620b32eaa"
+},
+"crit-1-s11-l9": {
+"bytes": 25566,
+"dur": 6.066,
+"lesson": "crit-1",
+"md5": "77477767f8a3d6e646723810e5ce2b6d"
+},
+"crit-1-s2-l1": {
+"bytes": 40763,
+"dur": 8.546,
+"lesson": "crit-1",
+"md5": "4577860c3cfc2f85a704219e6cb7c88a"
+},
+"crit-1-s2-l2": {
+"bytes": 32517,
+"dur": 7.686,
+"lesson": "crit-1",
+"md5": "e155e47442ea5f3e919f0b59485c601f"
+},
+"crit-1-s2-l3": {
+"bytes": 31239,
+"dur": 7.606,
+"lesson": "crit-1",
+"md5": "64d424a0f5075b8567e69473777e010c"
+},
+"crit-1-s2-l4": {
+"bytes": 30669,
+"dur": 7.447,
+"lesson": "crit-1",
+"md5": "dc7f28d873515ecc062f241fc99e9446"
+},
+"crit-1-s2-l5": {
+"bytes": 18895,
+"dur": 4.587,
+"lesson": "crit-1",
+"md5": "e2d09ef16ffced7f2d2289dbff001f87"
+},
+"crit-1-s2-l6": {
+"bytes": 42810,
+"dur": 10.306,
+"lesson": "crit-1",
+"md5": "fc93922d0b676032bff9c2406282107b"
+},
+"crit-1-s2-l7": {
+"bytes": 31613,
+"dur": 7.566,
+"lesson": "crit-1",
+"md5": "83920448999fc6f30413a4a0791f8532"
+},
+"crit-1-s2-l8": {
+"bytes": 50719,
+"dur": 12.367,
+"lesson": "crit-1",
+"md5": "0a0bbcebbf8fca2317625da8c9689b19"
+},
+"crit-1-s2-l9": {
+"bytes": 37399,
+"dur": 8.993,
+"lesson": "crit-1",
+"md5": "850b4246451ccdd6961a9ff4d472609b"
+},
+"crit-1-s3-l1": {
+"bytes": 57707,
+"dur": 12.646,
+"lesson": "crit-1",
+"md5": "f0ddf29490353510e3a61f23342bf9ab"
+},
+"crit-1-s3-l2": {
+"bytes": 26350,
+"dur": 6.546,
+"lesson": "crit-1",
+"md5": "4094d9c0d72f343fa6aaa3e111ba2cad"
+},
+"crit-1-s3-l3": {
+"bytes": 28839,
+"dur": 7.186,
+"lesson": "crit-1",
+"md5": "a5403410784b793ec8b842db14de15fa"
+},
+"crit-1-s3-l4": {
+"bytes": 34304,
+"dur": 8.146,
+"lesson": "crit-1",
+"md5": "e50415bf4d2d8a23cb8e3d2207a2f421"
+},
+"crit-1-s3-l5": {
+"bytes": 49238,
+"dur": 11.787,
+"lesson": "crit-1",
+"md5": "534e830c5e2c3d2d8b7217355b8ada18"
+},
+"crit-1-s3-l6": {
+"bytes": 39862,
+"dur": 9.486,
+"lesson": "crit-1",
+"md5": "4bbdb45972e11db3292a598d7399480d"
+},
+"crit-1-s3-l7": {
+"bytes": 41195,
+"dur": 9.733,
+"lesson": "crit-1",
+"md5": "983a89e781d97a3c962a78f7071d0834"
+},
+"crit-1-s4-l1": {
+"bytes": 15645,
+"dur": 3.687,
+"lesson": "crit-1",
+"md5": "601a1387345400ffa2d95d846027cf37"
+},
+"crit-1-s4-l10": {
+"bytes": 23922,
+"dur": 5.646,
+"lesson": "crit-1",
+"md5": "81ed71145af31e6a21a557b509322667"
+},
+"crit-1-s4-l11": {
+"bytes": 27659,
+"dur": 6.493,
+"lesson": "crit-1",
+"md5": "7400c2f77f5e14157149a566b06ad287"
+},
+"crit-1-s4-l12": {
+"bytes": 41373,
+"dur": 8.406,
+"lesson": "crit-1",
+"md5": "2ab78a434b1d5e8712bd7926e574eadf"
+},
+"crit-1-s4-l2": {
+"bytes": 16205,
+"dur": 3.846,
+"lesson": "crit-1",
+"md5": "881f1b83f642ccb1117df807c6c8bc5d"
+},
+"crit-1-s4-l3": {
+"bytes": 33200,
+"dur": 7.787,
+"lesson": "crit-1",
+"md5": "d83f8d5d459fc92f0d1552995dac4a53"
+},
+"crit-1-s4-l4": {
+"bytes": 11515,
+"dur": 2.687,
+"lesson": "crit-1",
+"md5": "db7e8c3fe8a744c78e61734b1ef1053c"
+},
+"crit-1-s4-l5": {
+"bytes": 26368,
+"dur": 6.247,
+"lesson": "crit-1",
+"md5": "208f7fee761dc361ab09fcc82364601e"
+},
+"crit-1-s4-l6": {
+"bytes": 12722,
+"dur": 3.026,
+"lesson": "crit-1",
+"md5": "b0cc341ff3230de88713bc51c5c7daf5"
+},
+"crit-1-s4-l7": {
+"bytes": 54843,
+"dur": 12.806,
+"lesson": "crit-1",
+"md5": "092e3faaf8d11b70acbe606bf0923fcb"
+},
+"crit-1-s4-l8": {
+"bytes": 7346,
+"dur": 1.726,
+"lesson": "crit-1",
+"md5": "37c4a81f4ae4fd3bface714b7d4f5976"
+},
+"crit-1-s4-l9": {
+"bytes": 48903,
+"dur": 11.406,
+"lesson": "crit-1",
+"md5": "11fcba30878ad0cbee720090b659550c"
+},
+"crit-1-s5-l1": {
+"bytes": 53237,
+"dur": 11.347,
+"lesson": "crit-1",
+"md5": "3be0e69f8148eb6c6c5ee4e9bedcad45"
+},
+"crit-1-s5-l10": {
+"bytes": 27589,
+"dur": 6.613,
+"lesson": "crit-1",
+"md5": "29dc694d3e29888978f8734374fa4aca"
+},
+"crit-1-s5-l11": {
+"bytes": 38663,
+"dur": 9.246,
+"lesson": "crit-1",
+"md5": "f71e972e2bab55768dcf4f4abb063403"
+},
+"crit-1-s5-l2": {
+"bytes": 25697,
+"dur": 5.987,
+"lesson": "crit-1",
+"md5": "b8190e32bb5bf2a70cdd3c60caba9493"
+},
+"crit-1-s5-l3": {
+"bytes": 31024,
+"dur": 7.327,
+"lesson": "crit-1",
+"md5": "6f3068fac961b9cb5b65d162b32c3fd8"
+},
+"crit-1-s5-l4": {
+"bytes": 37420,
+"dur": 8.746,
+"lesson": "crit-1",
+"md5": "87f3b32be5b53c32e3a0faac5c240746"
+},
+"crit-1-s5-l5": {
+"bytes": 27304,
+"dur": 6.426,
+"lesson": "crit-1",
+"md5": "c3431f30e7d9e9900a0b1727f721ef24"
+},
+"crit-1-s5-l6": {
+"bytes": 20017,
+"dur": 4.766,
+"lesson": "crit-1",
+"md5": "20d2c587468897667469ff2cc6672091"
+},
+"crit-1-s5-l7": {
+"bytes": 28408,
+"dur": 6.627,
+"lesson": "crit-1",
+"md5": "2e5aecf142484de5b8cf4b414de375c0"
+},
+"crit-1-s5-l8": {
+"bytes": 34463,
+"dur": 8.107,
+"lesson": "crit-1",
+"md5": "0b830b153371fb9d8b73e188f62e7c20"
+},
+"crit-1-s5-l9": {
+"bytes": 24492,
+"dur": 5.726,
+"lesson": "crit-1",
+"md5": "08e94d045c60f84236f0747e8d2acefc"
+},
+"crit-1-s6-l1": {
+"bytes": 20908,
+"dur": 4.886,
+"lesson": "crit-1",
+"md5": "7276d302c7ed5e42c344a327d6fc1dda"
+},
+"crit-1-s6-l10": {
+"bytes": 43042,
+"dur": 9.773,
+"lesson": "crit-1",
+"md5": "d1f492cc4e87f2f1602e5d6addb143f8"
+},
+"crit-1-s6-l11": {
+"bytes": 59406,
+"dur": 14.267,
+"lesson": "crit-1",
+"md5": "90652923a48a6404f7993d87382e71ac"
+},
+"crit-1-s6-l12": {
+"bytes": 43415,
+"dur": 10.347,
+"lesson": "crit-1",
+"md5": "ee5569c233bbbdae7d15e0a67672a8b9"
+},
+"crit-1-s6-l13": {
+"bytes": 47408,
+"dur": 11.133,
+"lesson": "crit-1",
+"md5": "fc376832864ef7cdebd2eb827372c862"
+},
+"crit-1-s6-l2": {
+"bytes": 31655,
+"dur": 7.487,
+"lesson": "crit-1",
+"md5": "47601737ee5e3a03bc316659fb1c35d4"
+},
+"crit-1-s6-l3": {
+"bytes": 20812,
+"dur": 5.006,
+"lesson": "crit-1",
+"md5": "e8d0a3ed6f89e5ef9031bb2ac9b9d46a"
+},
+"crit-1-s6-l4": {
+"bytes": 16860,
+"dur": 4.027,
+"lesson": "crit-1",
+"md5": "78c05735aa556f02d9ad55346b19ecaa"
+},
+"crit-1-s6-l5": {
+"bytes": 41451,
+"dur": 9.806,
+"lesson": "crit-1",
+"md5": "73c72863df31f27465cc01f792f28a84"
+},
+"crit-1-s6-l6": {
+"bytes": 22280,
+"dur": 5.506,
+"lesson": "crit-1",
+"md5": "bab1ffa3bbc3de10d1de03674c1383e8"
+},
+"crit-1-s6-l7": {
+"bytes": 48914,
+"dur": 11.586,
+"lesson": "crit-1",
+"md5": "de813b3492cd6a750f50a947589ebfee"
+},
+"crit-1-s6-l8": {
+"bytes": 27496,
+"dur": 6.686,
+"lesson": "crit-1",
+"md5": "fb58c3325e30e9a4f8b95bf9d18a3f3f"
+},
+"crit-1-s6-l9": {
+"bytes": 31405,
+"dur": 7.306,
+"lesson": "crit-1",
+"md5": "abfdf922ed3d08d928b9e31d6d3ccdf8"
+},
+"crit-1-s7-l1": {
+"bytes": 9392,
+"dur": 2.326,
+"lesson": "crit-1",
+"md5": "57c54b2b81e98eb45de031e4b9908982"
+},
+"crit-1-s7-l10": {
+"bytes": 40462,
+"dur": 9.793,
+"lesson": "crit-1",
+"md5": "6b47d77c5b7432f60663200d5459eafe"
+},
+"crit-1-s7-l11": {
+"bytes": 29126,
+"dur": 5.987,
+"lesson": "crit-1",
+"md5": "1a0c629974f09b70958fcade01adcf6d"
+},
+"crit-1-s7-l12": {
+"bytes": 43944,
+"dur": 10.393,
+"lesson": "crit-1",
+"md5": "b31e0c23d5a68a8bf2b0493e1bb4de4f"
+},
+"crit-1-s7-l2": {
+"bytes": 44377,
+"dur": 10.527,
+"lesson": "crit-1",
+"md5": "c7fbc8a8123096c6931a62ef676ae5d9"
+},
+"crit-1-s7-l3": {
+"bytes": 26516,
+"dur": 6.247,
+"lesson": "crit-1",
+"md5": "3ed3cdd83acf6196bcad5441524f0e26"
+},
+"crit-1-s7-l4": {
+"bytes": 21414,
+"dur": 5.046,
+"lesson": "crit-1",
+"md5": "ff9daf73640db0756c7d238fbd5ebb8b"
+},
+"crit-1-s7-l5": {
+"bytes": 51129,
+"dur": 12.287,
+"lesson": "crit-1",
+"md5": "195749b4c7bac4834376f15eaaf130d9"
+},
+"crit-1-s7-l6": {
+"bytes": 40703,
+"dur": 9.566,
+"lesson": "crit-1",
+"md5": "2023b7daef835fc89393cde0b8b4ff0c"
+},
+"crit-1-s7-l7": {
+"bytes": 35008,
+"dur": 8.507,
+"lesson": "crit-1",
+"md5": "604577147ade4c6b8ad480e437df2a93"
+},
+"crit-1-s7-l8": {
+"bytes": 34996,
+"dur": 8.267,
+"lesson": "crit-1",
+"md5": "bac7a8500b322ef80ba53c2198759fe2"
+},
+"crit-1-s7-l9": {
+"bytes": 48926,
+"dur": 11.507,
+"lesson": "crit-1",
+"md5": "724fc9d3d677bc91e2eea948821ed287"
+},
+"crit-1-s8-l1": {
+"bytes": 38446,
+"dur": 9.027,
+"lesson": "crit-1",
+"md5": "df552be49bdb7da554a2246fb1ec9669"
+},
+"crit-1-s8-l10": {
+"bytes": 43030,
+"dur": 10.093,
+"lesson": "crit-1",
+"md5": "02343e076bd754ff7e4a748135696379"
+},
+"crit-1-s8-l11": {
+"bytes": 21111,
+"dur": 5.046,
+"lesson": "crit-1",
+"md5": "c3a5fecb1bfa767471b0e22630cf4647"
+},
+"crit-1-s8-l12": {
+"bytes": 45379,
+"dur": 11.007,
+"lesson": "crit-1",
+"md5": "06f66642f645858d741ca1ec16452ec1"
+},
+"crit-1-s8-l13": {
+"bytes": 44924,
+"dur": 10.986,
+"lesson": "crit-1",
+"md5": "6f98395d0ddab9e649e1736b82c12997"
+},
+"crit-1-s8-l14": {
+"bytes": 37245,
+"dur": 8.767,
+"lesson": "crit-1",
+"md5": "fd6da2ea6b33b0e649395c4abbda7429"
+},
+"crit-1-s8-l15": {
+"bytes": 38608,
+"dur": 9.347,
+"lesson": "crit-1",
+"md5": "e1f1c0957a1cca9f46c90daabb24e76b"
+},
+"crit-1-s8-l16": {
+"bytes": 43164,
+"dur": 9.973,
+"lesson": "crit-1",
+"md5": "1858338d7f80effdbdb0042a5726c6bf"
+},
+"crit-1-s8-l2": {
+"bytes": 36294,
+"dur": 8.687,
+"lesson": "crit-1",
+"md5": "4cc4aef7439b4c2406d0e66fdc9bd87f"
+},
+"crit-1-s8-l3": {
+"bytes": 38785,
+"dur": 9.427,
+"lesson": "crit-1",
+"md5": "900c777b719c4e933c87702482d05b52"
+},
+"crit-1-s8-l4": {
+"bytes": 34561,
+"dur": 8.386,
+"lesson": "crit-1",
+"md5": "d82c03627b4ad218ccd85b10830a176c"
+},
+"crit-1-s8-l5": {
+"bytes": 45444,
+"dur": 11.066,
+"lesson": "crit-1",
+"md5": "30757685720251a94dac3c923782c747"
+},
+"crit-1-s8-l6": {
+"bytes": 14683,
+"dur": 3.627,
+"lesson": "crit-1",
+"md5": "468bbedc3e953633e47b633905ef5db2"
+},
+"crit-1-s8-l7": {
+"bytes": 38476,
+"dur": 9.127,
+"lesson": "crit-1",
+"md5": "6dad4ff689fea81b5e1fe23d51f6224f"
+},
+"crit-1-s8-l8": {
+"bytes": 29046,
+"dur": 6.886,
+"lesson": "crit-1",
+"md5": "428dfa2bb1b6d62226ba97d0b0df1103"
+},
+"crit-1-s8-l9": {
+"bytes": 29618,
+"dur": 7.146,
+"lesson": "crit-1",
+"md5": "939f5450f6b6193854668ea766a91896"
+},
+"crit-1-s9-l1": {
+"bytes": 55446,
+"dur": 12.326,
+"lesson": "crit-1",
+"md5": "7c1f7b5b3b8411f91512a7de42d3ceda"
+},
+"crit-1-s9-l10": {
+"bytes": 29285,
+"dur": 6.833,
+"lesson": "crit-1",
+"md5": "85b805d1f6b0b2eceaa45d3b0466cabb"
+},
+"crit-1-s9-l11": {
+"bytes": 42913,
+"dur": 10.187,
+"lesson": "crit-1",
+"md5": "32b5774f02a248c07e83c5cb439b9164"
+},
+"crit-1-s9-l12": {
+"bytes": 41407,
+"dur": 9.867,
+"lesson": "crit-1",
+"md5": "b1bb6172223e9ce38f28a6627fc357ad"
+},
+"crit-1-s9-l13": {
+"bytes": 43585,
+"dur": 10.287,
+"lesson": "crit-1",
+"md5": "39e1c25cf721c645fec442147f2bee33"
+},
+"crit-1-s9-l14": {
+"bytes": 13906,
+"dur": 3.287,
+"lesson": "crit-1",
+"md5": "a205d317cd695338485466aa207af42d"
+},
+"crit-1-s9-l15": {
+"bytes": 27976,
+"dur": 6.627,
+"lesson": "crit-1",
+"md5": "6c93b8d96d2c967b1ca5dfdcce1acf9c"
+},
+"crit-1-s9-l16": {
+"bytes": 44493,
+"dur": 10.687,
+"lesson": "crit-1",
+"md5": "30c533935cfeba8d20d48be04a36207f"
+},
+"crit-1-s9-l17": {
+"bytes": 40334,
+"dur": 9.627,
+"lesson": "crit-1",
+"md5": "2d0af40cbb71ad03e9172c5fd846b67b"
+},
+"crit-1-s9-l18": {
+"bytes": 26502,
+"dur": 6.207,
+"lesson": "crit-1",
+"md5": "7ed45403d1dd4333c1b20b85d4b86a0c"
+},
+"crit-1-s9-l19": {
+"bytes": 42801,
+"dur": 10.173,
+"lesson": "crit-1",
+"md5": "ce739310ca93933817387be643e450e5"
+},
+"crit-1-s9-l2": {
+"bytes": 37382,
+"dur": 8.767,
+"lesson": "crit-1",
+"md5": "c3b99a0384d0281f0a98883e5ce7e1a2"
+},
+"crit-1-s9-l3": {
+"bytes": 8318,
+"dur": 1.946,
+"lesson": "crit-1",
+"md5": "9f470b709dd376c5d649ca2f39cdedff"
+},
+"crit-1-s9-l4": {
+"bytes": 8196,
+"dur": 1.986,
+"lesson": "crit-1",
+"md5": "df2d10a50522235e7de446a4c36220fb"
+},
+"crit-1-s9-l5": {
+"bytes": 46671,
+"dur": 11.207,
+"lesson": "crit-1",
+"md5": "0b32c7d0e24563bd6caebe3bacea9495"
+},
+"crit-1-s9-l6": {
+"bytes": 39015,
+"dur": 9.086,
+"lesson": "crit-1",
+"md5": "30036df44e6cf5cc03e40d5e280d73ce"
+},
+"crit-1-s9-l7": {
+"bytes": 46128,
+"dur": 10.927,
+"lesson": "crit-1",
+"md5": "60d33065bff026881a520349add984b0"
+},
+"crit-1-s9-l8": {
+"bytes": 45393,
+"dur": 10.787,
+"lesson": "crit-1",
+"md5": "d3fe57211cbc1ab0a1b411cee8dd6ff5"
+},
+"crit-1-s9-l9": {
+"bytes": 33386,
+"dur": 7.846,
+"lesson": "crit-1",
+"md5": "cbff2a0814e850291ad4e9354dbb269d"
+},
+"crit-2-s1-l1": {
+"bytes": 41986,
+"dur": 9.666,
+"lesson": "crit-2",
+"md5": "d20dee016142a161bfbd3ddeab5705c0"
+},
+"crit-2-s1-l2": {
+"bytes": 37737,
+"dur": 9.007,
+"lesson": "crit-2",
+"md5": "a57300ad9aec34f4e13a3f4c16189321"
+},
+"crit-2-s1-l3": {
+"bytes": 41360,
+"dur": 9.833,
+"lesson": "crit-2",
+"md5": "58e0d830a8d3651ebd9aa8de58b9cc64"
+},
+"crit-2-s2-l1": {
+"bytes": 10844,
+"dur": 2.647,
+"lesson": "crit-2",
+"md5": "b557d35044aab759a1429fa515d4fc81"
+},
+"crit-2-s2-l10": {
+"bytes": 29445,
+"dur": 7.027,
+"lesson": "crit-2",
+"md5": "08ad9ea1b0acaf20ad2ebf0d697a32fc"
+},
+"crit-2-s2-l11": {
+"bytes": 37854,
+"dur": 8.893,
+"lesson": "crit-2",
+"md5": "3216bd487fca44d237705dc8e5bb8904"
+},
+"crit-2-s2-l12": {
+"bytes": 42079,
+"dur": 8.867,
+"lesson": "crit-2",
+"md5": "8cfb2f2408c4295b9df6bf056a81511b"
+},
+"crit-2-s2-l13": {
+"bytes": 33345,
+"dur": 8.127,
+"lesson": "crit-2",
+"md5": "fceb794a3fc28c0457cb425cfdc8c37f"
+},
+"crit-2-s2-l14": {
+"bytes": 47875,
+"dur": 11.386,
+"lesson": "crit-2",
+"md5": "f64f02c0d541ce8c914d7b13ebb21d63"
+},
+"crit-2-s2-l15": {
+"bytes": 33953,
+"dur": 8.007,
+"lesson": "crit-2",
+"md5": "ed3e94bb16a9002ad4a5f44f7efb164e"
+},
+"crit-2-s2-l16": {
+"bytes": 12969,
+"dur": 3.227,
+"lesson": "crit-2",
+"md5": "64b621b1649df1824cfc34d6dbe1c533"
+},
+"crit-2-s2-l17": {
+"bytes": 48392,
+"dur": 11.433,
+"lesson": "crit-2",
+"md5": "03540ad4b20fa0425efc357313994e8e"
+},
+"crit-2-s2-l2": {
+"bytes": 49897,
+"dur": 10.767,
+"lesson": "crit-2",
+"md5": "d58b69bbd577846d72fca1f43145df37"
+},
+"crit-2-s2-l3": {
+"bytes": 15111,
+"dur": 3.607,
+"lesson": "crit-2",
+"md5": "ebbef0587572e0553aa5c4ec3610a933"
+},
+"crit-2-s2-l4": {
+"bytes": 27715,
+"dur": 6.646,
+"lesson": "crit-2",
+"md5": "2a11391cb66dedcb979b421017bef79e"
+},
+"crit-2-s2-l5": {
+"bytes": 39261,
+"dur": 8.867,
+"lesson": "crit-2",
+"md5": "96e2a76a99cfca1f31666e70fa18da35"
+},
+"crit-2-s2-l6": {
+"bytes": 33293,
+"dur": 7.747,
+"lesson": "crit-2",
+"md5": "e64fce44c678bed29e894d0d11375380"
+},
+"crit-2-s2-l7": {
+"bytes": 32790,
+"dur": 7.707,
+"lesson": "crit-2",
+"md5": "99fb590d853d521c7dcce42ed06ee9a6"
+},
+"crit-2-s2-l8": {
+"bytes": 18087,
+"dur": 4.306,
+"lesson": "crit-2",
+"md5": "128d3116da1dcd567a9e213e68fcdc7d"
+},
+"crit-2-s2-l9": {
+"bytes": 24855,
+"dur": 5.827,
+"lesson": "crit-2",
+"md5": "e6f7916eba591de8a0d022c2e8cdca03"
+},
+"crit-2-s3-l1": {
+"bytes": 46556,
+"dur": 10.966,
+"lesson": "crit-2",
+"md5": "706b7afc7b3507b334ac80db6679e8ac"
+},
+"crit-2-s3-l10": {
+"bytes": 32605,
+"dur": 6.487,
+"lesson": "crit-2",
+"md5": "f55bb4e2bd84491327ce1e4d93f94cd7"
+},
+"crit-2-s3-l2": {
+"bytes": 46727,
+"dur": 10.207,
+"lesson": "crit-2",
+"md5": "11569acdb6678db74475e96414b61b01"
+},
+"crit-2-s3-l3": {
+"bytes": 30833,
+"dur": 7.266,
+"lesson": "crit-2",
+"md5": "990af2f892e793c3df7907541e14d0eb"
+},
+"crit-2-s3-l4": {
+"bytes": 17746,
+"dur": 4.226,
+"lesson": "crit-2",
+"md5": "48cc71638f629adbe895fc269ab310c7"
+},
+"crit-2-s3-l5": {
+"bytes": 50604,
+"dur": 11.986,
+"lesson": "crit-2",
+"md5": "923ababc8cf2466073fb4452e17167bb"
+},
+"crit-2-s3-l6": {
+"bytes": 34943,
+"dur": 8.226,
+"lesson": "crit-2",
+"md5": "ba487dded4c9ae11471b307de34b93dd"
+},
+"crit-2-s3-l7": {
+"bytes": 36891,
+"dur": 8.666,
+"lesson": "crit-2",
+"md5": "31049261182a57fa2febf225dc2eed61"
+},
+"crit-2-s3-l8": {
+"bytes": 40453,
+"dur": 9.566,
+"lesson": "crit-2",
+"md5": "2e2a627bce23ef5b7e9c35656cebbaf5"
+},
+"crit-2-s3-l9": {
+"bytes": 43377,
+"dur": 9.353,
+"lesson": "crit-2",
+"md5": "e05412f37a7b63f706031b648ff7bf61"
+},
+"crit-2-s4-l1": {
+"bytes": 27452,
+"dur": 6.466,
+"lesson": "crit-2",
+"md5": "d31631358133ab33c34a4937c84b8e98"
+},
+"crit-2-s4-l10": {
+"bytes": 34512,
+"dur": 8.093,
+"lesson": "crit-2",
+"md5": "6c28c2fa4bc8178e8cb1d9b2a72a4fa0"
+},
+"crit-2-s4-l2": {
+"bytes": 22673,
+"dur": 5.466,
+"lesson": "crit-2",
+"md5": "e4dd6490d580b5509c1036a411b2deb2"
+},
+"crit-2-s4-l3": {
+"bytes": 26080,
+"dur": 6.306,
+"lesson": "crit-2",
+"md5": "0072715fa4c29af72700a9e903b13232"
+},
+"crit-2-s4-l4": {
+"bytes": 27802,
+"dur": 6.726,
+"lesson": "crit-2",
+"md5": "deec3914b9602fd7c8a48b73878cc437"
+},
+"crit-2-s4-l5": {
+"bytes": 56881,
+"dur": 13.646,
+"lesson": "crit-2",
+"md5": "8f77369a0f305b4af404a3a993c0c83b"
+},
+"crit-2-s4-l6": {
+"bytes": 14363,
+"dur": 3.406,
+"lesson": "crit-2",
+"md5": "c9cc80470ad2eba6a35e3a35cde5a6d2"
+},
+"crit-2-s4-l7": {
+"bytes": 36492,
+"dur": 8.687,
+"lesson": "crit-2",
+"md5": "0e5cb144778c36f5a947dcb3c2bef946"
+},
+"crit-2-s4-l8": {
+"bytes": 26047,
+"dur": 6.186,
+"lesson": "crit-2",
+"md5": "abb98d7d8d733a756d26465148f975d4"
+},
+"crit-2-s4-l9": {
+"bytes": 29378,
+"dur": 7.087,
+"lesson": "crit-2",
+"md5": "3736e457ea1831e37435df9335bbd56d"
+},
+"crit-2-s5-l1": {
+"bytes": 37841,
+"dur": 8.947,
+"lesson": "crit-2",
+"md5": "3398879e60d55b391e1a5db772b2a1cb"
+},
+"crit-2-s5-l2": {
+"bytes": 52169,
+"dur": 12.326,
+"lesson": "crit-2",
+"md5": "dbe991a1da96b1f9a5cb6901f3513c1b"
+},
+"crit-2-s5-l3": {
+"bytes": 45463,
+"dur": 10.927,
+"lesson": "crit-2",
+"md5": "315a979b065dd95d30798a95bf7c270f"
+},
+"crit-2-s5-l4": {
+"bytes": 41285,
+"dur": 9.666,
+"lesson": "crit-2",
+"md5": "b8ab6f75215805401d3a8a942e0b1d88"
+},
+"crit-2-s5-l5": {
+"bytes": 40284,
+"dur": 9.586,
+"lesson": "crit-2",
+"md5": "021d7ad2e3fcf62a7fc430002d9bb18f"
+},
+"crit-2-s5-l6": {
+"bytes": 29407,
+"dur": 7.066,
+"lesson": "crit-2",
+"md5": "16578275cbcfdd5a4fa54d075a5cf983"
+},
+"crit-2-s5-l7": {
+"bytes": 46716,
+"dur": 11.306,
+"lesson": "crit-2",
+"md5": "67ece78eab36c9037744c7a72cdb1ebf"
+},
+"crit-2-s5-l8": {
+"bytes": 10173,
+"dur": 2.433,
+"lesson": "crit-2",
+"md5": "e1dbf1c7880ff93de304bbf7505e9379"
+},
+"crit-2-s6-l1": {
+"bytes": 29451,
+"dur": 5.606,
+"lesson": "crit-2",
+"md5": "976c358f50b4e8fcdac1bc51379e6ddb"
+},
+"crit-2-s6-l10": {
+"bytes": 34453,
+"dur": 8.146,
+"lesson": "crit-2",
+"md5": "d324a376c10cd6c2d39a5cda372d3f94"
+},
+"crit-2-s6-l11": {
+"bytes": 22672,
+"dur": 5.453,
+"lesson": "crit-2",
+"md5": "f8216531b87a2ceedbcf71628176d5f1"
+},
+"crit-2-s6-l12": {
+"bytes": 25884,
+"dur": 5.167,
+"lesson": "crit-2",
+"md5": "4893b3bcee3fe8363a0dc43de7d6d43d"
+},
+"crit-2-s6-l13": {
+"bytes": 33340,
+"dur": 7.893,
+"lesson": "crit-2",
+"md5": "4a4577a9160a57f0eab4493154b46ce9"
+},
+"crit-2-s6-l2": {
+"bytes": 16322,
+"dur": 4.066,
+"lesson": "crit-2",
+"md5": "4ef191cde1ec6f8948f1bc7fa63bf271"
+},
+"crit-2-s6-l3": {
+"bytes": 40298,
+"dur": 7.686,
+"lesson": "crit-2",
+"md5": "4076e4db1c922788dd34622e5e46c767"
+},
+"crit-2-s6-l4": {
+"bytes": 35066,
+"dur": 7.627,
+"lesson": "crit-2",
+"md5": "6b82e75c074bbad50bd69948a69c437f"
+},
+"crit-2-s6-l5": {
+"bytes": 13729,
+"dur": 3.326,
+"lesson": "crit-2",
+"md5": "608b2a88dae60dbb78c863bf86c7271f"
+},
+"crit-2-s6-l6": {
+"bytes": 37959,
+"dur": 7.006,
+"lesson": "crit-2",
+"md5": "f0dba5145d4d18378afc68bbd49cf33f"
+},
+"crit-2-s6-l7": {
+"bytes": 28743,
+"dur": 5.367,
+"lesson": "crit-2",
+"md5": "6a693e928585b21b7dd8113344edd757"
+},
+"crit-2-s6-l8": {
+"bytes": 31411,
+"dur": 6.426,
+"lesson": "crit-2",
+"md5": "3c50e3a962cd64a3619669cd45db2040"
+},
+"crit-2-s6-l9": {
+"bytes": 34906,
+"dur": 8.127,
+"lesson": "crit-2",
+"md5": "9414cd14719a4c0425c31998656f4f1a"
+},
+"crit-2-s7-l1": {
+"bytes": 37499,
+"dur": 7.606,
+"lesson": "crit-2",
+"md5": "7d0e124f6ebe2faad309723bba1f60e8"
+},
+"crit-2-s7-l10": {
+"bytes": 34908,
+"dur": 8.253,
+"lesson": "crit-2",
+"md5": "fba810a5d726db87929a9071f511f064"
+},
+"crit-2-s7-l11": {
+"bytes": 30716,
+"dur": 7.226,
+"lesson": "crit-2",
+"md5": "591654321a9c207ed8055c0e1f5842ab"
+},
+"crit-2-s7-l12": {
+"bytes": 26461,
+"dur": 6.426,
+"lesson": "crit-2",
+"md5": "6ce74a648661233424ca78d4a4f33408"
+},
+"crit-2-s7-l13": {
+"bytes": 20015,
+"dur": 4.787,
+"lesson": "crit-2",
+"md5": "d68c4989a971a3525fafd485f48bb2ff"
+},
+"crit-2-s7-l14": {
+"bytes": 34411,
+"dur": 8.046,
+"lesson": "crit-2",
+"md5": "2c11ea6bd2794bd66512687d3037630e"
+},
+"crit-2-s7-l15": {
+"bytes": 39101,
+"dur": 9.066,
+"lesson": "crit-2",
+"md5": "63aec41ead0954506df16bd2a442b7ce"
+},
+"crit-2-s7-l16": {
+"bytes": 26742,
+"dur": 6.207,
+"lesson": "crit-2",
+"md5": "b832d119cc2bc0652f3231ae5401f4cf"
+},
+"crit-2-s7-l17": {
+"bytes": 32023,
+"dur": 7.566,
+"lesson": "crit-2",
+"md5": "5c876cc8a1c37f02e5baa1b4d588a1d9"
+},
+"crit-2-s7-l18": {
+"bytes": 34047,
+"dur": 7.966,
+"lesson": "crit-2",
+"md5": "588874e38076791b4ed33ad201e29d69"
+},
+"crit-2-s7-l19": {
+"bytes": 37253,
+"dur": 8.733,
+"lesson": "crit-2",
+"md5": "be5c38455bd6237080679d5608e1544c"
+},
+"crit-2-s7-l2": {
+"bytes": 21720,
+"dur": 5.167,
+"lesson": "crit-2",
+"md5": "4b51cea437b77b0bb8f28a3c6f72cebd"
+},
+"crit-2-s7-l3": {
+"bytes": 27529,
+"dur": 6.466,
+"lesson": "crit-2",
+"md5": "1a6bc9d8616ef16128b826981fa92991"
+},
+"crit-2-s7-l4": {
+"bytes": 49314,
+"dur": 10.986,
+"lesson": "crit-2",
+"md5": "6456a6696aa224d773472a32ad3a25b4"
+},
+"crit-2-s7-l5": {
+"bytes": 19309,
+"dur": 4.587,
+"lesson": "crit-2",
+"md5": "e2d41caacb80cc3e0bbfc490e57a0aed"
+},
+"crit-2-s7-l6": {
+"bytes": 22454,
+"dur": 5.327,
+"lesson": "crit-2",
+"md5": "29126fbd1df694c3f84df659daca5fc3"
+},
+"crit-2-s7-l7": {
+"bytes": 23418,
+"dur": 5.506,
+"lesson": "crit-2",
+"md5": "e6878a3cc8b8c212f873ee5ff8415b7f"
+},
+"crit-2-s7-l8": {
+"bytes": 32776,
+"dur": 7.747,
+"lesson": "crit-2",
+"md5": "134f78ada3ef7ea51d80ac1663e8dc06"
+},
+"crit-2-s7-l9": {
+"bytes": 44726,
+"dur": 10.666,
+"lesson": "crit-2",
+"md5": "915615cc7f9d8366ff42e1da9c9f55fd"
+},
+"crit-2-s8-l1": {
+"bytes": 38480,
+"dur": 9.187,
+"lesson": "crit-2",
+"md5": "096ecc88425d44f1be25252589c004ae"
+},
+"crit-2-s8-l10": {
+"bytes": 28893,
+"dur": 6.853,
+"lesson": "crit-2",
+"md5": "9aa8a4f08408006cb2c9e7703cadf8ae"
+},
+"crit-2-s8-l11": {
+"bytes": 29469,
+"dur": 7.106,
+"lesson": "crit-2",
+"md5": "faab3ded6015cc7f47c87b7d95fc2816"
+},
+"crit-2-s8-l12": {
+"bytes": 38114,
+"dur": 9.107,
+"lesson": "crit-2",
+"md5": "ea5cca3e94dc6a962316f66545e3c814"
+},
+"crit-2-s8-l13": {
+"bytes": 22932,
+"dur": 5.447,
+"lesson": "crit-2",
+"md5": "fdbdcf813390986ac473d95cbfd3a8c0"
+},
+"crit-2-s8-l14": {
+"bytes": 33284,
+"dur": 7.907,
+"lesson": "crit-2",
+"md5": "975ced16f28bd4bf4f2d9e3f071c9319"
+},
+"crit-2-s8-l15": {
+"bytes": 50826,
+"dur": 12.113,
+"lesson": "crit-2",
+"md5": "1e934d6a514b74e0ccb27114b930b893"
+},
+"crit-2-s8-l2": {
+"bytes": 30879,
+"dur": 7.386,
+"lesson": "crit-2",
+"md5": "91752182cbe2918a2da6ca37b598b053"
+},
+"crit-2-s8-l3": {
+"bytes": 47499,
+"dur": 10.687,
+"lesson": "crit-2",
+"md5": "7e715905b0a470549b87ddcf5d6f7ef2"
+},
+"crit-2-s8-l4": {
+"bytes": 23510,
+"dur": 5.667,
+"lesson": "crit-2",
+"md5": "bf991258f799ac9cb3a0d51958d494d7"
+},
+"crit-2-s8-l5": {
+"bytes": 46790,
+"dur": 11.107,
+"lesson": "crit-2",
+"md5": "09cb53746d98d778112be08b827b5873"
+},
+"crit-2-s8-l6": {
+"bytes": 35740,
+"dur": 8.427,
+"lesson": "crit-2",
+"md5": "683fbaf3b9697c5781e58a31dcd57d96"
+},
+"crit-2-s8-l7": {
+"bytes": 9009,
+"dur": 2.067,
+"lesson": "crit-2",
+"md5": "55249f92fdcd3ba425eace0c4a458b03"
+},
+"crit-2-s8-l8": {
+"bytes": 36495,
+"dur": 8.767,
+"lesson": "crit-2",
+"md5": "342409c8fcfca2f35646b1bee7d82aa6"
+},
+"crit-2-s8-l9": {
+"bytes": 50317,
+"dur": 11.966,
+"lesson": "crit-2",
+"md5": "d98b681fe363f2fd1fea7d4c247dfc4c"
+},
+"crit-2-s9-l1": {
+"bytes": 38028,
+"dur": 8.906,
+"lesson": "crit-2",
+"md5": "29a5695b3a74fd4190e7fd706181145d"
+},
+"crit-2-s9-l10": {
+"bytes": 32046,
+"dur": 7.527,
+"lesson": "crit-2",
+"md5": "7d84669f6f96c122c99c5b964dab1e1b"
+},
+"crit-2-s9-l11": {
+"bytes": 13819,
+"dur": 3.253,
+"lesson": "crit-2",
+"md5": "cc2e1097c44602e7d0e5943d726164c5"
+},
+"crit-2-s9-l12": {
+"bytes": 30488,
+"dur": 7.386,
+"lesson": "crit-2",
+"md5": "99f8fcd312d289d12896aa7965f44f5e"
+},
+"crit-2-s9-l13": {
+"bytes": 19969,
+"dur": 4.926,
+"lesson": "crit-2",
+"md5": "34e2527bdb62429b0aef00595841f9e0"
+},
+"crit-2-s9-l14": {
+"bytes": 32698,
+"dur": 7.707,
+"lesson": "crit-2",
+"md5": "3c9e466e0485e43ce7920aadc167ef21"
+},
+"crit-2-s9-l15": {
+"bytes": 21844,
+"dur": 5.146,
+"lesson": "crit-2",
+"md5": "b88afbef2e164d11ee8580088d197490"
+},
+"crit-2-s9-l16": {
+"bytes": 40301,
+"dur": 9.767,
+"lesson": "crit-2",
+"md5": "57bf85053091493aeb7f07f078dcab52"
+},
+"crit-2-s9-l17": {
+"bytes": 16033,
+"dur": 4.027,
+"lesson": "crit-2",
+"md5": "cae5c32adf78504699ac5dfa4b321743"
+},
+"crit-2-s9-l18": {
+"bytes": 23330,
+"dur": 5.766,
+"lesson": "crit-2",
+"md5": "7fdf64ee6fe7b14f4078ed35bcd58b19"
+},
+"crit-2-s9-l19": {
+"bytes": 37017,
+"dur": 9.166,
+"lesson": "crit-2",
+"md5": "c09786f8c61e3e75ebbb53d3d2f641fe"
+},
+"crit-2-s9-l2": {
+"bytes": 31810,
+"dur": 7.566,
+"lesson": "crit-2",
+"md5": "20974fe04d1a5089bd100c0de47dfe00"
+},
+"crit-2-s9-l20": {
+"bytes": 14737,
+"dur": 3.526,
+"lesson": "crit-2",
+"md5": "93b898a05888a0170ce34eed04fd2417"
+},
+"crit-2-s9-l21": {
+"bytes": 19421,
+"dur": 4.886,
+"lesson": "crit-2",
+"md5": "0fcdc9877632c2c60ec3be2816e0a609"
+},
+"crit-2-s9-l22": {
+"bytes": 34355,
+"dur": 8.527,
+"lesson": "crit-2",
+"md5": "55ba424171afec38106cd3dee3692d21"
+},
+"crit-2-s9-l23": {
+"bytes": 14783,
+"dur": 3.653,
+"lesson": "crit-2",
+"md5": "615d2453a50bcbf3be8708e1236cae2f"
+},
+"crit-2-s9-l24": {
+"bytes": 20318,
+"dur": 4.806,
+"lesson": "crit-2",
+"md5": "24b34ae8e96785fef2ef0bd7bc700620"
+},
+"crit-2-s9-l25": {
+"bytes": 41394,
+"dur": 9.767,
+"lesson": "crit-2",
+"md5": "3fc63753914ce8b24c368e8c3c81ab1a"
+},
+"crit-2-s9-l26": {
+"bytes": 42267,
+"dur": 10.007,
+"lesson": "crit-2",
+"md5": "c40af82f693a8fca51bafb8d1d4066ec"
+},
+"crit-2-s9-l27": {
+"bytes": 19327,
+"dur": 4.686,
+"lesson": "crit-2",
+"md5": "776553450a8800a37199d005967ca33e"
+},
+"crit-2-s9-l28": {
+"bytes": 22490,
+"dur": 5.506,
+"lesson": "crit-2",
+"md5": "9679b0bc02720a54a9b8271141c6f146"
+},
+"crit-2-s9-l29": {
+"bytes": 29225,
+"dur": 6.907,
+"lesson": "crit-2",
+"md5": "0f0362fc5c587f26a51974d27d3a4917"
+},
+"crit-2-s9-l3": {
+"bytes": 23082,
+"dur": 5.407,
+"lesson": "crit-2",
+"md5": "43dd812d6ed262dc556e8b73dd0ead26"
+},
+"crit-2-s9-l30": {
+"bytes": 33664,
+"dur": 7.846,
+"lesson": "crit-2",
+"md5": "2d1155f6009db871d3627e4012b8e9d7"
+},
+"crit-2-s9-l31": {
+"bytes": 25254,
+"dur": 6.013,
+"lesson": "crit-2",
+"md5": "a9351aee60be9b2cbcad20b04a4f0d6b"
+},
+"crit-2-s9-l4": {
+"bytes": 31958,
+"dur": 7.527,
+"lesson": "crit-2",
+"md5": "832b6e08cd9d5b3f96502a6e6e0370c7"
+},
+"crit-2-s9-l5": {
+"bytes": 41730,
+"dur": 9.767,
+"lesson": "crit-2",
+"md5": "94d607f348f70ae421a240caec32975c"
+},
+"crit-2-s9-l6": {
+"bytes": 32672,
+"dur": 7.646,
+"lesson": "crit-2",
+"md5": "cda099560a5662c4ecd8a02fceb011dc"
+},
+"crit-2-s9-l7": {
+"bytes": 22834,
+"dur": 5.367,
+"lesson": "crit-2",
+"md5": "0ad14bf8bc5bb3527b70c713232124fe"
+},
+"crit-2-s9-l8": {
+"bytes": 19680,
+"dur": 4.686,
+"lesson": "crit-2",
+"md5": "19a02d4b06f57524e1426990bc4bdeb9"
+},
+"crit-2-s9-l9": {
+"bytes": 10973,
+"dur": 2.627,
+"lesson": "crit-2",
+"md5": "92f5b745052f78a0b28a8f57c2fb10b8"
+},
+"crit-3-s1-l1": {
+"bytes": 33282,
+"dur": 8.007,
+"lesson": "crit-3",
+"md5": "90ac4040cdbf276dffd8e2f289672c54"
+},
+"crit-3-s1-l2": {
+"bytes": 28161,
+"dur": 6.686,
+"lesson": "crit-3",
+"md5": "606d3bae00d4ed7e34a6feeb29c0f29e"
+},
+"crit-3-s1-l3": {
+"bytes": 29753,
+"dur": 7.066,
+"lesson": "crit-3",
+"md5": "c11631eda89ccb0d094f47c8509edab9"
+},
+"crit-3-s1-l4": {
+"bytes": 29456,
+"dur": 7.033,
+"lesson": "crit-3",
+"md5": "b5f2f4beb5dc5a678569e0c7cff3878d"
+},
+"crit-3-s2-l1": {
+"bytes": 55688,
+"dur": 13.406,
+"lesson": "crit-3",
+"md5": "41d82d809f641458c885df1166d1b929"
+},
+"crit-3-s2-l2": {
+"bytes": 38491,
+"dur": 8.627,
+"lesson": "crit-3",
+"md5": "88f3fbd1c81a23d0851157f56d7b96d5"
+},
+"crit-3-s2-l3": {
+"bytes": 9366,
+"dur": 2.207,
+"lesson": "crit-3",
+"md5": "f45df375fce61bf5601465527d9407a4"
+},
+"crit-3-s2-l4": {
+"bytes": 41606,
+"dur": 9.966,
+"lesson": "crit-3",
+"md5": "8d92f61a742bb59dd5c19d5105930d3b"
+},
+"crit-3-s2-l5": {
+"bytes": 7914,
+"dur": 1.946,
+"lesson": "crit-3",
+"md5": "bda11935e680cf2a302747c797672592"
+},
+"crit-3-s2-l6": {
+"bytes": 40056,
+"dur": 9.507,
+"lesson": "crit-3",
+"md5": "e606dcd57213013f449cbe46e7e41720"
+},
+"crit-3-s2-l7": {
+"bytes": 30551,
+"dur": 7.367,
+"lesson": "crit-3",
+"md5": "216d175d0da34bf4f5cc87c1f75db5a9"
+},
+"crit-3-s2-l8": {
+"bytes": 28799,
+"dur": 6.867,
+"lesson": "crit-3",
+"md5": "9faad53550ead30f158bfe5119d648bf"
+},
+"crit-3-s2-l9": {
+"bytes": 30251,
+"dur": 7.253,
+"lesson": "crit-3",
+"md5": "93d1574f50621648c95b13aafe9510d4"
+},
+"crit-3-s3-l1": {
+"bytes": 45289,
+"dur": 11.046,
+"lesson": "crit-3",
+"md5": "68a5de41aad519d05f165f8e0d77cd00"
+},
+"crit-3-s3-l2": {
+"bytes": 27797,
+"dur": 6.686,
+"lesson": "crit-3",
+"md5": "0d6d59f5fccfd7e71208baa8dd8d1741"
+},
+"crit-3-s3-l3": {
+"bytes": 26239,
+"dur": 6.207,
+"lesson": "crit-3",
+"md5": "a268de8aeae3b7e07b98d3d625e173c0"
+},
+"crit-3-s3-l4": {
+"bytes": 30549,
+"dur": 7.226,
+"lesson": "crit-3",
+"md5": "6ac580dc02e2c6fd74e3a33e6db2747b"
+},
+"crit-3-s3-l5": {
+"bytes": 35205,
+"dur": 8.306,
+"lesson": "crit-3",
+"md5": "ddfbe46917fc14168ef725a8a3616501"
+},
+"crit-3-s3-l6": {
+"bytes": 38499,
+"dur": 9.046,
+"lesson": "crit-3",
+"md5": "47905f378b9d1cd3068545d9a5343be4"
+},
+"crit-3-s3-l7": {
+"bytes": 42114,
+"dur": 9.966,
+"lesson": "crit-3",
+"md5": "d75005fc897cfdeda7340edcb24c7a03"
+},
+"crit-3-s3-l8": {
+"bytes": 39178,
+"dur": 9.367,
+"lesson": "crit-3",
+"md5": "8ae7865652a9c58bd6a6116b03a6fccc"
+},
+"crit-3-s3-l9": {
+"bytes": 43172,
+"dur": 10.173,
+"lesson": "crit-3",
+"md5": "8671b370160422733e73b798d6ca4f46"
+},
+"crit-3-s4-l1": {
+"bytes": 109078,
+"dur": 23.107,
+"lesson": "crit-3",
+"md5": "5797d8b27df4ac0f93837d96ee19aef8"
+},
+"crit-3-s4-l10": {
+"bytes": 76096,
+"dur": 18.087,
+"lesson": "crit-3",
+"md5": "be28d6687777aecd19060a2339b296a7"
+},
+"crit-3-s4-l11": {
+"bytes": 18727,
+"dur": 4.653,
+"lesson": "crit-3",
+"md5": "11925e49b247ae6f10c29d64dfa98a40"
+},
+"crit-3-s4-l12": {
+"bytes": 40329,
+"dur": 9.546,
+"lesson": "crit-3",
+"md5": "269af3927b5a359142287f2f8c1ce74c"
+},
+"crit-3-s4-l13": {
+"bytes": 34360,
+"dur": 8.207,
+"lesson": "crit-3",
+"md5": "48f99a18414ef3119c7e487ef3b6b396"
+},
+"crit-3-s4-l14": {
+"bytes": 20816,
+"dur": 4.273,
+"lesson": "crit-3",
+"md5": "ebe4604cdf719fa6fc82b7e3d9632297"
+},
+"crit-3-s4-l2": {
+"bytes": 44883,
+"dur": 10.466,
+"lesson": "crit-3",
+"md5": "e3b0d4742f86d22808d297b9321e8881"
+},
+"crit-3-s4-l3": {
+"bytes": 47646,
+"dur": 11.267,
+"lesson": "crit-3",
+"md5": "315eeceafe46c679ba291fbc14fb2a28"
+},
+"crit-3-s4-l4": {
+"bytes": 93218,
+"dur": 22.127,
+"lesson": "crit-3",
+"md5": "60fd6b67286c618689e58cbdddd7c89c"
+},
+"crit-3-s4-l5": {
+"bytes": 40323,
+"dur": 9.726,
+"lesson": "crit-3",
+"md5": "30d93c05a9eec7f620d669c69c028639"
+},
+"crit-3-s4-l6": {
+"bytes": 59137,
+"dur": 14.466,
+"lesson": "crit-3",
+"md5": "e64e8485679595926a1c58c4966bec1b"
+},
+"crit-3-s4-l7": {
+"bytes": 22473,
+"dur": 5.667,
+"lesson": "crit-3",
+"md5": "aaaa091dcb1688c0b745812f49747a7c"
+},
+"crit-3-s4-l8": {
+"bytes": 66331,
+"dur": 15.767,
+"lesson": "crit-3",
+"md5": "78f0b40c36087684dbc66a10e61c1df3"
+},
+"crit-3-s4-l9": {
+"bytes": 48314,
+"dur": 11.746,
+"lesson": "crit-3",
+"md5": "9b0568fa3a2807c1dc7bca0fa6ca40db"
+},
+"crit-3-s5-l1": {
+"bytes": 47684,
+"dur": 11.427,
+"lesson": "crit-3",
+"md5": "a7981562b5a1f7934d365fd0d966447e"
+},
+"crit-3-s5-l2": {
+"bytes": 26959,
+"dur": 6.487,
+"lesson": "crit-3",
+"md5": "a6ea4b7acee88b833ef95de43ffb238b"
+},
+"crit-3-s5-l3": {
+"bytes": 31117,
+"dur": 7.527,
+"lesson": "crit-3",
+"md5": "eac3e1dfc806a8243377813b0070e153"
+},
+"crit-3-s5-l4": {
+"bytes": 40679,
+"dur": 9.306,
+"lesson": "crit-3",
+"md5": "a2af2f4884e5a4469c1eb8fac322df7b"
+},
+"crit-3-s5-l5": {
+"bytes": 25651,
+"dur": 6.027,
+"lesson": "crit-3",
+"md5": "084df525bb91c4679ed26788b456f4c3"
+},
+"crit-3-s5-l6": {
+"bytes": 23651,
+"dur": 5.106,
+"lesson": "crit-3",
+"md5": "a90ad0d1d7f0a7d04892f38c27802651"
+},
+"crit-3-s5-l7": {
+"bytes": 41187,
+"dur": 9.133,
+"lesson": "crit-3",
+"md5": "a2d0ccef394b9a58713f887c488a2546"
+},
+"crit-3-s6-l1": {
+"bytes": 20273,
+"dur": 4.827,
+"lesson": "crit-3",
+"md5": "e8f88d581d20569e889f19820a13ee74"
+},
+"crit-3-s6-l10": {
+"bytes": 27606,
+"dur": 6.546,
+"lesson": "crit-3",
+"md5": "1fe1f7b1c6b7ed1f27861d9081e5a0c9"
+},
+"crit-3-s6-l11": {
+"bytes": 27625,
+"dur": 6.627,
+"lesson": "crit-3",
+"md5": "f9c403336ddb2409a2694a70cb6b8145"
+},
+"crit-3-s6-l12": {
+"bytes": 20043,
+"dur": 4.726,
+"lesson": "crit-3",
+"md5": "8678d59d49503515ffef165ce6a5696a"
+},
+"crit-3-s6-l13": {
+"bytes": 29815,
+"dur": 7.127,
+"lesson": "crit-3",
+"md5": "0de32108cf5b045186d920f22b9ed773"
+},
+"crit-3-s6-l14": {
+"bytes": 40822,
+"dur": 9.826,
+"lesson": "crit-3",
+"md5": "b0ba0505d266675736bd4cd2ab6e54ff"
+},
+"crit-3-s6-l15": {
+"bytes": 25343,
+"dur": 5.913,
+"lesson": "crit-3",
+"md5": "05ae2436e6e742336d54c3d0b5442ba2"
+},
+"crit-3-s6-l2": {
+"bytes": 42200,
+"dur": 9.966,
+"lesson": "crit-3",
+"md5": "80ac3352ae3e8b80a20323e934887ce0"
+},
+"crit-3-s6-l3": {
+"bytes": 52795,
+"dur": 12.486,
+"lesson": "crit-3",
+"md5": "0a2e6db4ef7ea3ee91b3888c2eb771c5"
+},
+"crit-3-s6-l4": {
+"bytes": 50609,
+"dur": 11.947,
+"lesson": "crit-3",
+"md5": "5a9a8fc6fc1a75c95ec4ff0dd676a189"
+},
+"crit-3-s6-l5": {
+"bytes": 51290,
+"dur": 12.127,
+"lesson": "crit-3",
+"md5": "4ba782f5cf6041ce371c214a6cf99ee0"
+},
+"crit-3-s6-l6": {
+"bytes": 40747,
+"dur": 9.246,
+"lesson": "crit-3",
+"md5": "b812ed8a9f7bfa1d4d715b5c1bf0b096"
+},
+"crit-3-s6-l7": {
+"bytes": 34297,
+"dur": 8.166,
+"lesson": "crit-3",
+"md5": "f7a12d4a25e9cd9d4544cf1975bf230e"
+},
+"crit-3-s6-l8": {
+"bytes": 38124,
+"dur": 8.947,
+"lesson": "crit-3",
+"md5": "215712d2e89c5cc501cb67ad7e74ae90"
+},
+"crit-3-s6-l9": {
+"bytes": 25241,
+"dur": 5.953,
+"lesson": "crit-3",
+"md5": "de689ff57908a4d122fbac297c346269"
+},
+"crit-4-s1-l1": {
+"bytes": 66540,
+"dur": 15.586,
+"lesson": "crit-4",
+"md5": "428804f91248e725887f285c9a284f0a"
+},
+"crit-4-s1-l2": {
+"bytes": 25138,
+"dur": 5.886,
+"lesson": "crit-4",
+"md5": "6f1c6603ff6d059da96530b31e544023"
+},
+"crit-4-s1-l3": {
+"bytes": 37011,
+"dur": 8.673,
+"lesson": "crit-4",
+"md5": "e231d0e721ee4cca4b49063c713790bf"
+},
+"crit-4-s2-l1": {
+"bytes": 29816,
+"dur": 6.787,
+"lesson": "crit-4",
+"md5": "4c22a65d08299820e964f2c72ac7d58a"
+},
+"crit-4-s2-l2": {
+"bytes": 37448,
+"dur": 8.847,
+"lesson": "crit-4",
+"md5": "84418c652f1ae79043253a313e2c5d0c"
+},
+"crit-4-s2-l3": {
+"bytes": 4274,
+"dur": 1.127,
+"lesson": "crit-4",
+"md5": "c567a4036d013959796c57ed85d9b554"
+},
+"crit-4-s2-l4": {
+"bytes": 41681,
+"dur": 9.986,
+"lesson": "crit-4",
+"md5": "b04213708f06286cacc9aae20577d826"
+},
+"crit-4-s2-l5": {
+"bytes": 43040,
+"dur": 10.086,
+"lesson": "crit-4",
+"md5": "532b5b712ae91c0cda19996725f58897"
+},
+"crit-4-s2-l6": {
+"bytes": 14284,
+"dur": 3.406,
+"lesson": "crit-4",
+"md5": "fdeaf1b7e19782f52c738a4eee7cde96"
+},
+"crit-4-s2-l7": {
+"bytes": 15302,
+"dur": 3.807,
+"lesson": "crit-4",
+"md5": "3d9b6bf5ede3500a86049dd17775dba8"
+},
+"crit-4-s2-l8": {
+"bytes": 33360,
+"dur": 7.806,
+"lesson": "crit-4",
+"md5": "03031147f674851d489ecc860767ba5b"
+},
+"crit-4-s2-l9": {
+"bytes": 28253,
+"dur": 6.773,
+"lesson": "crit-4",
+"md5": "626957960e443690d1073a28e1b95abe"
+},
+"crit-4-s3-l1": {
+"bytes": 15543,
+"dur": 3.826,
+"lesson": "crit-4",
+"md5": "be5b94e741c0b64d861119645a19187a"
+},
+"crit-4-s3-l2": {
+"bytes": 62716,
+"dur": 13.306,
+"lesson": "crit-4",
+"md5": "31d7c6e5e9a7017786b47cd6b910e509"
+},
+"crit-4-s3-l3": {
+"bytes": 24354,
+"dur": 5.747,
+"lesson": "crit-4",
+"md5": "7530eeb0c3ccb18137772a78ca57ae8a"
+},
+"crit-4-s3-l4": {
+"bytes": 21303,
+"dur": 4.987,
+"lesson": "crit-4",
+"md5": "34838239fe19294df85c9afde20213ca"
+},
+"crit-4-s3-l5": {
+"bytes": 21131,
+"dur": 4.947,
+"lesson": "crit-4",
+"md5": "fdd054b3bb6609a41aa401e396d004b2"
+},
+"crit-4-s3-l6": {
+"bytes": 28818,
+"dur": 7.006,
+"lesson": "crit-4",
+"md5": "eb0430521000fadf30d5390f14a027f3"
+},
+"crit-4-s3-l7": {
+"bytes": 59414,
+"dur": 13.953,
+"lesson": "crit-4",
+"md5": "a9f1429eaf6d3bc6a9354bd54c529feb"
+},
+"crit-4-s4-l1": {
+"bytes": 43961,
+"dur": 8.207,
+"lesson": "crit-4",
+"md5": "b244a0a40eb88c73ae0404a38b5b9ae0"
+},
+"crit-4-s4-l2": {
+"bytes": 53509,
+"dur": 11.806,
+"lesson": "crit-4",
+"md5": "8bccc8e2aeb6f9a518fd3fa7dde5ec1b"
+},
+"crit-4-s4-l3": {
+"bytes": 24808,
+"dur": 5.907,
+"lesson": "crit-4",
+"md5": "00f58cf265d2abd7b088d7fcc1e95b89"
+},
+"crit-4-s4-l4": {
+"bytes": 33160,
+"dur": 7.846,
+"lesson": "crit-4",
+"md5": "a9f4822334fcc5ed0c55180a8bc0b40f"
+},
+"crit-4-s4-l5": {
+"bytes": 19773,
+"dur": 4.686,
+"lesson": "crit-4",
+"md5": "91836595b8128ec34a3f85f4705db264"
+},
+"crit-4-s4-l6": {
+"bytes": 34928,
+"dur": 8.386,
+"lesson": "crit-4",
+"md5": "ee7797c5af44f8ebcb8ff8302d7b212b"
+},
+"crit-4-s4-l7": {
+"bytes": 32204,
+"dur": 7.693,
+"lesson": "crit-4",
+"md5": "282eb06f4534f5c5ddbc9ddd45b6d201"
+},
+"crit-4-s5-l1": {
+"bytes": 25334,
+"dur": 6.046,
+"lesson": "crit-4",
+"md5": "d38828a32cd1f71cf09c19c15a39afc3"
+},
+"crit-4-s5-l2": {
+"bytes": 26427,
+"dur": 6.306,
+"lesson": "crit-4",
+"md5": "af7a99d1c25fca60390697ba2412f23c"
+},
+"crit-4-s5-l3": {
+"bytes": 42233,
+"dur": 10.046,
+"lesson": "crit-4",
+"md5": "1dbcec068a746b47c083a9092c460759"
+},
+"crit-4-s5-l4": {
+"bytes": 32448,
+"dur": 7.686,
+"lesson": "crit-4",
+"md5": "7bcd7b92d46a2ef2e04aef389c6b4d42"
+},
+"crit-4-s5-l5": {
+"bytes": 46908,
+"dur": 11.226,
+"lesson": "crit-4",
+"md5": "955fa530436a1e925172ca84e16c7761"
+},
+"crit-4-s5-l6": {
+"bytes": 17816,
+"dur": 4.266,
+"lesson": "crit-4",
+"md5": "2e204e3d49835dc269c81719da124be3"
+},
+"crit-4-s5-l7": {
+"bytes": 44833,
+"dur": 10.326,
+"lesson": "crit-4",
+"md5": "1bdee96b8aaf03354502f5fff48890dc"
+},
+"crit-4-s5-l8": {
+"bytes": 45370,
+"dur": 10.867,
+"lesson": "crit-4",
+"md5": "6801b16e900f9bbf452a7bc0e456f0bc"
+},
+"crit-4-s5-l9": {
+"bytes": 16107,
+"dur": 3.893,
+"lesson": "crit-4",
+"md5": "9312780c6b38934968297b0d92d18164"
+},
+"crit-5-s1-l1": {
+"bytes": 31117,
+"dur": 7.566,
+"lesson": "crit-5",
+"md5": "1f4a613510038aab57e018cdc5cf0629"
+},
+"crit-5-s1-l2": {
+"bytes": 25181,
+"dur": 6.046,
+"lesson": "crit-5",
+"md5": "44177c293b38847260fa9049fa4e7930"
+},
+"crit-5-s1-l3": {
+"bytes": 29844,
+"dur": 7.186,
+"lesson": "crit-5",
+"md5": "5c5f8baafb24ffb0b250b2f558170924"
+},
+"crit-5-s1-l4": {
+"bytes": 24671,
+"dur": 5.953,
+"lesson": "crit-5",
+"md5": "f6c49f144ef0b00465c2234fedb66c45"
+},
+"crit-5-s2-l1": {
+"bytes": 17474,
+"dur": 4.226,
+"lesson": "crit-5",
+"md5": "fa62d0d2fb06e3b432883b9890f91b3a"
+},
+"crit-5-s2-l10": {
+"bytes": 6978,
+"dur": 1.766,
+"lesson": "crit-5",
+"md5": "3456feff98261343d121b1ea01e8a113"
+},
+"crit-5-s2-l11": {
+"bytes": 22464,
+"dur": 5.346,
+"lesson": "crit-5",
+"md5": "ffc0819540f137e21154c666ae71a93a"
+},
+"crit-5-s2-l12": {
+"bytes": 41701,
+"dur": 9.113,
+"lesson": "crit-5",
+"md5": "5771c9ad3d563d65e3f08134546cf425"
+},
+"crit-5-s2-l13": {
+"bytes": 51799,
+"dur": 12.406,
+"lesson": "crit-5",
+"md5": "a339d09e81db1489beb0b6641955b3c3"
+},
+"crit-5-s2-l14": {
+"bytes": 41070,
+"dur": 9.826,
+"lesson": "crit-5",
+"md5": "6fd692edb4e0c10e705f4ebc4b45339e"
+},
+"crit-5-s2-l15": {
+"bytes": 43064,
+"dur": 10.246,
+"lesson": "crit-5",
+"md5": "440bed180648225657bae20a76306359"
+},
+"crit-5-s2-l16": {
+"bytes": 30968,
+"dur": 7.407,
+"lesson": "crit-5",
+"md5": "79d855720065d57ca31893f013db0052"
+},
+"crit-5-s2-l17": {
+"bytes": 29788,
+"dur": 7.106,
+"lesson": "crit-5",
+"md5": "7ece2922d4806558cc9db6d9075ed691"
+},
+"crit-5-s2-l18": {
+"bytes": 28999,
+"dur": 6.853,
+"lesson": "crit-5",
+"md5": "c33e6155d8b2e8ff42fd5017dfc9d795"
+},
+"crit-5-s2-l2": {
+"bytes": 11637,
+"dur": 2.866,
+"lesson": "crit-5",
+"md5": "f0c1bd0068f3adc9b302398cef96ae24"
+},
+"crit-5-s2-l3": {
+"bytes": 43682,
+"dur": 10.427,
+"lesson": "crit-5",
+"md5": "a09e62490b21b175fa04779285a817d6"
+},
+"crit-5-s2-l4": {
+"bytes": 18765,
+"dur": 4.426,
+"lesson": "crit-5",
+"md5": "9499636b1cb433074eeaf441847af31c"
+},
+"crit-5-s2-l5": {
+"bytes": 25065,
+"dur": 5.987,
+"lesson": "crit-5",
+"md5": "d43ab430e3a7814bcd3c9e95d73d9102"
+},
+"crit-5-s2-l6": {
+"bytes": 39715,
+"dur": 9.666,
+"lesson": "crit-5",
+"md5": "0f86a2d7c85e6d900b44609e1cc79027"
+},
+"crit-5-s2-l7": {
+"bytes": 32320,
+"dur": 7.707,
+"lesson": "crit-5",
+"md5": "89999b1f4c6ae8545e726ff2bc493592"
+},
+"crit-5-s2-l8": {
+"bytes": 24405,
+"dur": 5.646,
+"lesson": "crit-5",
+"md5": "668817e97565c6b96454bf06731718b6"
+},
+"crit-5-s2-l9": {
+"bytes": 25232,
+"dur": 5.707,
+"lesson": "crit-5",
+"md5": "c669169eda14b279fcaa857767c74628"
+},
+"crit-5-s3-l1": {
+"bytes": 33157,
+"dur": 7.566,
+"lesson": "crit-5",
+"md5": "7457a1b1fa4fc043d1f88a47cc91c8e0"
+},
+"crit-5-s3-l2": {
+"bytes": 39728,
+"dur": 8.886,
+"lesson": "crit-5",
+"md5": "25812d1933d329c7318be6c98e165189"
+},
+"crit-5-s3-l3": {
+"bytes": 27689,
+"dur": 6.587,
+"lesson": "crit-5",
+"md5": "a9fc6876e262a1209f971abf47582003"
+},
+"crit-5-s3-l4": {
+"bytes": 26432,
+"dur": 6.407,
+"lesson": "crit-5",
+"md5": "4db698598486788310f493194c5435f6"
+},
+"crit-5-s3-l5": {
+"bytes": 25341,
+"dur": 6.167,
+"lesson": "crit-5",
+"md5": "b30ef677b4c1531ad3ff049112f8f7f8"
+},
+"crit-5-s3-l6": {
+"bytes": 51288,
+"dur": 12.127,
+"lesson": "crit-5",
+"md5": "2b5dc3051e906bace0db645b65720655"
+},
+"crit-5-s3-l7": {
+"bytes": 21015,
+"dur": 5.006,
+"lesson": "crit-5",
+"md5": "c7a3f032c344a7fe9a8225c411842447"
+},
+"crit-5-s3-l8": {
+"bytes": 34029,
+"dur": 7.886,
+"lesson": "crit-5",
+"md5": "257df47fb68d209f4383af751db78cdd"
+},
+"crit-5-s3-l9": {
+"bytes": 33976,
+"dur": 8.033,
+"lesson": "crit-5",
+"md5": "fc870b7308139caf23034e6a0216886c"
+},
+"crit-5-s4-l1": {
+"bytes": 49023,
+"dur": 10.707,
+"lesson": "crit-5",
+"md5": "341562dea17e14da2e51bb79f534bc86"
+},
+"crit-5-s4-l10": {
+"bytes": 57229,
+"dur": 13.673,
+"lesson": "crit-5",
+"md5": "c24c329c91c45f6fa4a9868ae1a29c1f"
+},
+"crit-5-s4-l11": {
+"bytes": 39244,
+"dur": 8.966,
+"lesson": "crit-5",
+"md5": "665054a29b0e5aa927abf5bfebb926ae"
+},
+"crit-5-s4-l2": {
+"bytes": 43422,
+"dur": 9.746,
+"lesson": "crit-5",
+"md5": "b8e52c1d50c78f0f6f4633e61eafcdfa"
+},
+"crit-5-s4-l3": {
+"bytes": 82925,
+"dur": 18.247,
+"lesson": "crit-5",
+"md5": "72a80c033cb119bd8379cda9cf8e1b62"
+},
+"crit-5-s4-l4": {
+"bytes": 53694,
+"dur": 12.867,
+"lesson": "crit-5",
+"md5": "6b84679d63900b32fe0e4777fae15cc6"
+},
+"crit-5-s4-l5": {
+"bytes": 76342,
+"dur": 17.986,
+"lesson": "crit-5",
+"md5": "d89bd1486cd5505d9fb322a66148bfe0"
+},
+"crit-5-s4-l6": {
+"bytes": 79867,
+"dur": 18.427,
+"lesson": "crit-5",
+"md5": "b8fb47012de11226d30b66fab5058dc9"
+},
+"crit-5-s4-l7": {
+"bytes": 78280,
+"dur": 18.567,
+"lesson": "crit-5",
+"md5": "7ef224ddae54b6c34b2617fdb621703a"
+},
+"crit-5-s4-l8": {
+"bytes": 37504,
+"dur": 9.166,
+"lesson": "crit-5",
+"md5": "4579e34032cb445bb13c712e7dd525ca"
+},
+"crit-5-s4-l9": {
+"bytes": 74664,
+"dur": 15.447,
+"lesson": "crit-5",
+"md5": "818820242fce7ca37fa48a48d9a87211"
+},
+"crit-5-s5-l1": {
+"bytes": 16677,
+"dur": 3.567,
+"lesson": "crit-5",
+"md5": "09452b80aec8ff73473974349074f9d0"
+},
+"crit-5-s5-l10": {
+"bytes": 50968,
+"dur": 12.033,
+"lesson": "crit-5",
+"md5": "34552c763a3edde9576e41adf087dcda"
+},
+"crit-5-s5-l11": {
+"bytes": 41629,
+"dur": 9.607,
+"lesson": "crit-5",
+"md5": "bc07805ecffd9da0f1d5a69c0d3c6748"
+},
+"crit-5-s5-l12": {
+"bytes": 41688,
+"dur": 8.066,
+"lesson": "crit-5",
+"md5": "71b8bd849c90afafd17b7433132fe3a0"
+},
+"crit-5-s5-l13": {
+"bytes": 23263,
+"dur": 5.487,
+"lesson": "crit-5",
+"md5": "12bb0957300315b7b77a22e7662de0e5"
+},
+"crit-5-s5-l14": {
+"bytes": 29936,
+"dur": 7.006,
+"lesson": "crit-5",
+"md5": "6f8c086ec5a4a1e0b5607c3a7f4d40b0"
+},
+"crit-5-s5-l15": {
+"bytes": 56585,
+"dur": 13.393,
+"lesson": "crit-5",
+"md5": "50678105d79cea350ebad37b4595195f"
+},
+"crit-5-s5-l2": {
+"bytes": 31380,
+"dur": 7.407,
+"lesson": "crit-5",
+"md5": "0616991947fa3d35ca1cad7ee194e04e"
+},
+"crit-5-s5-l3": {
+"bytes": 27852,
+"dur": 6.667,
+"lesson": "crit-5",
+"md5": "32702af994f97b68648ae98d15158b1f"
+},
+"crit-5-s5-l4": {
+"bytes": 37134,
+"dur": 8.847,
+"lesson": "crit-5",
+"md5": "0e0940ecb2af1016789fac03d8cea53e"
+},
+"crit-5-s5-l5": {
+"bytes": 38247,
+"dur": 9.066,
+"lesson": "crit-5",
+"md5": "4f7e6bb6b7e2d521683c65d990d04834"
+},
+"crit-5-s5-l6": {
+"bytes": 38475,
+"dur": 9.207,
+"lesson": "crit-5",
+"md5": "c5242791bc49be04c46d8f4de95749a2"
+},
+"crit-5-s5-l7": {
+"bytes": 39237,
+"dur": 9.166,
+"lesson": "crit-5",
+"md5": "b4efadd3f10c6f30ce7316698ceb8e0b"
+},
+"crit-5-s5-l8": {
+"bytes": 12139,
+"dur": 2.906,
+"lesson": "crit-5",
+"md5": "5da8ee25922caf21db09ce7ea12dea66"
+},
+"crit-5-s5-l9": {
+"bytes": 14784,
+"dur": 3.767,
+"lesson": "crit-5",
+"md5": "9115e71d7e69a0a243d44d63b88c03e6"
+},
+"crit-5-s6-l1": {
+"bytes": 11307,
+"dur": 2.787,
+"lesson": "crit-5",
+"md5": "8a1d4debbedfc3e78943077ba86abf1d"
+},
+"crit-5-s6-l10": {
+"bytes": 20867,
+"dur": 5.013,
+"lesson": "crit-5",
+"md5": "5db0da932d933894b8851116c487dc7a"
+},
+"crit-5-s6-l11": {
+"bytes": 30421,
+"dur": 7.186,
+"lesson": "crit-5",
+"md5": "7caf862b0a011b40e1558a8730ef28f0"
+},
+"crit-5-s6-l12": {
+"bytes": 25166,
+"dur": 6.006,
+"lesson": "crit-5",
+"md5": "b9a69543f463f743a992e98436d3ab01"
+},
+"crit-5-s6-l13": {
+"bytes": 42909,
+"dur": 10.127,
+"lesson": "crit-5",
+"md5": "b7f205b999ce21a660959fbb63eb915b"
+},
+"crit-5-s6-l14": {
+"bytes": 18295,
+"dur": 4.327,
+"lesson": "crit-5",
+"md5": "3cdaee1ac4f8f3aaa1c4501976022c89"
+},
+"crit-5-s6-l15": {
+"bytes": 35529,
+"dur": 8.447,
+"lesson": "crit-5",
+"md5": "eab46610ad39311501dbd1a0cf64abe8"
+},
+"crit-5-s6-l16": {
+"bytes": 29483,
+"dur": 6.947,
+"lesson": "crit-5",
+"md5": "f966d4f2b57ef02b371db54ebd46e3f9"
+},
+"crit-5-s6-l17": {
+"bytes": 25081,
+"dur": 5.926,
+"lesson": "crit-5",
+"md5": "48cedcf2f3a2c5c3501038e5324055ce"
+},
+"crit-5-s6-l18": {
+"bytes": 27510,
+"dur": 6.447,
+"lesson": "crit-5",
+"md5": "e8af28da1ad814231842919f788212dc"
+},
+"crit-5-s6-l19": {
+"bytes": 25766,
+"dur": 6.006,
+"lesson": "crit-5",
+"md5": "ff254fb64c177265b393abda8fb2b1c8"
+},
+"crit-5-s6-l2": {
+"bytes": 25195,
+"dur": 6.186,
+"lesson": "crit-5",
+"md5": "ca51bd1aa83a6211cc24a8cb5bc0fb31"
+},
+"crit-5-s6-l20": {
+"bytes": 29625,
+"dur": 6.893,
+"lesson": "crit-5",
+"md5": "6f7d1b02ccb69f8b4d21e4939b86f4b1"
+},
+"crit-5-s6-l3": {
+"bytes": 43489,
+"dur": 10.447,
+"lesson": "crit-5",
+"md5": "ff8a543ea36ac92966f516f6994d5c1a"
+},
+"crit-5-s6-l4": {
+"bytes": 32139,
+"dur": 7.686,
+"lesson": "crit-5",
+"md5": "5bf3ef4bb79563cf25735e79528f0978"
+},
+"crit-5-s6-l5": {
+"bytes": 35262,
+"dur": 8.367,
+"lesson": "crit-5",
+"md5": "94f8381e0d10e54eaded07e85409b461"
+},
+"crit-5-s6-l6": {
+"bytes": 17461,
+"dur": 4.087,
+"lesson": "crit-5",
+"md5": "c59eafdb8ee4c8b063e915623447d469"
+},
+"crit-5-s6-l7": {
+"bytes": 55697,
+"dur": 13.486,
+"lesson": "crit-5",
+"md5": "4af73324dadda187df5f5b0a1bb034d1"
+},
+"crit-5-s6-l8": {
+"bytes": 40178,
+"dur": 9.507,
+"lesson": "crit-5",
+"md5": "9e63c1abaeca38a44054ab1eb2b05e32"
+},
+"crit-5-s6-l9": {
+"bytes": 41800,
+"dur": 10.107,
+"lesson": "crit-5",
+"md5": "206a1464b7631942be521957ad203c51"
+},
+"crit-6-s1-l1": {
+"bytes": 28662,
+"dur": 6.987,
+"lesson": "crit-6",
+"md5": "074b74e93a16fad6347e795ecb2c9808"
+},
+"crit-6-s1-l2": {
+"bytes": 25882,
+"dur": 6.087,
+"lesson": "crit-6",
+"md5": "412cc62f7c316c862517e735e0af49cb"
+},
+"crit-6-s1-l3": {
+"bytes": 37831,
+"dur": 8.673,
+"lesson": "crit-6",
+"md5": "bdbb25890c7a8cd511049a0dab453871"
+},
+"crit-6-s2-l1": {
+"bytes": 22203,
+"dur": 5.447,
+"lesson": "crit-6",
+"md5": "a245090705c2bff6a820ba489288ae45"
+},
+"crit-6-s2-l10": {
+"bytes": 48296,
+"dur": 11.433,
+"lesson": "crit-6",
+"md5": "a8a2903e8a13601ee9218455abac4042"
+},
+"crit-6-s2-l2": {
+"bytes": 22871,
+"dur": 5.426,
+"lesson": "crit-6",
+"md5": "8af8cf5c6b60e7d754ad9c29a59fdd0f"
+},
+"crit-6-s2-l3": {
+"bytes": 23470,
+"dur": 4.966,
+"lesson": "crit-6",
+"md5": "616be78b493889030698c60e23545afe"
+},
+"crit-6-s2-l4": {
+"bytes": 23177,
+"dur": 5.487,
+"lesson": "crit-6",
+"md5": "0ce86a6e55af524a104cc411751b284b"
+},
+"crit-6-s2-l5": {
+"bytes": 21220,
+"dur": 4.947,
+"lesson": "crit-6",
+"md5": "ff9e4962959d8b874ebfec470ef72c63"
+},
+"crit-6-s2-l6": {
+"bytes": 41541,
+"dur": 9.847,
+"lesson": "crit-6",
+"md5": "ffac1dd8397f88a9696bf97ab202900f"
+},
+"crit-6-s2-l7": {
+"bytes": 32874,
+"dur": 7.846,
+"lesson": "crit-6",
+"md5": "ca3d31deaaa55becdd8fa89950db625c"
+},
+"crit-6-s2-l8": {
+"bytes": 32670,
+"dur": 7.726,
+"lesson": "crit-6",
+"md5": "26cc4b8a069785c73f81f5ad04f6c5e1"
+},
+"crit-6-s2-l9": {
+"bytes": 44244,
+"dur": 10.427,
+"lesson": "crit-6",
+"md5": "e29051b0561a9ebf3276f133c5a6a474"
+},
+"crit-6-s3-l1": {
+"bytes": 36855,
+"dur": 8.787,
+"lesson": "crit-6",
+"md5": "3cdeb8006e5ddca163e5ef88f3dc75e2"
+},
+"crit-6-s3-l2": {
+"bytes": 46521,
+"dur": 11.226,
+"lesson": "crit-6",
+"md5": "2d979a5aaf63f0c17be3d7ec117f047b"
+},
+"crit-6-s3-l3": {
+"bytes": 7943,
+"dur": 1.927,
+"lesson": "crit-6",
+"md5": "42925565138161f574d5b84f71e7ea1e"
+},
+"crit-6-s3-l4": {
+"bytes": 14396,
+"dur": 3.426,
+"lesson": "crit-6",
+"md5": "468c33f926cc58bba3cb15270f4a7dd1"
+},
+"crit-6-s3-l5": {
+"bytes": 43221,
+"dur": 10.306,
+"lesson": "crit-6",
+"md5": "67c10dddc7cbd54ad6da5196bc6198d0"
+},
+"crit-6-s3-l6": {
+"bytes": 39947,
+"dur": 9.466,
+"lesson": "crit-6",
+"md5": "fb02088f9083e5611dd9f0cc31f827dc"
+},
+"crit-6-s3-l7": {
+"bytes": 54294,
+"dur": 12.986,
+"lesson": "crit-6",
+"md5": "308ea05d69a840832d33e901d7c62983"
+},
+"crit-6-s3-l8": {
+"bytes": 41969,
+"dur": 10.133,
+"lesson": "crit-6",
+"md5": "78bb0d66a630023dd51d62f9ade39ff0"
+},
+"crit-6-s4-l1": {
+"bytes": 39102,
+"dur": 9.226,
+"lesson": "crit-6",
+"md5": "127cde0f47ec5e0e4252d3329a84b223"
+},
+"crit-6-s4-l10": {
+"bytes": 26973,
+"dur": 6.407,
+"lesson": "crit-6",
+"md5": "ddcb3f78063a778c25ebaecd40f77c81"
+},
+"crit-6-s4-l11": {
+"bytes": 20936,
+"dur": 4.973,
+"lesson": "crit-6",
+"md5": "3c93b521b9f856591fca0863b747495e"
+},
+"crit-6-s4-l2": {
+"bytes": 32472,
+"dur": 7.806,
+"lesson": "crit-6",
+"md5": "7af5c126fac88c6dc6fbfacf5e5c26cb"
+},
+"crit-6-s4-l3": {
+"bytes": 41449,
+"dur": 9.867,
+"lesson": "crit-6",
+"md5": "0c30549f3c6e3bdf3df73d199ade0a96"
+},
+"crit-6-s4-l4": {
+"bytes": 34176,
+"dur": 8.166,
+"lesson": "crit-6",
+"md5": "c5bea0c41087206ea5d020c805f87866"
+},
+"crit-6-s4-l5": {
+"bytes": 59176,
+"dur": 14.267,
+"lesson": "crit-6",
+"md5": "662c8477d50bae4368a1a9bf9af932ea"
+},
+"crit-6-s4-l6": {
+"bytes": 25011,
+"dur": 5.987,
+"lesson": "crit-6",
+"md5": "6ad6a60c00fd1a2eace6443d525eb078"
+},
+"crit-6-s4-l7": {
+"bytes": 29535,
+"dur": 7.167,
+"lesson": "crit-6",
+"md5": "6593bd3b46940cb86929b7003e9cf32a"
+},
+"crit-6-s4-l8": {
+"bytes": 48913,
+"dur": 11.767,
+"lesson": "crit-6",
+"md5": "50b72f54c976b9b98dddc647692bf38a"
+},
+"crit-6-s4-l9": {
+"bytes": 22721,
+"dur": 5.573,
+"lesson": "crit-6",
+"md5": "a84e9b9b4e405178bae8eea23573b891"
+},
+"crit-6-s5-l1": {
+"bytes": 41321,
+"dur": 9.986,
+"lesson": "crit-6",
+"md5": "6721857727c4107154711e58561991c9"
+},
+"crit-6-s5-l10": {
+"bytes": 55629,
+"dur": 13.053,
+"lesson": "crit-6",
+"md5": "040300732ea9d1856a1c1bbb6d3ef9ca"
+},
+"crit-6-s5-l2": {
+"bytes": 26870,
+"dur": 6.426,
+"lesson": "crit-6",
+"md5": "cfb65d769ef46de01a7c5437b527a086"
+},
+"crit-6-s5-l3": {
+"bytes": 40687,
+"dur": 9.947,
+"lesson": "crit-6",
+"md5": "f372c853dba924936c7908d6509e40f7"
+},
+"crit-6-s5-l4": {
+"bytes": 11143,
+"dur": 2.767,
+"lesson": "crit-6",
+"md5": "110af0fea88a7a262145daa6ceaa906a"
+},
+"crit-6-s5-l5": {
+"bytes": 37289,
+"dur": 8.687,
+"lesson": "crit-6",
+"md5": "b0d6c318aee640f3653af5a7ba91a52a"
+},
+"crit-6-s5-l6": {
+"bytes": 36233,
+"dur": 8.527,
+"lesson": "crit-6",
+"md5": "cf73693209c9935ba78adc2ad580f95b"
+},
+"crit-6-s5-l7": {
+"bytes": 40626,
+"dur": 9.546,
+"lesson": "crit-6",
+"md5": "3c9a19c1ac9363f04491cc3e1030f7ea"
+},
+"crit-6-s5-l8": {
+"bytes": 29196,
+"dur": 6.926,
+"lesson": "crit-6",
+"md5": "e2ae0e61c66017d7e811d8c71a90516f"
+},
+"crit-6-s5-l9": {
+"bytes": 20775,
+"dur": 4.926,
+"lesson": "crit-6",
+"md5": "fecfbe7d805f1c09d51e6b23616d4357"
+},
+"crit-6-s6-l1": {
+"bytes": 47148,
+"dur": 10.486,
+"lesson": "crit-6",
+"md5": "07c8f0d561cbacb87d93a1bf0e53765e"
+},
+"crit-6-s6-l10": {
+"bytes": 29872,
+"dur": 7.013,
+"lesson": "crit-6",
+"md5": "513e4f40b1086f3d6cf1de646090b053"
+},
+"crit-6-s6-l11": {
+"bytes": 36565,
+"dur": 8.787,
+"lesson": "crit-6",
+"md5": "9783246242c8df81b8bdc3d2bf012aa7"
+},
+"crit-6-s6-l12": {
+"bytes": 19205,
+"dur": 4.587,
+"lesson": "crit-6",
+"md5": "38add8a34b196566c94cdbcc98586576"
+},
+"crit-6-s6-l13": {
+"bytes": 31286,
+"dur": 7.327,
+"lesson": "crit-6",
+"md5": "1a6d497be0bd6ca9d7ce07b6605369ea"
+},
+"crit-6-s6-l14": {
+"bytes": 54885,
+"dur": 13.027,
+"lesson": "crit-6",
+"md5": "fd64cb23ad2a923ca4222df46e5949f2"
+},
+"crit-6-s6-l15": {
+"bytes": 44210,
+"dur": 10.326,
+"lesson": "crit-6",
+"md5": "ea23ba4ebbd9d68120fcf1535667e45c"
+},
+"crit-6-s6-l16": {
+"bytes": 25975,
+"dur": 6.046,
+"lesson": "crit-6",
+"md5": "2b9f49c876dc7624bdc2e4ff5e606d10"
+},
+"crit-6-s6-l17": {
+"bytes": 54100,
+"dur": 12.687,
+"lesson": "crit-6",
+"md5": "455c2172c7180407bbdb000f4633e2de"
+},
+"crit-6-s6-l18": {
+"bytes": 17474,
+"dur": 4.046,
+"lesson": "crit-6",
+"md5": "584f61e3997f9ee9920396e9b7967847"
+},
+"crit-6-s6-l19": {
+"bytes": 32926,
+"dur": 7.686,
+"lesson": "crit-6",
+"md5": "d12ec91d401c8b399af83603be208975"
+},
+"crit-6-s6-l2": {
+"bytes": 22231,
+"dur": 5.327,
+"lesson": "crit-6",
+"md5": "8b4a2e033604b71ecff719e2adb262e0"
+},
+"crit-6-s6-l20": {
+"bytes": 24847,
+"dur": 5.913,
+"lesson": "crit-6",
+"md5": "dd4c57595b1e52546d89f997ada2ddfd"
+},
+"crit-6-s6-l21": {
+"bytes": 48092,
+"dur": 10.826,
+"lesson": "crit-6",
+"md5": "87860faaaf579c56ed4efbefa2669c63"
+},
+"crit-6-s6-l22": {
+"bytes": 14208,
+"dur": 3.386,
+"lesson": "crit-6",
+"md5": "ce93b1973b990d400ba3876c7cc14472"
+},
+"crit-6-s6-l23": {
+"bytes": 28052,
+"dur": 6.053,
+"lesson": "crit-6",
+"md5": "2cb20bbfe88d4f525ed1b81a6e1e38c6"
+},
+"crit-6-s6-l3": {
+"bytes": 41160,
+"dur": 9.726,
+"lesson": "crit-6",
+"md5": "3e9543b1938ff19f4d3d4456a308f8e9"
+},
+"crit-6-s6-l4": {
+"bytes": 35115,
+"dur": 8.267,
+"lesson": "crit-6",
+"md5": "0a2608b23af53d6a6ce6e2a3a63cd7b9"
+},
+"crit-6-s6-l5": {
+"bytes": 12675,
+"dur": 2.946,
+"lesson": "crit-6",
+"md5": "b9f8e14094a9d401ac6ee5405889fb9a"
+},
+"crit-6-s6-l6": {
+"bytes": 32139,
+"dur": 7.627,
+"lesson": "crit-6",
+"md5": "f0bb9dd6f019b5dba6c606dec7dbeb7e"
+},
+"crit-6-s6-l7": {
+"bytes": 23593,
+"dur": 5.686,
+"lesson": "crit-6",
+"md5": "b180d05498166149efbb1bc897af823e"
+},
+"crit-6-s6-l8": {
+"bytes": 29933,
+"dur": 7.087,
+"lesson": "crit-6",
+"md5": "9bd284e2691fc0a26dc6bcc08e19dcde"
+},
+"crit-6-s6-l9": {
+"bytes": 30380,
+"dur": 7.226,
+"lesson": "crit-6",
+"md5": "92fff51ae447b4896e02e9988896461d"
+},
+"fr-1-s1-l1": {
+"bytes": 54683,
+"dur": 11.527,
+"lesson": "fr-1",
+"md5": "461921256a79b5020b0d9c20c48fb44f"
+},
+"fr-1-s1-l2": {
+"bytes": 37409,
+"dur": 8.933,
+"lesson": "fr-1",
+"md5": "0c6add89ea5cfaab8bca18958255863d"
+},
+"fr-1-s2-l1": {
+"bytes": 15875,
+"dur": 3.767,
+"lesson": "fr-1",
+"md5": "833e7194d4ef3c92926059f6cfef0410"
+},
+"fr-1-s2-l2": {
+"bytes": 45432,
+"dur": 11.107,
+"lesson": "fr-1",
+"md5": "111081afb5a7db24a5226cb846f957c9"
+},
+"fr-1-s2-l3": {
+"bytes": 19860,
+"dur": 4.827,
+"lesson": "fr-1",
+"md5": "2547eb0243f415095ddd4fc09903322d"
+},
+"fr-1-s2-l4": {
+"bytes": 29840,
+"dur": 7.006,
+"lesson": "fr-1",
+"md5": "f0717deda5f0214ced4e661995dc4dce"
+},
+"fr-1-s2-l5": {
+"bytes": 45463,
+"dur": 11.127,
+"lesson": "fr-1",
+"md5": "8d0adbceeeebaf1d9de32067a49934d3"
+},
+"fr-1-s2-l6": {
+"bytes": 27813,
+"dur": 6.707,
+"lesson": "fr-1",
+"md5": "a7229da72b68b3d93cb2fa2260570c41"
+},
+"fr-1-s2-l7": {
+"bytes": 33327,
+"dur": 8.007,
+"lesson": "fr-1",
+"md5": "cedeb7bbafb208834555320f1a4d3500"
+},
+"fr-1-s2-l8": {
+"bytes": 29731,
+"dur": 7.167,
+"lesson": "fr-1",
+"md5": "ecffd361867672725b427c578bcbb098"
+},
+"fr-1-s2-l9": {
+"bytes": 36097,
+"dur": 8.793,
+"lesson": "fr-1",
+"md5": "baf151da858ebe785ba3746d55dd1ccb"
+},
+"fr-1-s3-l1": {
+"bytes": 13893,
+"dur": 3.647,
+"lesson": "fr-1",
+"md5": "9507a8a4f3616193fedb6fe877db8aaa"
+},
+"fr-1-s3-l10": {
+"bytes": 32699,
+"dur": 7.867,
+"lesson": "fr-1",
+"md5": "588964e71d96bac2b2d8ba1f1fa269fb"
+},
+"fr-1-s3-l11": {
+"bytes": 32999,
+"dur": 8.193,
+"lesson": "fr-1",
+"md5": "d0c01cc2a6877c6be8158f794df473e7"
+},
+"fr-1-s3-l12": {
+"bytes": 47655,
+"dur": 10.127,
+"lesson": "fr-1",
+"md5": "8d2b823d93ec33fec56d953fa52c83c2"
+},
+"fr-1-s3-l13": {
+"bytes": 49796,
+"dur": 12.013,
+"lesson": "fr-1",
+"md5": "7c3acd1c92f789dc8d3c248a02993f18"
+},
+"fr-1-s3-l2": {
+"bytes": 40867,
+"dur": 8.507,
+"lesson": "fr-1",
+"md5": "e1550a008f48f4b3614b6fa585de216b"
+},
+"fr-1-s3-l3": {
+"bytes": 46633,
+"dur": 11.326,
+"lesson": "fr-1",
+"md5": "8b3a7571a6505c93c97cf57d2fd0146b"
+},
+"fr-1-s3-l4": {
+"bytes": 25387,
+"dur": 6.127,
+"lesson": "fr-1",
+"md5": "c36ff1c5f0e4b953e56e8b71bf856e9d"
+},
+"fr-1-s3-l5": {
+"bytes": 18637,
+"dur": 4.787,
+"lesson": "fr-1",
+"md5": "2e158c4591a130aeac833c1c9e521db6"
+},
+"fr-1-s3-l6": {
+"bytes": 18147,
+"dur": 4.587,
+"lesson": "fr-1",
+"md5": "4ee38573cb9d298d29cbbf870edc2935"
+},
+"fr-1-s3-l7": {
+"bytes": 19863,
+"dur": 5.167,
+"lesson": "fr-1",
+"md5": "ecb1cfcc275039007b15eb623d0edb02"
+},
+"fr-1-s3-l8": {
+"bytes": 20162,
+"dur": 5.167,
+"lesson": "fr-1",
+"md5": "a17a122302664ebc6c42a09220961b94"
+},
+"fr-1-s3-l9": {
+"bytes": 47151,
+"dur": 11.666,
+"lesson": "fr-1",
+"md5": "53dc968368e203d2608125f6f51e4670"
+},
+"fr-1-s4-l1": {
+"bytes": 28352,
+"dur": 6.127,
+"lesson": "fr-1",
+"md5": "c64c9188d526fc0d11298d38e3a28b2a"
+},
+"fr-1-s4-l10": {
+"bytes": 26568,
+"dur": 6.327,
+"lesson": "fr-1",
+"md5": "6a75956f330d0190443c97628a0b1c13"
+},
+"fr-1-s4-l11": {
+"bytes": 47947,
+"dur": 12.013,
+"lesson": "fr-1",
+"md5": "d1e9f01f511d13f8efe7326a1d6fe05c"
+},
+"fr-1-s4-l12": {
+"bytes": 14622,
+"dur": 3.587,
+"lesson": "fr-1",
+"md5": "da5643b1fe19c330edfbeceb813a1de0"
+},
+"fr-1-s4-l13": {
+"bytes": 42930,
+"dur": 10.627,
+"lesson": "fr-1",
+"md5": "97ff4c62138754d348a88a8710bfdd8f"
+},
+"fr-1-s4-l14": {
+"bytes": 32109,
+"dur": 8.207,
+"lesson": "fr-1",
+"md5": "f7bb2ade00cfa99e7baf7e696171f3d5"
+},
+"fr-1-s4-l15": {
+"bytes": 33785,
+"dur": 8.406,
+"lesson": "fr-1",
+"md5": "079577a91dbc33eab2685e8eba6897ab"
+},
+"fr-1-s4-l16": {
+"bytes": 35923,
+"dur": 8.806,
+"lesson": "fr-1",
+"md5": "97a2c119822b9f5f90955e8848f5384a"
+},
+"fr-1-s4-l17": {
+"bytes": 33029,
+"dur": 8.226,
+"lesson": "fr-1",
+"md5": "b095fe90c641a24e04d0b0d977ea935a"
+},
+"fr-1-s4-l18": {
+"bytes": 26376,
+"dur": 6.353,
+"lesson": "fr-1",
+"md5": "7dbbaa0c3b53513baab49bdddbafadb8"
+},
+"fr-1-s4-l2": {
+"bytes": 39686,
+"dur": 8.966,
+"lesson": "fr-1",
+"md5": "aadd4c3a3c42d6f2318612a14e084907"
+},
+"fr-1-s4-l3": {
+"bytes": 26499,
+"dur": 6.426,
+"lesson": "fr-1",
+"md5": "25ae002ed69f774105517a766d0fa616"
+},
+"fr-1-s4-l4": {
+"bytes": 28120,
+"dur": 7.006,
+"lesson": "fr-1",
+"md5": "ce1243ca38178ef9edc8ac35d1414056"
+},
+"fr-1-s4-l5": {
+"bytes": 10688,
+"dur": 2.587,
+"lesson": "fr-1",
+"md5": "feabd2bf21e3db677887fd31782c78e8"
+},
+"fr-1-s4-l6": {
+"bytes": 38488,
+"dur": 9.367,
+"lesson": "fr-1",
+"md5": "9bbaedbdf2c82e8be434119729d03c99"
+},
+"fr-1-s4-l7": {
+"bytes": 16526,
+"dur": 4.127,
+"lesson": "fr-1",
+"md5": "06eba9d713c706b1b38518fa292523b6"
+},
+"fr-1-s4-l8": {
+"bytes": 27230,
+"dur": 6.327,
+"lesson": "fr-1",
+"md5": "9196382f4d1fd8e9276933f71736adb8"
+},
+"fr-1-s4-l9": {
+"bytes": 45668,
+"dur": 10.966,
+"lesson": "fr-1",
+"md5": "a7f9064bae0dd95d4f7e49cab58221cc"
+},
+"fr-1-s5-l1": {
+"bytes": 26649,
+"dur": 6.407,
+"lesson": "fr-1",
+"md5": "76a5426cc32840e55723588d09655240"
+},
+"fr-1-s5-l10": {
+"bytes": 42452,
+"dur": 10.707,
+"lesson": "fr-1",
+"md5": "9068dd9af90108753a909d71397c19ea"
+},
+"fr-1-s5-l11": {
+"bytes": 43103,
+"dur": 10.466,
+"lesson": "fr-1",
+"md5": "89901c48577be078274b6d0976f5ff20"
+},
+"fr-1-s5-l12": {
+"bytes": 34648,
+"dur": 8.253,
+"lesson": "fr-1",
+"md5": "39b73bb105a5bdc43858ba4187cd0a9e"
+},
+"fr-1-s5-l2": {
+"bytes": 15332,
+"dur": 3.747,
+"lesson": "fr-1",
+"md5": "5b6a13716ee5afdbe16819bdc6c020cd"
+},
+"fr-1-s5-l3": {
+"bytes": 17677,
+"dur": 4.266,
+"lesson": "fr-1",
+"md5": "49af368f692638685faac93bb88e8e49"
+},
+"fr-1-s5-l4": {
+"bytes": 22961,
+"dur": 5.346,
+"lesson": "fr-1",
+"md5": "038225c767981916a555ab87d7cab80f"
+},
+"fr-1-s5-l5": {
+"bytes": 14553,
+"dur": 3.446,
+"lesson": "fr-1",
+"md5": "5a25cc145df59261c0eaa13a37d08c2e"
+},
+"fr-1-s5-l6": {
+"bytes": 35934,
+"dur": 8.527,
+"lesson": "fr-1",
+"md5": "f096588b53b7fb3115d84477356b4efd"
+},
+"fr-1-s5-l7": {
+"bytes": 34390,
+"dur": 8.086,
+"lesson": "fr-1",
+"md5": "c16e05b9649095c3c428d6efbbc4f105"
+},
+"fr-1-s5-l8": {
+"bytes": 35034,
+"dur": 8.767,
+"lesson": "fr-1",
+"md5": "471dc6c0612833461150b8954202799c"
+},
+"fr-1-s5-l9": {
+"bytes": 11853,
+"dur": 3.026,
+"lesson": "fr-1",
+"md5": "ae13a9f9402379c23a062ebd3c861098"
+},
 "logic-1-s1-l1": {
 "bytes": 27969,
 "dur": 5.606,
